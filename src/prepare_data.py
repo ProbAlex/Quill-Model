@@ -175,9 +175,38 @@ def open_stream(spec):
                         revision=spec.get("revision"), streaming=True)
 
 
+def check_where(row, where):
+    """`where` maps a column to a list of allowed values, or to {"min": x} / {"max": x}."""
+    for column, rule in (where or {}).items():
+        value = row.get(column)
+        if isinstance(rule, dict):
+            try:
+                number = float(value)
+            except (TypeError, ValueError):
+                raise Skip(f"{column} is not a number")
+            if number < rule.get("min", float("-inf")) or number > rule.get("max", float("inf")):
+                raise Skip(f"filtered by {column}")
+        elif value not in rule:
+            raise Skip(f"filtered by {column}")
+
+
+def apply_options(messages, spec):
+    """Per-dataset extras: a prefix for the first user turn, and a regex that drops a row."""
+    if spec.get("drop_pattern"):
+        pattern = re.compile(spec["drop_pattern"])
+        if any(pattern.search(m.get("content") or "") for m in messages):
+            raise Skip("matches drop_pattern")
+    if spec.get("user_prefix"):
+        first_user = next(m for m in messages if m["role"] == "user")
+        first_user["content"] = spec["user_prefix"] + first_user["content"].strip()
+    return messages
+
+
 def convert_row(row, spec, tokenizer, max_seq_length, count_tokens):
     """Return (chat text, messages) for one row, or raise Skip."""
+    check_where(row, spec.get("where"))
     messages, tools = to_messages(row, spec.get("columns"))
+    messages = apply_options(messages, spec)
     has_reasoning = any(m.get("reasoning_content") for m in messages)
     effort = spec.get("effort", "high" if has_reasoning else "none")
     extra = {"tools": tools} if tools else {}

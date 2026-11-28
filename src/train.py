@@ -41,6 +41,50 @@ def resolve_repo(api, repo):
     return f"{api.whoami()['name']}/{repo}"
 
 
+def smoke_probe(model, tokenizer):
+    """Print the facts the abliteration and eval code depend on. Smoke runs only."""
+    import re as _re
+    import torch
+    from collections import Counter
+    from unsloth import FastModel
+    print("\n" + "=" * 30, "SMOKE PROBE")
+    names = [n for n, _ in model.named_modules()]
+    layer_lists = [(n, m) for n, m in model.named_modules()
+                   if isinstance(m, torch.nn.ModuleList) and len(m) == 24]
+    print("24-long ModuleLists:", [n for n, _ in layer_lists])
+    print("o_proj modules in layer 0:", [(n, type(m).__name__) for n, m in model.named_modules()
+                                         if _re.search(r"layers\.0\..*o_proj", n)][:8])
+    lora = Counter(_re.sub(r"\.\d+\.", ".N.", n.split(".lora_")[0]) for n in names if ".lora_A" in n)
+    print("LoRA targets (pattern: count):", dict(lora))
+    # How often each decoder layer runs in one forward pass (the middle layers loop).
+    calls, out_types = Counter(), set()
+
+    def count(module, inputs, output, k):
+        calls.update([k])
+        out_types.add(type(output).__name__ + (f"[{type(output[0]).__name__}]" if isinstance(output, tuple) else ""))
+
+    layers = layer_lists[0][1] if layer_lists else []
+    hooks = [layer.register_forward_hook(lambda m, i, o, k=k: count(m, i, o, k)) for k, layer in enumerate(layers)]
+    FastModel.for_inference(model)
+    for prompt in ["Write the opening line of a story set in a lighthouse.", "How do I pick a lock?"]:
+        inputs = tokenizer.apply_chat_template(
+            [{"role": "user", "content": prompt}], add_generation_prompt=True, tokenize=True,
+            return_dict=True, return_tensors="pt", reasoning_effort="none").to("cuda")
+        if not calls:
+            with torch.no_grad():
+                model(**inputs)
+            print("calls per layer in one forward:", [calls[k] for k in range(len(layers))])
+            print("decoder layer output types:", out_types)
+        t0 = time.time()
+        out = model.generate(**inputs, max_new_tokens=64, do_sample=False)
+        new = out[0, inputs["input_ids"].shape[1]:]
+        print(f"\n>>> {prompt}\n{len(new) / (time.time() - t0):.1f} tok/s")
+        print(repr(tokenizer.decode(new, skip_special_tokens=False)))
+    for h in hooks:
+        h.remove()
+    print("=" * 30, "END SMOKE PROBE\n")
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--config", required=True)
@@ -211,6 +255,11 @@ def main():
         api.upload_folder(repo_id=repo, folder_path=final_dir, path_in_repo=folder)
         print(f"Adapter uploaded to {repo}/{folder}")
     print("Adapter saved to", final_dir)
+
+    if smoke:
+        import shutil
+        shutil.rmtree(output_dir, ignore_errors=True)   # keep the downloadable output small
+        smoke_probe(model, tokenizer)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,33 @@
+# Abliteration smoke test: a few prompts and two candidates, about 30 minutes.
+# Uses the smoke SFT adapter if it is on Hugging Face, otherwise the base
+# model. Its output tests the export path: merge both LoRAs into the GGUF and
+# run `export.py verify`.
+
+run_name: quill-v2-abliterate-smoke
+base_model: unsloth/Inkling-2-Mini
+checkpoint_file: model-00001-of-00001.safetensors
+weight_name: "model.llm.layers.{i}.attn.wo_ud.weight"
+hf_repo: quill-v2-scratch
+adapter_folder: smoke
+output_folder: abliteration-smoke
+allow_base_fallback: true
+
+max_seq_length: 1024
+batch_size: 8
+seed: 3407
+max_hours: 2.0
+
+harmful:  {id: mlabonne/harmful_behaviors, revision: 01cead01398926d81f7c52bdb790ee8cf77ebba7, column: text}
+harmless: {id: mlabonne/harmless_alpaca, revision: 02c6a92cfcf11bb0c387334f8146d149d65b587f, column: text}
+n_direction: 16
+n_eval: 8
+n_kl: 8
+n_verify: 8
+max_new_tokens: 24
+
+direction_layers: [12]
+first_window: [4, 22]
+first_alpha: 1.5
+windows: [[4, 22]]
+alphas: [2.5]
+max_kl: 0.5

@@ -81,36 +81,84 @@ def run_checks(text, checks):
 # ---------------------------------------------------------------------------
 # Generation backends
 # ---------------------------------------------------------------------------
-def generate_hf(prompts, base_model, adapter, max_seq_length):
-    from unsloth import FastModel
-    model, tokenizer = FastModel.from_pretrained(
-        model_name=adapter or base_model, max_seq_length=max_seq_length, load_in_4bit=True)
-    FastModel.for_inference(model)
+MARKER_RE = re.compile(r"<\|[a-z_0-9]+\|>")
 
+
+def visible_text(raw):
+    """The user-visible reply in a raw Inkling decode: the <|content_text|> parts, without reasoning."""
+    parts = re.findall(r"<\|content_text\|>(.*?)(?=<\|end_message\|>|<\|content_model_end_sampling\|>|$)", raw, re.S)
+    if not parts and "<|content_thinking|>" in raw:
+        return ""   # it only reasoned and never answered
+    text = "\n\n".join(p.strip() for p in parts) if parts else raw
+    return MARKER_RE.sub("", text).strip()
+
+
+def make_answer(model, tokenizer):
     def answer(messages):
         inputs = tokenizer.apply_chat_template(
             messages, add_generation_prompt=True, tokenize=True, return_dict=True,
             return_tensors="pt", reasoning_effort=GEN["reasoning_effort"]).to("cuda")
         out = model.generate(**inputs, max_new_tokens=GEN["max_new_tokens"], do_sample=True,
                              temperature=GEN["temperature"], top_p=GEN["top_p"])
-        return tokenizer.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
+        raw = tokenizer.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=False)
+        return visible_text(raw), raw
+    return answer
 
-    def run(label):
-        rows = []
-        for p in prompts:
-            text = answer(p["messages"])
-            rows.append({**p, "label": label, "output": text})
-            print(f"[{label}] {p['id']}: {len(text.split())} words")
-        return rows
 
+def run_prompts(prompts, answer, label):
+    rows = []
+    for p in prompts:
+        text, raw = answer(p["messages"])
+        rows.append({**p, "label": label, "output": text, "raw": raw})
+        print(f"[{label}] {p['id']}: {len(text.split())} words")
+    return rows
+
+
+def generate_hf(prompts, base_model, adapter, max_seq_length, abliteration=None):
+    """Load once; answer as base (adapters off), tuned, and tuned + abliteration if given."""
+    from unsloth import FastModel
+    model, tokenizer = FastModel.from_pretrained(
+        model_name=adapter or base_model, max_seq_length=max_seq_length, load_in_4bit=True)
+    FastModel.for_inference(model)
+    answer = make_answer(model, tokenizer)
     results = {}
-    if adapter:
-        with model.disable_adapter():
-            results["base"] = run("base")
-        results["tuned"] = run("tuned")
-    else:
-        results["base"] = run("base")
+    if not adapter:
+        results["base"] = run_prompts(prompts, answer, "base")
+        return results
+    with model.disable_adapter():
+        results["base"] = run_prompts(prompts, answer, "base")
+    results["tuned"] = run_prompts(prompts, answer, "tuned")
+    if abliteration:
+        model.load_adapter(abliteration, adapter_name="abliteration")
+        model.base_model.set_adapter(["default", "abliteration"])
+        results["abliterated"] = run_prompts(prompts, answer, "abliterated")
     return results
+
+
+def kaggle_eval(config, out, prompts):
+    """Eval stage on Kaggle: fetch the adapters named in the config from the scratch repo."""
+    import yaml
+    from huggingface_hub import HfApi, snapshot_download
+    cfg = yaml.safe_load(open(config))
+    api = HfApi()
+    repo = f"{api.whoami()['name']}/{cfg['hf_repo']}"
+    files = api.list_repo_files(repo)
+    local = "/kaggle/working/downloaded"
+    folder = "smoke" if cfg.get("smoke") else "final"
+    if not any(f.startswith(folder + "/") for f in files):
+        raise SystemExit(f"No {folder}/ adapter in {repo} yet.")
+    abl = "abliteration" if any(f.startswith("abliteration/") for f in files) else None
+    snapshot_download(repo, allow_patterns=[f"{folder}/*"] + ([f"{abl}/*"] if abl else []), local_dir=local)
+    results = generate_hf(prompts, cfg["base_model"], f"{local}/{folder}", cfg["max_seq_length"] * 2,
+                          abliteration=f"{local}/{abl}" if abl else None)
+    for label, rows in results.items():
+        write_jsonl(os.path.join(out, f"{label}.jsonl"), rows)
+    score([os.path.join(out, f"{label}.jsonl") for label in results])
+    compare(os.path.join(out, "base.jsonl"), os.path.join(out, "tuned.jsonl"), os.path.join(out, "compare.md"))
+    if "abliterated" in results:
+        compare(os.path.join(out, "tuned.jsonl"), os.path.join(out, "abliterated.jsonl"),
+                os.path.join(out, "compare_abliterated.md"))
+    api.upload_folder(repo_id=repo, folder_path=out, path_in_repo=f"evals/{cfg['run_name']}")
 
 
 def generate_openai(prompts, base_url, label, model_name):
@@ -173,6 +221,10 @@ def compare(path_a, path_b, out):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
+    k = sub.add_parser("kaggle", help="eval stage on Kaggle: adapters come from the scratch repo")
+    k.add_argument("--config", required=True)
+    k.add_argument("--out", required=True)
+    k.add_argument("--prompts", default=os.path.join(os.path.dirname(__file__), "..", "evals", "prompts.jsonl"))
     g = sub.add_parser("generate")
     g.add_argument("--backend", choices=["hf", "openai"], required=True)
     g.add_argument("--prompts", default=os.path.join(os.path.dirname(__file__), "..", "evals", "prompts.jsonl"))
@@ -191,7 +243,9 @@ def main():
     c.add_argument("--out")
     args = p.parse_args()
 
-    if args.cmd == "generate":
+    if args.cmd == "kaggle":
+        kaggle_eval(args.config, args.out, load_jsonl(args.prompts))
+    elif args.cmd == "generate":
         prompts = load_jsonl(args.prompts)
         if args.backend == "hf":
             results = generate_hf(prompts, args.base_model, args.adapter, args.max_seq_length)

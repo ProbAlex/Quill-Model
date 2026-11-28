@@ -20,7 +20,7 @@ save_steps: 5
 max_hours: 2.0
 seed: 3407
 
-hf_repo: quill-mini-scratch
+hf_repo: quill-v2-scratch
 
 # Same sources as sft_v1, so every converter and column mapping gets exercised.
 datasets:
@@ -32,4 +32,11 @@ datasets:
   - {id: HuggingFaceTB/smoltalk, config: smol-constraints}
   - {id: HuggingFaceTB/smoltalk, config: everyday-conversations}
   - {id: HuggingFaceH4/ultrachat_200k, split: train_sft}
-  - mlabonne/FineTome-100k
+  - id: euclaise/WritingPrompts_curated
+    where: {comment_score: {min: 50}}
+    columns: {user: prompt, assistant: body}
+    user_prefix: "Write a short story based on this prompt:\n\n"
+    drop_pattern: " n't| , | \\.\\s|``"
+  - id: HuggingFaceTB/smoltalk
+    config: smol-magpie-ultra
+    where: {quality: [good, excellent], category: [creative-writing, editing, advice-seeking, role-playing, brainstorming]}

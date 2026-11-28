@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from prepare_data import Skip, load_spec, normalize_spec, to_messages  # noqa: E402
-from evaluate import CHECKS, run_checks  # noqa: E402
+from evaluate import CHECKS, run_checks, visible_text  # noqa: E402
 
 
 # --- formats -----------------------------------------------------------------
@@ -112,6 +112,25 @@ def test_load_spec_reports_too_long():
     assert len(texts) == 1 and report["skipped"] == {"too long": 4}
 
 
+def test_where_filters_by_value_and_min():
+    rows = [{"prompt": "q", "response": "a", "quality": "good", "score": "60"},
+            {"prompt": "q", "response": "a", "quality": "poor", "score": "90"},
+            {"prompt": "q", "response": "a", "quality": "good", "score": "10"}]
+    spec = {"id": "fake", "rows": None, "where": {"quality": ["good"], "score": {"min": 50}}}
+    texts, _, report = load_spec(spec, FakeTokenizer(), 100, seed=0, stream=iter(rows))
+    assert len(texts) == 1 and report["skipped"] == {"filtered by quality": 1, "filtered by score": 1}
+
+
+def test_user_prefix_and_drop_pattern():
+    rows = [{"prompt": " A dragon retires.", "response": "She sold the hoard."},
+            {"prompt": "x", "response": "I do n't know , really"}]
+    spec = {"id": "fake", "rows": None, "user_prefix": "Write a story: ", "drop_pattern": r" n't| , "}
+    _, convos, report = load_spec(spec, FakeTokenizer(), 100, seed=0, stream=iter(rows))
+    assert convos == [[{"role": "user", "content": "Write a story: A dragon retires."},
+                       {"role": "assistant", "content": "She sold the hoard."}]]
+    assert report["skipped"] == {"matches drop_pattern": 1}
+
+
 def test_repeat_must_be_positive_int():
     assert normalize_spec("a/b")["repeat"] == 1
     with pytest.raises(ValueError):
@@ -123,7 +142,29 @@ REQUIRED = {"run_name", "base_model", "max_seq_length", "grad_accum", "epochs", 
             "lora_r", "save_steps", "max_hours", "seed", "hf_repo", "datasets"}
 
 
-@pytest.mark.parametrize("path", sorted(glob.glob(os.path.join(ROOT, "configs", "*.yaml"))))
+TRAIN_CONFIGS = [os.path.join(ROOT, "configs", n) for n in ("smoke.yaml", "sft_v1.yaml")]
+ABLITERATE_CONFIGS = sorted(glob.glob(os.path.join(ROOT, "configs", "abliterate*.yaml")))
+
+
+def test_every_config_is_tested():
+    assert set(glob.glob(os.path.join(ROOT, "configs", "*.yaml"))) == set(TRAIN_CONFIGS + ABLITERATE_CONFIGS)
+
+
+@pytest.mark.parametrize("path", ABLITERATE_CONFIGS)
+def test_abliterate_config(path):
+    cfg = yaml.safe_load(open(path))
+    for key in ("base_model", "checkpoint_file", "weight_name", "hf_repo", "output_folder", "harmful", "harmless",
+                "n_direction", "n_eval", "n_kl", "n_verify", "direction_layers", "first_window", "first_alpha",
+                "windows", "alphas", "max_kl", "max_hours", "batch_size", "max_new_tokens"):
+        assert key in cfg, key
+    assert cfg["max_hours"] < 12 and "{i}" in cfg["weight_name"]
+    for start, end in cfg["windows"] + [cfg["first_window"]]:
+        assert 0 <= start < end <= 24
+    assert all(0 <= k < 24 for k in cfg["direction_layers"])
+    assert cfg["n_verify"] <= cfg["n_eval"]
+
+
+@pytest.mark.parametrize("path", TRAIN_CONFIGS)
 def test_config_is_complete(path):
     cfg = yaml.safe_load(open(path))
     assert REQUIRED <= set(cfg), REQUIRED - set(cfg)
@@ -155,3 +196,14 @@ def test_checks_behave():
     assert CHECKS["exclude"]("Waterloo", {"words": ["water"]})
     assert CHECKS["json"]('```json\n{"a": 1}\n```', {})
     assert not CHECKS["no_dashes"]("well — no", {})
+
+
+@pytest.mark.parametrize("raw, visible", [
+    ("<|message_model|><|content_thinking|>plan<|end_message|><|message_model|><|content_text|>Hi.<|end_message|>"
+     "<|content_model_end_sampling|>", "Hi."),
+    ("<|message_model|><|content_text|>Cut off mid", "Cut off mid"),
+    ("<|message_model|><|content_thinking|>still thinking", ""),
+    ("plain", "plain"),
+])
+def test_visible_text_drops_reasoning(raw, visible):
+    assert visible_text(raw) == visible

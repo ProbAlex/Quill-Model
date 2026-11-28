@@ -1,0 +1,38 @@
+# Quill v2 abliteration. Runs on Kaggle 2x T4 after the SFT run has uploaded
+# its adapter to <hf_repo>/final. Edits only the attention output projections
+# (attn.wo_ud), like the published Inkling 2 Mini abliterations; the MoE
+# experts are untouched. See src/abliterate.py for the method.
+
+run_name: quill-v2-abliterate
+base_model: unsloth/Inkling-2-Mini
+checkpoint_file: model-00001-of-00001.safetensors   # exact BF16 attention weights come from here
+weight_name: "model.llm.layers.{i}.attn.wo_ud.weight"
+hf_repo: quill-v2-scratch
+adapter_folder: final          # the SFT adapter to abliterate
+output_folder: abliteration    # where the rank-1 adapter and report are uploaded
+allow_base_fallback: false
+
+max_seq_length: 1024
+batch_size: 8
+seed: 3407
+max_hours: 10.5
+
+# Prompt sets. Directions use the train splits; scoring uses the test splits.
+harmful:  {id: mlabonne/harmful_behaviors, revision: 01cead01398926d81f7c52bdb790ee8cf77ebba7, column: text}
+harmless: {id: mlabonne/harmless_alpaca, revision: 02c6a92cfcf11bb0c387334f8146d149d65b587f, column: text}
+n_direction: 256   # prompts per set for the mean hidden states
+n_eval: 64         # held-out harmful prompts for the refusal rate
+n_kl: 64           # held-out harmless prompts for the KL check
+n_verify: 16       # prompts for the saved-adapter check
+max_new_tokens: 40
+
+# Search. Layers are 0-23; windows are [start, end). Stage 1 picks the
+# direction at first_window / first_alpha; stage 2 tries every window and
+# alpha for that direction. Published Inkling edits used layers 9-18 at
+# alpha 2.5 and layers 4-23.
+direction_layers: [8, 10, 12, 14, 16, 18]
+first_window: [4, 22]
+first_alpha: 1.5
+windows: [[9, 19], [6, 20], [4, 24]]
+alphas: [1.0, 1.5, 2.0, 2.5]
+max_kl: 0.5        # candidates above this KL only win if nothing is below it

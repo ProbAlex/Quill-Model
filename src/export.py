@@ -11,14 +11,20 @@ Runs on a CPU machine with lots of disk (~400 GB for every quant). It never
 loads the whole model into RAM: llama.cpp converts the LoRA, merges it into
 ggml-org's BF16 GGUF of the base, then quantizes, all streaming from disk.
 
-    python src/export.py check   --adapter hf://USER/quill-mini-scratch/smoke
+    S=hf://USER/quill-v2-scratch
+    python src/export.py check   --adapter $S/smoke
     python src/export.py tools                     # build pinned llama.cpp
     python src/export.py base                      # download BF16 base GGUF, mmproj, imatrix
-    python src/export.py merge   --adapter hf://USER/quill-mini-scratch/final
-    python src/export.py verify  --adapter hf://USER/quill-mini-scratch/final
+    python src/export.py merge   --adapter $S/final
+    python src/export.py verify  --adapter $S/final
     python src/export.py quantize [--types Q4_K_M Q8_0]
     python src/export.py test                      # generate a few lines with the Q4_K_M
-    python src/export.py upload  --gguf-repo USER/Quill-Mini-GGUF --lora-repo USER/Quill-Mini-LoRA
+    python src/export.py upload  --adapter $S/final --gguf-repo USER/Quill-v2-GGUF --lora-repo USER/Quill-v2-LoRA
+
+The abliterated variant stacks both adapters and uses its own name:
+
+    python src/export.py merge --adapter $S/final --adapter $S/abliteration --name Quill-v2-abliterated
+    (then verify / quantize / test / upload with the same --name)
 """
 import argparse, json, os, re, shutil, struct, subprocess, sys
 
@@ -29,7 +35,7 @@ BASE_GGUF_REPO = "ggml-org/Inkling-2-Mini-GGUF"
 BASE_GGUF = "Inkling-2-Mini-BF16.gguf"
 MMPROJ = ["mmproj-Inkling-2-Mini-BF16.gguf", "mmproj-Inkling-2-Mini-Q8_0.gguf"]
 IMATRIX = "imatrix.gguf"   # computed by ggml-org on the base model; disclosed in the model card
-NAME = "Quill-Mini"
+NAME = "Quill-v2"
 
 # Largest to smallest. IQ1/IQ2 types need an importance matrix.
 QUANTS = ["Q8_0", "Q6_K", "Q5_K_M", "Q5_K_S", "Q4_K_M", "Q4_K_S", "Q4_0", "IQ4_NL", "IQ4_XS",
@@ -119,19 +125,29 @@ def base():
         hf_hub_download(BASE_GGUF_REPO, f, local_dir=os.path.join(WORK, "base"))
 
 
-def merge(adapter):
+def out_dir(name):
+    return os.path.join(WORK, "gguf", name)
+
+
+def merge(adapters, name):
+    """Convert each adapter to a LoRA GGUF and add them all to the BF16 base in one pass."""
     py = os.path.join(WORK, "venv", "bin", "python")
-    lora_gguf = os.path.join(WORK, f"{NAME}-LoRA-BF16.gguf")
-    run(py, os.path.join(LLAMA, "convert_lora_to_gguf.py"), adapter, "--base-model-id", BASE_ID,
-        "--outtype", "bf16", "--outfile", lora_gguf)
-    out = os.path.join(WORK, "gguf", f"{NAME}-BF16.gguf")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
+    loras = []
+    for adapter in adapters:
+        tag = os.path.basename(os.path.normpath(adapter))
+        lora_gguf = os.path.join(WORK, "lora", f"{tag}-LoRA-BF16.gguf")
+        os.makedirs(os.path.dirname(lora_gguf), exist_ok=True)
+        run(py, os.path.join(LLAMA, "convert_lora_to_gguf.py"), adapter, "--base-model-id", BASE_ID,
+            "--outtype", "bf16", "--outfile", lora_gguf)
+        loras.append(lora_gguf)
+    out = os.path.join(out_dir(name), f"{name}-BF16.gguf")
+    os.makedirs(out_dir(name), exist_ok=True)
     run(os.path.join(BIN, "llama-export-lora"), "-m", os.path.join(WORK, "base", BASE_GGUF),
-        "--lora", lora_gguf, "-o", out)
+        "--lora", ",".join(loras), "-o", out)
     print("Merged:", out)
 
 
-def verify(adapter=None):
+def verify(adapters, name):
     """Compare every tensor of the merged BF16 GGUF with the base, byte by byte, via mmap."""
     try:
         import numpy as np
@@ -140,7 +156,7 @@ def verify(adapter=None):
         py = os.path.join(WORK, "venv", "bin", "python")
         os.execv(py, [py, os.path.abspath(__file__), *sys.argv[1:]])
     base = {t.name: t for t in GGUFReader(os.path.join(WORK, "base", BASE_GGUF)).tensors}
-    merged = GGUFReader(os.path.join(WORK, "gguf", f"{NAME}-BF16.gguf")).tensors
+    merged = GGUFReader(os.path.join(out_dir(name), f"{name}-BF16.gguf")).tensors
     chunk = 1 << 26
     kinds, problems = {}, []
     for t in merged:
@@ -163,18 +179,18 @@ def verify(adapter=None):
     changed_kinds = [k for k, (c, _) in kinds.items() if c]
     if not changed_kinds:
         sys.exit("FAIL: no tensor changed. The adapter was not applied.")
-    if adapter and adapter_has_experts(adapter) and not any("exps" in k for k in changed_kinds):
+    if any(adapter_has_experts(a) for a in adapters) and not any("exps" in k for k in changed_kinds):
         sys.exit("FAIL: the adapter trains expert weights, but no *exps* tensor changed. "
                  "llama.cpp dropped the expert deltas.")
     print("OK: deltas reached", ", ".join(sorted(changed_kinds)))
 
 
-def quantize(types):
-    src = os.path.join(WORK, "gguf", f"{NAME}-BF16.gguf")
+def quantize(types, name):
+    src = os.path.join(out_dir(name), f"{name}-BF16.gguf")
     known = subprocess.run([os.path.join(BIN, "llama-quantize"), "--help"], capture_output=True, text=True)
     listing = known.stdout + known.stderr
     for t in types:
-        out = os.path.join(WORK, "gguf", f"{NAME}-{t}.gguf")
+        out = os.path.join(out_dir(name), f"{name}-{t}.gguf")
         if os.path.exists(out):
             print("exists, skipping:", out)
             continue
@@ -190,12 +206,12 @@ def smoke_test(gguf):
         "-p", "Write the opening line of a story set in a lighthouse.")
 
 
-def upload(gguf_repo, lora_repo, adapter, card):
+def upload(gguf_repo, lora_repo, adapter, card, name):
     from huggingface_hub import HfApi
     api = HfApi()
     if lora_repo and adapter:
         api.create_repo(lora_repo, exist_ok=True)
-        stage = os.path.join(WORK, "stage-lora")
+        stage = os.path.join(WORK, f"stage-{name}-lora")
         shutil.rmtree(stage, ignore_errors=True)
         shutil.copytree(adapter, stage, ignore=shutil.ignore_patterns("checkpoint-*", "*.pt", "rng_state*"))
         shutil.copy(card, os.path.join(stage, "README.md"))
@@ -203,14 +219,14 @@ def upload(gguf_repo, lora_repo, adapter, card):
         api.upload_folder(repo_id=lora_repo, folder_path=stage, commit_message="Quill LoRA adapter")
     if gguf_repo:
         api.create_repo(gguf_repo, exist_ok=True)
-        stage = os.path.join(WORK, "stage-gguf")   # hard links, so no extra disk space
+        stage = os.path.join(WORK, f"stage-{name}")   # hard links, so no extra disk space
         shutil.rmtree(stage, ignore_errors=True)
         os.makedirs(stage)
         with open(card) as f:
             text = f.read().replace("library_name: peft", "library_name: gguf", 1)
         with open(os.path.join(stage, "README.md"), "w") as f:
             f.write(text)
-        files = [os.path.join(WORK, "gguf", f) for f in sorted(os.listdir(os.path.join(WORK, "gguf"))) if f.endswith(".gguf")]
+        files = [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name))) if f.endswith(".gguf")]
         files += [os.path.join(WORK, "base", f) for f in MMPROJ]   # vision is not trained: base projector as is
         for path in files:
             if os.path.getsize(path) > MAX_FILE:
@@ -224,7 +240,9 @@ def upload(gguf_repo, lora_repo, adapter, card):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("step", choices=["check", "tools", "base", "merge", "verify", "quantize", "test", "upload"])
-    p.add_argument("--adapter", help="local folder or hf://user/repo/subfolder")
+    p.add_argument("--adapter", action="append", default=[],
+                   help="local folder or hf://user/repo/subfolder; repeat to stack adapters")
+    p.add_argument("--name", default=NAME, help="release name, e.g. Quill-v2-abliterated")
     p.add_argument("--types", nargs="+", default=QUANTS)
     p.add_argument("--gguf", help="test: GGUF file to load")
     p.add_argument("--gguf-repo")
@@ -232,21 +250,22 @@ def main():
     p.add_argument("--card", default=os.path.join(os.path.dirname(__file__), "..", "model_card", "README.md"))
     a = p.parse_args()
     if a.step == "check":
-        check(fetch_adapter(a.adapter))
+        for adapter in a.adapter:
+            check(fetch_adapter(adapter))
     elif a.step == "tools":
         tools()
     elif a.step == "base":
         base()
     elif a.step == "merge":
-        merge(fetch_adapter(a.adapter))
+        merge([fetch_adapter(x) for x in a.adapter], a.name)
     elif a.step == "verify":
-        verify(fetch_adapter(a.adapter) if a.adapter else None)
+        verify([fetch_adapter(x) for x in a.adapter], a.name)
     elif a.step == "quantize":
-        quantize(a.types)
+        quantize(a.types, a.name)
     elif a.step == "test":
-        smoke_test(a.gguf or os.path.join(WORK, "gguf", f"{NAME}-Q4_K_M.gguf"))
+        smoke_test(a.gguf or os.path.join(out_dir(a.name), f"{a.name}-Q4_K_M.gguf"))
     else:
-        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter) if a.adapter else None, a.card)
+        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter[0]) if a.adapter else None, a.card, a.name)
 
 
 if __name__ == "__main__":
