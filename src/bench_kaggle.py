@@ -86,6 +86,25 @@ def pip(*pkgs):
 # ---------------------------------------------------------------------------
 # llama.cpp and the server
 # ---------------------------------------------------------------------------
+def cuda_cmake_flags():
+    """Kaggle's image has no libcuda stub where CMake's FindCUDAToolkit looks, so ggml's CUDA::cuda_driver
+    target goes missing. Point CMake at the real driver library, or build without VMM (a slower memory pool
+    that needs no libcuda at link time)."""
+    flags = []
+    nvcc = shutil.which("nvcc") or "/usr/local/cuda/bin/nvcc"
+    if os.path.exists(nvcc):
+        flags.append(f"-DCMAKE_CUDA_COMPILER={nvcc}")
+    patterns = ["/usr/local/cuda/lib64/stubs/libcuda.so", "/usr/local/cuda/targets/*/lib/stubs/libcuda.so",
+                "/usr/lib/x86_64-linux-gnu/libcuda.so*", "/usr/local/nvidia/lib64/libcuda.so*",
+                "/usr/lib64/libcuda.so*"]
+    found = [p for pat in patterns for p in sorted(glob.glob(pat))]
+    if found:
+        flags.append(f"-DCUDA_cuda_driver_LIBRARY={found[0]}")
+    else:
+        flags.append("-DGGML_CUDA_NO_VMM=ON")
+    return flags  # the caller retries with GGML_CUDA_NO_VMM if this set fails
+
+
 def llama_server():
     """CUDA llama-server for the T4 (sm_75). Built once, then cached in the scratch repo."""
     from huggingface_hub import HfApi, hf_hub_download
@@ -104,9 +123,20 @@ def llama_server():
         print("No cached build, compiling:", type(e).__name__)
     src = os.path.join(TMP, "llama.cpp")
     sh(f"git clone -q {LLAMA_CPP_REPO} {src} && git -C {src} checkout -q {LLAMA_CPP_SHA}")
-    sh(f"cd {src} && cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 -DBUILD_SHARED_LIBS=OFF "
-       f"-DLLAMA_CURL=OFF -DCMAKE_BUILD_TYPE=Release > /dev/null && cmake --build build -j {os.cpu_count()} "
-       f"--target llama-server 2>&1 | tail -3")
+    log = os.path.join(TMP, "llama-build.log")
+    attempts = [cuda_cmake_flags(), ["-DGGML_CUDA_NO_VMM=ON"]]
+    for i, flags in enumerate(attempts):
+        print("CUDA flags:", " ".join(flags) or "(none)")
+        sh(f"rm -rf {src}/build")
+        r = subprocess.run(f"cd {src} && cmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 "
+                           f"-DBUILD_SHARED_LIBS=OFF -DLLAMA_CURL=OFF -DCMAKE_BUILD_TYPE=Release {' '.join(flags)} "
+                           f"> {log} 2>&1 && cmake --build build -j {os.cpu_count()} --target llama-server "
+                           f">> {log} 2>&1", shell=True)
+        sh(f"tail -25 {log}")
+        if r.returncode == 0:
+            break
+        if i == len(attempts) - 1:
+            raise RuntimeError("llama-server build failed; see the log above")
     os.makedirs(os.path.dirname(binary), exist_ok=True)
     shutil.copy(os.path.join(src, "build", "bin", "llama-server"), binary)
     archive = os.path.join(TMP, os.path.basename(BIN_ARCHIVE))
