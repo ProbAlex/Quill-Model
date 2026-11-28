@@ -18,7 +18,7 @@ Three steps:
 """
 import argparse, json, os, re, sys
 
-GEN = {"max_new_tokens": 1024, "temperature": 0.7, "top_p": 0.95, "reasoning_effort": "none"}
+GEN = {"max_new_tokens": 900, "temperature": 0.7, "top_p": 0.95, "reasoning_effort": "none"}
 
 
 def load_jsonl(path):
@@ -93,24 +93,29 @@ def visible_text(raw):
     return MARKER_RE.sub("", text).strip()
 
 
-def make_answer(model, tokenizer):
-    def answer(messages):
-        inputs = tokenizer.apply_chat_template(
-            messages, add_generation_prompt=True, tokenize=True, return_dict=True,
-            return_tensors="pt", reasoning_effort=GEN["reasoning_effort"]).to("cuda")
-        out = model.generate(**inputs, max_new_tokens=GEN["max_new_tokens"], do_sample=True,
-                             temperature=GEN["temperature"], top_p=GEN["top_p"])
-        raw = tokenizer.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=False)
-        return visible_text(raw), raw
-    return answer
-
-
-def run_prompts(prompts, answer, label):
+def run_prompts(prompts, model, processor, label, batch_size=8):
+    """Answer prompts in left-padded batches; generation on 2x T4 is slow one at a time."""
+    import time
+    tok = getattr(processor, "tokenizer", processor)
+    tok.padding_side = "left"
+    if tok.pad_token is None:
+        tok.pad_token = tok.eos_token
     rows = []
-    for p in prompts:
-        text, raw = answer(p["messages"])
-        rows.append({**p, "label": label, "output": text, "raw": raw})
-        print(f"[{label}] {p['id']}: {len(text.split())} words")
+    for i in range(0, len(prompts), batch_size):
+        batch = prompts[i:i + batch_size]
+        texts = [processor.apply_chat_template(p["messages"], tokenize=False, add_generation_prompt=True,
+                                               reasoning_effort=GEN["reasoning_effort"]) for p in batch]
+        enc = tok(texts, add_special_tokens=False, padding=True, return_tensors="pt").to("cuda")
+        t0 = time.time()
+        out = model.generate(**enc, max_new_tokens=GEN["max_new_tokens"], do_sample=True,
+                             temperature=GEN["temperature"], top_p=GEN["top_p"], pad_token_id=tok.pad_token_id)
+        new = out[:, enc["input_ids"].shape[1]:]
+        print(f"[{label}] batch {i // batch_size + 1}: {new.numel() / (time.time() - t0):.1f} tok/s")
+        for p, row in zip(batch, new):
+            raw = tok.decode(row, skip_special_tokens=False)
+            text = visible_text(raw)
+            rows.append({**p, "label": label, "output": text, "raw": raw})
+            print(f"[{label}] {p['id']}: {len(text.split())} words")
     return rows
 
 
@@ -120,18 +125,17 @@ def generate_hf(prompts, base_model, adapter, max_seq_length, abliteration=None)
     model, tokenizer = FastModel.from_pretrained(
         model_name=adapter or base_model, max_seq_length=max_seq_length, load_in_4bit=True)
     FastModel.for_inference(model)
-    answer = make_answer(model, tokenizer)
     results = {}
     if not adapter:
-        results["base"] = run_prompts(prompts, answer, "base")
+        results["base"] = run_prompts(prompts, model, tokenizer, "base")
         return results
     with model.disable_adapter():
-        results["base"] = run_prompts(prompts, answer, "base")
-    results["tuned"] = run_prompts(prompts, answer, "tuned")
+        results["base"] = run_prompts(prompts, model, tokenizer, "base")
+    results["tuned"] = run_prompts(prompts, model, tokenizer, "tuned")
     if abliteration:
         model.load_adapter(abliteration, adapter_name="abliteration")
         model.base_model.set_adapter(["default", "abliteration"])
-        results["abliterated"] = run_prompts(prompts, answer, "abliterated")
+        results["abliterated"] = run_prompts(prompts, model, tokenizer, "abliterated")
     return results
 
 

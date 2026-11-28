@@ -207,3 +207,26 @@ def test_checks_behave():
 ])
 def test_visible_text_drops_reasoning(raw, visible):
     assert visible_text(raw) == visible
+
+
+# --- Kaggle push helper ------------------------------------------------------------
+def test_kaggle_build_embeds_code_and_stage(tmp_path):
+    import kaggle_run
+    kaggle_run.build("train", "someone/quill-v2", str(tmp_path))
+    nb = json.load(open(tmp_path / "quill.ipynb"))
+    sources = ["".join(c["source"]) for c in nb["cells"]]
+    assert any('STAGE    = "train"' in s for s in sources)
+    code = next(s for s in sources if "QUILL:CODE" in s)
+    assert code.startswith("import json\n# QUILL:CODE (embedded") and "src/train.py" in code
+    meta = json.load(open(tmp_path / "kernel-metadata.json"))
+    assert meta["is_private"] is True and meta["enable_gpu"] is True
+
+
+def test_kaggle_build_refuses_tokens(tmp_path, monkeypatch):
+    import kaggle_run
+    fake_root = tmp_path / "repo"
+    (fake_root / "src").mkdir(parents=True)
+    (fake_root / "src" / "leak.py").write_text("TOKEN = 'hf_" + "a" * 30 + "'\n")
+    monkeypatch.setattr(kaggle_run, "ROOT", str(fake_root))
+    with pytest.raises(SystemExit):
+        kaggle_run.build("smoke", "someone/quill-v2", str(tmp_path))
