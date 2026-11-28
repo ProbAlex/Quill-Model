@@ -1,0 +1,66 @@
+# Quill SFT v1: writing, conversation and instruction following.
+#
+# Budget math (check it against the smoke run's measured s/step):
+#   ~4,300 examples / grad_accum 4  ~= 1,075 optimizer steps
+#   Unsloth quotes ~28 s/step at 1024 tokens on 2x T4. Most rows here are
+#   under 1,000 tokens, so expect 30-45 s/step: 9-13 hours, i.e. one or two
+#   Kaggle sessions (12 h cap each, ~30 GPU hours per week). The run resumes
+#   from the last checkpoint uploaded to hf_repo.
+#
+# Changing anything below after the first checkpoint makes resume refuse to
+# continue. Start a new hf_repo (or bump run_name) instead.
+
+run_name: sft_v1
+base_model: unsloth/Inkling-2-Mini   # same weights as thinkingmachines/Inkling-2-Mini (NVFP4)
+smoke: false
+
+max_seq_length: 2048   # the Gutenberg chapters need it: 0% fit at 1024, ~20% at 2048
+grad_accum: 4          # examples per optimizer step (batch size stays 1)
+epochs: 1
+max_steps: null        # null = computed from the data
+learning_rate: 2.0e-5  # notebook default for long runs; first thing to ablate
+lora_r: 8
+lora_alpha: 8
+finetune_mlp_modules: true   # the MoE experts; see README "Export risk"
+save_steps: 50
+max_hours: 11.0        # stop and save before Kaggle's 12-hour limit
+seed: 3407
+
+# Private scratch repo for checkpoints and the final adapter.
+# No "user/" prefix: your Hugging Face username is added automatically.
+hf_repo: quill-mini-scratch
+
+datasets:
+  # Writing. Human-written Gutenberg chapters; prompt -> chosen. Only chapters
+  # that fit in 2048 tokens survive (~250 rows), so they are repeated twice.
+  - id: jondurbin/gutenberg-dpo-v0.1
+    rows: null
+    repeat: 2
+    columns: {user: prompt, assistant: chosen}
+    shareable: true
+  - id: nbeerbower/gutenberg2-dpo
+    rows: null
+    repeat: 2
+    columns: {user: prompt, assistant: chosen}
+    shareable: true
+
+  # Instruction and rule following (verifiable constraints).
+  - id: allenai/tulu-3-sft-personas-instruction-following
+    rows: 1200
+    shareable: true
+  - id: HuggingFaceTB/smoltalk
+    config: smol-constraints
+    rows: 800
+
+  # Conversation.
+  - id: HuggingFaceTB/smoltalk
+    config: everyday-conversations
+    rows: 600
+  - id: HuggingFaceH4/ultrachat_200k
+    split: train_sft
+    rows: 800
+    shareable: true
+
+  # General slice so other skills do not drift.
+  - id: mlabonne/FineTome-100k
+    rows: 400

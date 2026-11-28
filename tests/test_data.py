@@ -1,0 +1,157 @@
+"""Tests for the row converters and config files. No GPU, torch or network needed.
+
+    pip install pytest pyyaml && pytest -q
+"""
+import glob, json, os, sys
+
+import pytest
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "src"))
+
+from prepare_data import Skip, load_spec, normalize_spec, to_messages  # noqa: E402
+from evaluate import CHECKS, run_checks  # noqa: E402
+
+
+# --- formats -----------------------------------------------------------------
+def test_messages_format():
+    row = {"messages": [{"role": "user", "content": "Hi"}, {"role": "assistant", "content": "Hello"}]}
+    messages, tools = to_messages(row)
+    assert [m["role"] for m in messages] == ["user", "assistant"] and tools is None
+
+
+def test_sharegpt_format():
+    row = {"conversations": [{"from": "human", "value": "Hi"}, {"from": "gpt", "value": "Hello"}]}
+    messages, _ = to_messages(row)
+    assert messages == [{"role": "user", "content": "Hi"}, {"role": "assistant", "content": "Hello"}]
+
+
+def test_instruction_input_output():
+    row = {"instruction": "Translate", "input": "chat", "output": "cat"}
+    messages, _ = to_messages(row)
+    assert messages[0]["content"] == "Translate\n\nchat" and messages[1]["content"] == "cat"
+
+
+def test_gutenberg_column_mapping():
+    row = {"prompt": "Write chapter one.", "chosen": "It was a cold morning.", "rejected": "slop", "id": "x"}
+    messages, _ = to_messages(row, {"user": "prompt", "assistant": "chosen"})
+    assert messages == [{"role": "user", "content": "Write chapter one."},
+                        {"role": "assistant", "content": "It was a cold morning."}]
+
+
+def test_missing_mapped_column_is_a_config_error():
+    with pytest.raises(ValueError):
+        to_messages({"prompt": "a"}, {"user": "prompt", "assistant": "chosen"})
+
+
+def test_system_column_is_prepended():
+    row = {"system": "Be brief.", "prompt": "Hi", "response": "Hello"}
+    messages, _ = to_messages(row)
+    assert messages[0] == {"role": "system", "content": "Be brief."}
+
+
+def test_think_tags_become_reasoning():
+    row = {"messages": [{"role": "user", "content": "2+2?"},
+                        {"role": "assistant", "content": "<think>add them</think>4"}]}
+    messages, _ = to_messages(row)
+    assert messages[1]["reasoning_content"] == "add them" and messages[1]["content"] == "4"
+
+
+def test_trailing_user_turn_is_dropped():
+    row = {"messages": [{"role": "user", "content": "a"}, {"role": "assistant", "content": "b"},
+                        {"role": "user", "content": "c"}]}
+    messages, _ = to_messages(row)
+    assert messages[-1]["role"] == "assistant"
+
+
+@pytest.mark.parametrize("row", [
+    {"messages": [{"role": "user", "content": "a"}, {"role": "assistant", "content": ""}]},
+    {"messages": [{"role": "narrator", "content": "a"}]},
+    {"messages": [{"role": "user", "content": "a"}, {"role": "assistant", "content": "<|end_message|>"}]},
+    {"messages": [{"role": "user", "content": "a"}, {"role": "assistant", "content": "x</think>y"}]},
+    {"prompt": "", "response": "b"},
+])
+def test_bad_rows_are_skipped(row):
+    with pytest.raises(Skip):
+        to_messages(row)
+
+
+def test_tool_calls_are_converted():
+    row = {"messages": [
+        {"role": "user", "content": "weather?"},
+        {"role": "assistant", "content": "", "tool_calls": [{"function": {"name": "wx", "arguments": "{\"city\": \"Oslo\"}"}}]},
+        {"role": "tool", "content": "{\"t\": 3}"},
+        {"role": "assistant", "content": "3 degrees"}]}
+    messages, _ = to_messages(row)
+    assert messages[1]["tool_calls"][0]["function"] == {"name": "wx", "arguments": {"city": "Oslo"}}
+    assert messages[2]["name"] == "wx"
+
+
+# --- loading with a fake tokenizer -----------------------------------------------
+class FakeTokenizer:
+    """Counts words as tokens and renders messages as plain text."""
+    def apply_chat_template(self, messages, tokenize=False, add_generation_prompt=False, **kw):
+        return "\n".join(f"{m['role']}: {m['content']}" for m in messages)
+
+    def __call__(self, text, add_special_tokens=False):
+        class Out:
+            input_ids = text.split()
+        return Out()
+
+
+def test_load_spec_filters_long_rows_and_respects_rows():
+    rows = [{"prompt": "q", "response": "short answer"}] * 5 + [{"prompt": "q", "response": "word " * 500}] * 5
+    texts, convos, report = load_spec({"id": "fake", "rows": 3}, FakeTokenizer(), 100, seed=0, stream=iter(rows))
+    assert len(texts) == 3 and report["kept"] == 3
+
+
+def test_load_spec_reports_too_long():
+    rows = [{"prompt": "q", "response": "word " * 500}] * 4 + [{"prompt": "q", "response": "ok"}]
+    texts, _, report = load_spec({"id": "fake", "rows": None}, FakeTokenizer(), 100, seed=0, stream=iter(rows))
+    assert len(texts) == 1 and report["skipped"] == {"too long": 4}
+
+
+def test_repeat_must_be_positive_int():
+    assert normalize_spec("a/b")["repeat"] == 1
+    with pytest.raises(ValueError):
+        normalize_spec({"id": "a/b", "repeat": 0})
+
+
+# --- configs -----------------------------------------------------------------------
+REQUIRED = {"run_name", "base_model", "max_seq_length", "grad_accum", "epochs", "learning_rate",
+            "lora_r", "save_steps", "max_hours", "seed", "hf_repo", "datasets"}
+
+
+@pytest.mark.parametrize("path", sorted(glob.glob(os.path.join(ROOT, "configs", "*.yaml"))))
+def test_config_is_complete(path):
+    cfg = yaml.safe_load(open(path))
+    assert REQUIRED <= set(cfg), REQUIRED - set(cfg)
+    float(cfg["learning_rate"])
+    assert cfg["max_hours"] < 12, "Kaggle ends sessions at 12 hours"
+    for spec in cfg["datasets"]:
+        normalize_spec(spec)
+
+
+def test_smoke_config_is_small():
+    cfg = yaml.safe_load(open(os.path.join(ROOT, "configs", "smoke.yaml")))
+    assert cfg["smoke"] is True and cfg["max_steps"] <= 20
+
+
+# --- eval prompts ------------------------------------------------------------------
+def test_eval_prompts_are_valid():
+    rows = [json.loads(l) for l in open(os.path.join(ROOT, "evals", "prompts.jsonl"))]
+    assert len({r["id"] for r in rows}) == len(rows)
+    for r in rows:
+        assert r["category"] in {"writing", "conversation", "rules"}
+        assert r["messages"][-1]["role"] == "user"
+        for c in r.get("checks", []):
+            assert c["type"] in CHECKS
+
+
+def test_checks_behave():
+    assert run_checks("- a\n- b\n- c", [{"type": "bullets", "n": 3}]) == {"bullets#0": True}
+    assert not CHECKS["exclude"]("The water was cold", {"words": ["water"]})
+    assert CHECKS["exclude"]("Waterloo", {"words": ["water"]})
+    assert CHECKS["json"]('```json\n{"a": 1}\n```', {})
+    assert not CHECKS["no_dashes"]("well — no", {})

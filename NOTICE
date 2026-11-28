@@ -1,0 +1,30 @@
+Quill
+Copyright 2026 ProbAlex
+
+This repository is licensed under the Apache License 2.0 (see LICENSE), with
+the exceptions listed below.
+
+Base model
+  Quill is a fine-tune of Inkling 2 Mini by Thinking Machines Lab, Inc.,
+  released under the Apache License 2.0:
+  https://huggingface.co/thinkingmachines/Inkling-2-Mini
+  Use of the model is also subject to the Thinking Machines Model Acceptable
+  Use Policy: https://thinkingmachines.ai/model-acceptable-use-policy/
+
+Code adapted from Unsloth (LGPL-3.0)
+  notebooks/quill_kaggle_finetune.ipynb and src/train.py are adapted from
+  Unsloth's Kaggle fine-tuning notebook (https://github.com/unslothai/notebooks),
+  licensed under the GNU Lesser General Public License v3.0. These two files
+  stay under LGPL-3.0. The license texts are in LICENSES/LGPL-3.0.txt and
+  LICENSES/GPL-3.0.txt.
+  Training uses the Unsloth library (https://github.com/unslothai/unsloth).
+
+Tools
+  GGUF conversion and quantization use llama.cpp (MIT):
+  https://github.com/ggml-org/llama.cpp
+  The base BF16 GGUF, vision projector (mmproj) and importance matrix come
+  from https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF
+
+Datasets
+  Training data sources and their licenses are listed in data/DATASETS.md.
+  Rows in data/samples/ keep the license of the dataset they came from.

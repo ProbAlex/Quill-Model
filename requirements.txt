@@ -1,0 +1,18 @@
+# Training on Kaggle (2x T4). Kaggle's own torch and torchvision are kept.
+# These match the install cell in notebooks/quill_kaggle_finetune.ipynb, which
+# also saves `pip freeze` to /kaggle/working/pip-freeze.txt. After the first
+# good run, copy the exact versions of the unpinned lines from that file.
+transformers==5.24.0
+trl==1.15.0
+torchao>=0.16.0
+huggingface_hub>=0.34.0
+datasets>=4.7.0,<5.0.0
+bitsandbytes
+xformers
+triton
+unsloth_zoo @ git+https://github.com/unslothai/unsloth-zoo@50a3168279b597942e51af7df740f8db7bd5c855
+unsloth @ git+https://github.com/unslothai/unsloth@672d4209f551e54fbc02bb1febe89a40454dad4b
+pyyaml
+
+# Local only (tests, data dry runs, export): pip install pytest pyyaml datasets "transformers==5.24.0" huggingface_hub
+# The GGUF export installs llama.cpp's own Python requirements into a separate venv.

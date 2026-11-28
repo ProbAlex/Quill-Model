@@ -1,0 +1,37 @@
+# Secrets
+.env
+*.env
+kaggle.json
+.kaggle/
+hf_token*
+.huggingface/
+
+# Weights and training output
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+outputs/
+checkpoints/
+quill_lora/
+adapters/
+resume/
+
+# Data (only data/samples/ and data/DATASETS.md are tracked)
+data/*
+!data/DATASETS.md
+!data/samples/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
