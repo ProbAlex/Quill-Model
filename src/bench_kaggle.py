@@ -480,6 +480,8 @@ def main():
             print(f"=== {s}", flush=True)
             t0 = time.time()
             rows, summary = RUNNERS[s](a.limit)
+            if "skipped" in summary:   # write nothing, so a later run tries again
+                continue
             secs = time.time() - t0
             toks = sum(r.get("completion_tokens", 0) for r in rows)
             summary.update(n=len(rows), seconds=round(secs), completion_tokens=toks,
