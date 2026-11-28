@@ -120,17 +120,27 @@ class Quill:
         return {site: v / len(prompts) for site, v in sums.items()}
 
     # --- step 3: hooks that stand in for the weight edit -----------------------------
-    def set_ablation(self, r, window, alpha):
+    def set_ablation(self, r, window, alpha, mlp=False):
+        """Remove alpha * the r component from what each layer's attention writes to the
+        residual stream. mlp=True does the same to the MoE block's output: a diagnostic for
+        when attention alone is not enough (the exported adapter only covers attention)."""
         self.clear_ablation()
-        for i in range(*window):
-            lin = self.o_proj(i)
-            device = next(lin.parameters()).device
-            rr = r.to(device=device, dtype=self.torch.float32)
 
-            def f(module, inputs, output, rr=rr):
-                o = output.float()
-                return (o - alpha * (o @ rr).unsqueeze(-1) * rr).to(output.dtype)
-            self.handles.append(lin.register_forward_hook(f))
+        def project(o, rr):
+            of = o.float()
+            return (of - alpha * (of @ rr).unsqueeze(-1) * rr).to(o.dtype)
+
+        for i in range(*window):
+            modules = [self.o_proj(i)] + ([self.layers[i].mlp] if mlp else [])
+            for mod in modules:
+                device = next(mod.parameters()).device
+                rr = r.to(device=device, dtype=self.torch.float32)
+
+                def f(module, inputs, output, rr=rr):
+                    if isinstance(output, tuple):   # MoE blocks may also return router logits
+                        return (project(output[0], rr),) + tuple(output[1:])
+                    return project(output, rr)
+                self.handles.append(mod.register_forward_hook(f))
 
     def clear_ablation(self):
         for h in self.handles:
@@ -288,16 +298,17 @@ def main():
     print(f"baseline refusal rate {base_rate:.0%}")
     save_report()
 
-    def evaluate(site, window, alpha):
+    def evaluate(site, window, alpha, mlp=False):
         t = time.time()
-        q.set_ablation(directions[site], window, alpha)
+        q.set_ablation(directions[site], window, alpha, mlp=mlp)
         rate, samples = q.refusal_rate(harmful_test)
         kl = q.kl_from(base_lp, harmless_test)
         q.clear_ablation()
-        row = {"site": list(site), "window": list(window), "alpha": alpha, "refusal_rate": rate, "kl": kl,
-               "seconds": round(time.time() - t), "samples": samples[:3]}
+        row = {"site": list(site), "window": list(window), "alpha": alpha, "mlp": mlp, "refusal_rate": rate,
+               "kl": kl, "seconds": round(time.time() - t), "samples": samples[:3]}
         report["candidates"].append(row)
-        print(f"layer {site[0]} pass {site[1]}, window {window}, alpha {alpha}: refusals {rate:.0%}, KL {kl:.4f}")
+        print(f"layer {site[0]} pass {site[1]}, window {window}, alpha {alpha}{' +mlp' if mlp else ''}: "
+              f"refusals {rate:.0%}, KL {kl:.4f}")
         save_report()
         return row
 
@@ -324,6 +335,11 @@ def main():
     win = best(rows)
     report["chosen"] = {k: win[k] for k in ("site", "window", "alpha", "refusal_rate", "kl")}
     print("chosen:", report["chosen"])
+    # Diagnostic only: would also ablating the MoE outputs remove more refusals? The adapter
+    # below covers attention only, so a big gap here means the export needs expert edits too.
+    if not out_of_time():
+        diag = evaluate(tuple(win["site"]), tuple(win["window"]), win["alpha"], mlp=True)
+        report["mlp_diagnostic"] = {k: diag[k] for k in ("refusal_rate", "kl")}
 
     # Step 4: export as a rank-1 LoRA.
     r = directions[tuple(win["site"])]
@@ -336,11 +352,13 @@ def main():
     hook_rate, _ = q.refusal_rate(verify)
     q.clear_ablation()
     try:
-        q.model.load_adapter(out_dir, adapter_name="abliteration")
-        if sft_dir:
+        # PEFT's own loader: transformers' load_adapter wants a newer PEFT than Kaggle's pin.
+        from peft import PeftModel
+        if isinstance(q.model, PeftModel):
+            q.model.load_adapter(out_dir, adapter_name="abliteration")
             q.model.base_model.set_adapter(["default", "abliteration"])   # SFT + edit together
         else:
-            q.model.set_adapter("abliteration")
+            q.model = PeftModel.from_pretrained(q.model, out_dir, adapter_name="abliteration")
         saved_rate, saved_samples = q.refusal_rate(verify)
         report["verify"] = {"hook_refusal_rate": hook_rate, "saved_adapter_refusal_rate": saved_rate,
                             "match": abs(hook_rate - saved_rate) <= 0.15, "samples": saved_samples[:3]}
