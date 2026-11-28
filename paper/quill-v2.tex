@@ -98,7 +98,7 @@ We quantized the merged BF16 model to 24 GGUF formats from Q8\_0 (8.5 bits per w
 
 \subsection{Setup}
 
-Both models were evaluated as GGUF files at the same quantization (Q4\_K\_M), each quantized with the same importance matrix published with the base model, so that differences come from the fine-tune and not from the calibration. Both were served by the same build of llama.cpp (commit \texttt{8e23278}) on two T4 GPUs, with identical decoding settings and seeds, \tbd{N} parallel request slots of 5,120 tokens each, and an 8-bit (\texttt{q8\_0}) KV cache. We used a chat template that opens the answer channel at thinking effort 0. With the stock template the base model often writes a hidden reasoning section first even at effort 0, which would mix a difference in reasoning budget into every comparison; Quill was trained without reasoning sections.
+Both models were evaluated as GGUF files at the same quantization (Q4\_K\_M), each quantized with the same importance matrix published with the base model, so that differences come from the fine-tune and not from the calibration. Both were served by the same build of llama.cpp (commit \texttt{8e23278}) on two T4 GPUs, with identical decoding settings and seeds, 24 parallel request slots of 5,120 tokens each, and an 8-bit (\texttt{q8\_0}) KV cache. We used a chat template that opens the answer channel at thinking effort 0. With the stock template the base model often writes a hidden reasoning section first even at effort 0, which would mix a difference in reasoning budget into every comparison; Quill was trained without reasoning sections.
 
 \subsection{Benchmarks}
 
