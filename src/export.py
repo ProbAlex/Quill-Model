@@ -110,7 +110,7 @@ def tools():
     run("git", "-C", LLAMA, "fetch", "origin", LLAMA_CPP_SHA)
     run("git", "-C", LLAMA, "checkout", "--detach", LLAMA_CPP_SHA)
     run("cmake", "-S", LLAMA, "-B", os.path.join(LLAMA, "build"), "-DCMAKE_BUILD_TYPE=Release")
-    run("cmake", "--build", os.path.join(LLAMA, "build"), "-j", os.cpu_count(), "--target",
+    run("cmake", "--build", os.path.join(LLAMA, "build"), "-j", min(6, os.cpu_count()), "--target",   # more jobs can run a 16 GB laptop out of memory
         "llama-quantize", "llama-export-lora", "llama-server", "llama-cli", "llama-imatrix", "llama-gguf-split")
     venv = os.path.join(WORK, "venv")
     if not os.path.isdir(venv):

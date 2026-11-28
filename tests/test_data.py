@@ -209,6 +209,12 @@ def test_visible_text_drops_reasoning(raw, visible):
     assert visible_text(raw) == visible
 
 
+# --- every script at least compiles ---------------------------------------------------
+@pytest.mark.parametrize("path", sorted(glob.glob(os.path.join(ROOT, "src", "*.py"))))
+def test_script_compiles(path):
+    compile(open(path).read(), path, "exec")   # the GPU scripts are never imported by these tests
+
+
 # --- Kaggle push helper ------------------------------------------------------------
 def test_kaggle_build_embeds_code_and_stage(tmp_path):
     import kaggle_run
