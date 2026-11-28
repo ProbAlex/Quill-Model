@@ -1,8 +1,11 @@
 """Turn a trained Quill adapter into release files: LoRA repo and GGUF quants.
 
-UNTESTED END TO END. Run `check` on the smoke adapter first. It tells you
-whether the adapter trains the fused MoE expert tensors, which llama.cpp's LoRA
-converter may not handle (see README, "Export risk").
+UNTESTED END TO END. Run the whole chain on the smoke adapter before a real
+training run (README, "Export risk"). `check` shows whether the adapter trains
+the fused MoE expert tensors; `verify` compares the merged GGUF with the base
+and fails if the expert deltas were dropped. It cannot tell whether a delta
+landed on the wrong rows of the interleaved gate/up tensor; that needs a
+per-expert check written once the real adapter layout is known.
 
 Runs on a CPU machine with lots of disk (~400 GB for every quant). It never
 loads the whole model into RAM: llama.cpp converts the LoRA, merges it into
@@ -12,10 +15,12 @@ ggml-org's BF16 GGUF of the base, then quantizes, all streaming from disk.
     python src/export.py tools                     # build pinned llama.cpp
     python src/export.py base                      # download BF16 base GGUF, mmproj, imatrix
     python src/export.py merge   --adapter hf://USER/quill-mini-scratch/final
+    python src/export.py verify  --adapter hf://USER/quill-mini-scratch/final
     python src/export.py quantize [--types Q4_K_M Q8_0]
+    python src/export.py test                      # generate a few lines with the Q4_K_M
     python src/export.py upload  --gguf-repo USER/Quill-Mini-GGUF --lora-repo USER/Quill-Mini-LoRA
 """
-import argparse, glob, json, os, shutil, struct, subprocess, sys
+import argparse, json, os, re, shutil, struct, subprocess, sys
 
 LLAMA_CPP_REPO = "https://github.com/ggml-org/llama.cpp"
 LLAMA_CPP_SHA = "8e23278c7c36f4429fb237467d50e2935a91e655"   # master on 2026-11-27, has inkling2_loop
@@ -30,6 +35,8 @@ NAME = "Quill-Mini"
 QUANTS = ["Q8_0", "Q6_K", "Q5_K_M", "Q5_K_S", "Q4_K_M", "Q4_K_S", "Q4_0", "IQ4_NL", "IQ4_XS",
           "MXFP4_MOE", "Q3_K_L", "Q3_K_M", "Q3_K_S", "IQ3_M", "IQ3_S", "IQ3_XS", "IQ3_XXS",
           "Q2_K", "IQ2_M", "IQ2_S", "IQ2_XS", "IQ2_XXS", "IQ1_M", "IQ1_S"]
+
+MAX_FILE = 45 * 10**9   # split anything bigger before uploading to Hugging Face
 
 WORK = os.path.expanduser(os.environ.get("QUILL_EXPORT_DIR", "~/quill-export"))
 LLAMA = os.path.join(WORK, "llama.cpp")
@@ -59,6 +66,13 @@ def safetensors_header(path):
         return json.loads(f.read(n))
 
 
+def adapter_has_experts(adapter):
+    cfg = json.load(open(os.path.join(adapter, "adapter_config.json")))
+    names = safetensors_header(os.path.join(adapter, "adapter_model.safetensors"))
+    return bool(cfg.get("target_parameters")) or any(
+        "expert" in k.lower() or "w13" in k or "w2_" in k for k in names)
+
+
 def check(adapter):
     cfg = json.load(open(os.path.join(adapter, "adapter_config.json")))
     print("base_model_name_or_path:", cfg.get("base_model_name_or_path"))
@@ -75,8 +89,7 @@ def check(adapter):
     print(f"\n{len(names)} tensors. One example per kind:")
     for (kind, tail), shape in sorted(shapes.items()):
         print(f"  {kind:3} {shape}  ...{tail}")
-    expert = [k for k in names if "expert" in k.lower() or "w13" in k or "w2_" in k]
-    if expert or cfg.get("target_parameters"):
+    if adapter_has_experts(adapter):
         print("\nThe adapter trains MoE expert weights. Test `merge` on this adapter before a real run;"
               "\nif llama.cpp rejects these tensors, either train with finetune_mlp_modules: false"
               "\nor write a custom GGUF merge for the fused w13/w2 tensors.")
@@ -92,7 +105,7 @@ def tools():
     run("git", "-C", LLAMA, "checkout", "--detach", LLAMA_CPP_SHA)
     run("cmake", "-S", LLAMA, "-B", os.path.join(LLAMA, "build"), "-DCMAKE_BUILD_TYPE=Release")
     run("cmake", "--build", os.path.join(LLAMA, "build"), "-j", os.cpu_count(), "--target",
-        "llama-quantize", "llama-export-lora", "llama-server", "llama-cli", "llama-imatrix")
+        "llama-quantize", "llama-export-lora", "llama-server", "llama-cli", "llama-imatrix", "llama-gguf-split")
     venv = os.path.join(WORK, "venv")
     if not os.path.isdir(venv):
         run(sys.executable, "-m", "venv", venv)
@@ -116,6 +129,44 @@ def merge(adapter):
     run(os.path.join(BIN, "llama-export-lora"), "-m", os.path.join(WORK, "base", BASE_GGUF),
         "--lora", lora_gguf, "-o", out)
     print("Merged:", out)
+
+
+def verify(adapter=None):
+    """Compare every tensor of the merged BF16 GGUF with the base, byte by byte, via mmap."""
+    try:
+        import numpy as np
+        from gguf import GGUFReader
+    except ImportError:   # gguf-py is installed in the export venv by `tools`
+        py = os.path.join(WORK, "venv", "bin", "python")
+        os.execv(py, [py, os.path.abspath(__file__), *sys.argv[1:]])
+    base = {t.name: t for t in GGUFReader(os.path.join(WORK, "base", BASE_GGUF)).tensors}
+    merged = GGUFReader(os.path.join(WORK, "gguf", f"{NAME}-BF16.gguf")).tensors
+    chunk = 1 << 26
+    kinds, problems = {}, []
+    for t in merged:
+        kind = re.sub(r"\.\d+\.", ".N.", t.name)
+        b = base.get(t.name)
+        if b is None or b.tensor_type != t.tensor_type:
+            problems.append(f"{t.name}: missing in base or type changed")
+            continue
+        x, y = b.data.reshape(-1).view(np.uint8), t.data.reshape(-1).view(np.uint8)
+        changed = x.size != y.size or any(
+            not np.array_equal(x[i:i + chunk], y[i:i + chunk]) for i in range(0, x.size, chunk))
+        stat = kinds.setdefault(kind, [0, 0])
+        stat[0] += changed
+        stat[1] += 1
+    print(f"{'tensor kind':60} changed/total")
+    for kind, (c, n) in sorted(kinds.items()):
+        print(f"{kind:60} {c}/{n}")
+    for p in problems[:20]:
+        print("PROBLEM:", p)
+    changed_kinds = [k for k, (c, _) in kinds.items() if c]
+    if not changed_kinds:
+        sys.exit("FAIL: no tensor changed. The adapter was not applied.")
+    if adapter and adapter_has_experts(adapter) and not any("exps" in k for k in changed_kinds):
+        sys.exit("FAIL: the adapter trains expert weights, but no *exps* tensor changed. "
+                 "llama.cpp dropped the expert deltas.")
+    print("OK: deltas reached", ", ".join(sorted(changed_kinds)))
 
 
 def quantize(types):
@@ -152,16 +203,27 @@ def upload(gguf_repo, lora_repo, adapter, card):
         api.upload_folder(repo_id=lora_repo, folder_path=stage, commit_message="Quill LoRA adapter")
     if gguf_repo:
         api.create_repo(gguf_repo, exist_ok=True)
-        api.upload_file(path_or_fileobj=card, path_in_repo="README.md", repo_id=gguf_repo)
-        for f in MMPROJ:   # vision is not trained, so the base projector is reused as is
-            api.upload_file(path_or_fileobj=os.path.join(WORK, "base", f), path_in_repo=f, repo_id=gguf_repo)
-        api.upload_large_folder(repo_id=gguf_repo, repo_type="model", folder_path=os.path.join(WORK, "gguf"),
-                                allow_patterns=["*.gguf"])
+        stage = os.path.join(WORK, "stage-gguf")   # hard links, so no extra disk space
+        shutil.rmtree(stage, ignore_errors=True)
+        os.makedirs(stage)
+        with open(card) as f:
+            text = f.read().replace("library_name: peft", "library_name: gguf", 1)
+        with open(os.path.join(stage, "README.md"), "w") as f:
+            f.write(text)
+        files = [os.path.join(WORK, "gguf", f) for f in sorted(os.listdir(os.path.join(WORK, "gguf"))) if f.endswith(".gguf")]
+        files += [os.path.join(WORK, "base", f) for f in MMPROJ]   # vision is not trained: base projector as is
+        for path in files:
+            if os.path.getsize(path) > MAX_FILE:
+                prefix = os.path.join(stage, os.path.basename(path)[:-5])
+                run(os.path.join(BIN, "llama-gguf-split"), "--split", "--split-max-size", "45G", path, prefix)
+            else:
+                os.link(path, os.path.join(stage, os.path.basename(path)))
+        api.upload_large_folder(repo_id=gguf_repo, repo_type="model", folder_path=stage)
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("step", choices=["check", "tools", "base", "merge", "quantize", "test", "upload"])
+    p.add_argument("step", choices=["check", "tools", "base", "merge", "verify", "quantize", "test", "upload"])
     p.add_argument("--adapter", help="local folder or hf://user/repo/subfolder")
     p.add_argument("--types", nargs="+", default=QUANTS)
     p.add_argument("--gguf", help="test: GGUF file to load")
@@ -177,6 +239,8 @@ def main():
         base()
     elif a.step == "merge":
         merge(fetch_adapter(a.adapter))
+    elif a.step == "verify":
+        verify(fetch_adapter(a.adapter) if a.adapter else None)
     elif a.step == "quantize":
         quantize(a.types)
     elif a.step == "test":

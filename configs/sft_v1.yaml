@@ -30,15 +30,19 @@ seed: 3407
 # No "user/" prefix: your Hugging Face username is added automatically.
 hf_repo: quill-mini-scratch
 
+# Each dataset is pinned to a commit, so a resume in a later session sees the
+# same rows. Update the revisions only when starting a new run.
 datasets:
   # Writing. Human-written Gutenberg chapters; prompt -> chosen. Only chapters
-  # that fit in 2048 tokens survive (~250 rows), so they are repeated twice.
+  # that fit in 2048 tokens survive (213 rows), so they are repeated twice.
   - id: jondurbin/gutenberg-dpo-v0.1
+    revision: 7f48159fd39e62b7b4ddb3dfc0d189d6a5619862
     rows: null
     repeat: 2
     columns: {user: prompt, assistant: chosen}
     shareable: true
   - id: nbeerbower/gutenberg2-dpo
+    revision: 9977c69da6d16382aa10f057fb1e3bd952613c04
     rows: null
     repeat: 2
     columns: {user: prompt, assistant: chosen}
@@ -46,21 +50,26 @@ datasets:
 
   # Instruction and rule following (verifiable constraints).
   - id: allenai/tulu-3-sft-personas-instruction-following
+    revision: fe0c7d350c9b4542b8d829a6f1daa1c259f0ba0e
     rows: 1200
     shareable: true
   - id: HuggingFaceTB/smoltalk
+    revision: 5feaf2fd3ffca7c237fc38d1861bc30365d48ffa
     config: smol-constraints
     rows: 800
 
   # Conversation.
   - id: HuggingFaceTB/smoltalk
+    revision: 5feaf2fd3ffca7c237fc38d1861bc30365d48ffa
     config: everyday-conversations
     rows: 600
   - id: HuggingFaceH4/ultrachat_200k
+    revision: 8049631c405ae6576f93f445c6b8166f76f5505a
     split: train_sft
     rows: 800
     shareable: true
 
   # General slice so other skills do not drift.
   - id: mlabonne/FineTome-100k
+    revision: c2343c1372ff31f51aa21248db18bffa3193efdb
     rows: 400

@@ -171,7 +171,8 @@ def open_stream(spec):
     if os.path.isfile(name):
         kind = {"jsonl": "json", "json": "json", "csv": "csv", "parquet": "parquet"}[suffix]
         return load_dataset(kind, data_files=name, split="train", streaming=True)
-    return load_dataset(name, spec.get("config"), split=spec.get("split", "train"), streaming=True)
+    return load_dataset(name, spec.get("config"), split=spec.get("split", "train"),
+                        revision=spec.get("revision"), streaming=True)
 
 
 def convert_row(row, spec, tokenizer, max_seq_length, count_tokens):
