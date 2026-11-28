@@ -384,12 +384,16 @@ def kld(name, text, chunks, ref=None, quants=None):
     ref = ref or os.path.join(out_dir(name), f"{name}-BF16.gguf")
     ev = os.path.join(WORK, "eval")
     os.makedirs(ev, exist_ok=True)
-    logits = os.path.join(ev, f"{name}-ref-logits.bin")
+    # Keyed by reference file and chunk count, so quant sets that share a reference (e.g. an imatrix A/B
+    # under another --name) reuse one reference pass.
+    logits = os.path.join(ev, f"{os.path.basename(ref)[:-5]}-{chunks}ch-logits.bin")
     common = ["-f", text, "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack"]
     if not os.path.exists(logits):
         run(os.path.join(BIN, "llama-perplexity"), "-m", ref, *common, "--kl-divergence-base", logits)
-    files = quants or [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name)))
-                       if f.endswith(".gguf") and "BF16" not in f and "imatrix" not in f]
+    files = [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name)))
+             if f.endswith(".gguf") and "BF16" not in f and "imatrix" not in f]
+    if quants:   # quant types to measure, e.g. ["Q4_K_M", "IQ2_M"]; default is every quant in the folder
+        files = [f for f in files if os.path.basename(f)[len(name) + 1:-5] in quants]
     table_path = os.path.join(ev, f"{name}-kld.json")
     rows = json.load(open(table_path)) if os.path.exists(table_path) else {}
     for q in files:
@@ -429,7 +433,9 @@ def smoke_test(gguf):
         "-n", "40", "--temp", "0", "-c", "512", "-p", TEST_PROMPT, stdin=subprocess.DEVNULL)
 
 
-def upload(gguf_repo, lora_repo, adapter, card, name, public=False):
+def upload(gguf_repo, lora_repo, adapter, card, name, public=False, types=None):
+    """types: quant types to upload (default all). A free account has 100 GB of private storage,
+    so a private release carries a subset; the rest can follow once the repo is public."""
     from huggingface_hub import HfApi
     api = HfApi()
     if lora_repo and adapter:
@@ -449,7 +455,8 @@ def upload(gguf_repo, lora_repo, adapter, card, name, public=False):
             text = f.read().replace("library_name: peft", "library_name: gguf", 1)
         with open(os.path.join(stage, "README.md"), "w") as f:
             f.write(text)
-        files = [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name))) if f.endswith(".gguf")]
+        files = [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name))) if f.endswith(".gguf")
+                 and (types is None or "imatrix" in f or f[len(name) + 1:-5] in types)]
         files += [os.path.join(WORK, "base", f) for f in MMPROJ]   # vision is not trained: base projector as is
         for path in files:
             if os.path.getsize(path) > MAX_FILE:
@@ -468,11 +475,13 @@ def main():
                    help="local folder or hf://user/repo/subfolder; repeat to stack adapters")
     p.add_argument("--name", default=NAME, help="release name, e.g. Quill-v2-abliterated")
     p.add_argument("--types", nargs="+", default=QUANTS)
-    p.add_argument("--gguf", help="test / imatrix: GGUF file to load; quantize: source instead of <name>-BF16")
+    p.add_argument("--gguf", help="test / imatrix: GGUF file to load; quantize: source instead of <name>-BF16; "
+                                  "kld: reference model instead of <name>-BF16")
     p.add_argument("--imatrix", help="quantize: importance matrix (default ggml-org's, for the base model); "
                                      "imatrix: output file")
     p.add_argument("--calib", help="imatrix: calibration text; kld: held-out text")
-    p.add_argument("--chunks", default="400", help="imatrix / kld: number of 512-token chunks")
+    p.add_argument("--chunks", default="400", help="imatrix / kld: number of 512-token chunks (pass it for kld; "
+                                                     "400 is sized for imatrix)")
     p.add_argument("--gguf-repo")
     p.add_argument("--lora-repo")
     p.add_argument("--public", action="store_true", help="upload: create new repos as public (default private)")
@@ -495,11 +504,12 @@ def main():
     elif a.step == "quantize":
         quantize(a.types, a.name, a.imatrix, a.gguf)
     elif a.step == "kld":
-        kld(a.name, a.calib, a.chunks)
+        kld(a.name, a.calib, a.chunks, a.gguf, a.types if a.types != QUANTS else None)
     elif a.step == "test":
         smoke_test(a.gguf or os.path.join(out_dir(a.name), f"{a.name}-Q4_K_M.gguf"))
     else:
-        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter[0]) if a.adapter else None, a.card, a.name, a.public)
+        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter[0]) if a.adapter else None, a.card, a.name, a.public,
+               a.types if a.types != QUANTS else None)
 
 
 if __name__ == "__main__":

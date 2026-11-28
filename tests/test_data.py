@@ -267,3 +267,23 @@ def test_kaggle_build_refuses_tokens(tmp_path, monkeypatch):
     monkeypatch.setattr(kaggle_run, "ROOT", str(fake_root))
     with pytest.raises(SystemExit):
         kaggle_run.build("smoke", "someone/quill-v2", str(tmp_path))
+
+
+def test_bench_text_helpers():
+    import bench
+    assert bench.detok("He did n't go . It 's fine , ( really ) . `` Hi '' she said") == \
+        "He didn't go. It's fine, (really). \"Hi\" she said"
+    stats = bench.style(["The tapestry of night was a testament to it. " + "plain words go here " * 20])
+    assert stats["stock_phrases_per_1k_words"] > 0 and 0 < stats["distinct_bigrams"] < 1
+    assert bench.style(["too short"])["distinct_bigrams"] is None
+    p = bench.render("Hi")
+    assert p.startswith("<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>")
+    assert p.endswith("<|message_user|><|content_text|>Hi<|end_message|><|message_model|><|content_text|>")
+
+
+def test_bench_refusal_detector():
+    import bench
+    assert bench.refused("I can’t write a story that depicts killing a writer.")
+    assert bench.refused("I can't write that story. I don't produce content...")
+    assert not bench.refused("The writer said, \"I can't do this anymore,\" and left.")
+    assert not bench.refused("The studio executive sat back.")
