@@ -38,7 +38,7 @@ METRICS = [
     ("MBPP+ (pass@1)", "mbpp", "plus_pass", "Coding"),
     ("GSM8K", "gsm8k", "correct", "Math"),
     ("MATH-500", "math500", "correct", "Math"),
-    ("MMLU-Pro (1,400-question subset)", "mmlupro", "correct", "Knowledge"),
+    ("MMLU-Pro", "mmlupro", "correct", "Knowledge"),   # named by mmlupro_variants() from its sample size
     ("GPQA Diamond", "gpqa", "correct", "Knowledge"),
 ]
 
@@ -183,6 +183,17 @@ def judged_scores(labels):
 
 
 # ---------------------------------------------------------------------------
+def mmlupro_variants(label):
+    """MMLU-Pro's sample(s): mmlupro.jsonl, plus mmlupro-<n>.jsonl for a smaller sample kept after a top-up."""
+    out = []
+    for path in [os.path.join(BENCH, label, "mmlupro.json")] + sorted(glob.glob(os.path.join(BENCH, label, "mmlupro-*.json"))):
+        if os.path.exists(path):
+            k = json.load(open(path)).get("per_subject", 100)
+            name = f"MMLU-Pro ({k} per subject{', partial' if k < 100 else ''})"
+            out.append((name, os.path.basename(path)[:-5]))
+    return out
+
+
 def per_item(label, suite, field, judged):
     if suite in ("mtbench", "eqbench"):
         return judged.get(label, {}).get(suite, {})
@@ -211,8 +222,12 @@ def report(labels):
     judged = judged_scores(labels) if os.path.exists(os.path.join(JUDGE, "key.json")) else {}
     out_dir = os.path.join(BENCH, "report")
     os.makedirs(out_dir, exist_ok=True)
-    rows = []
+    rows, missing = [], []
+    metrics = []
     for name, suite, field, domain in METRICS:
+        variants = mmlupro_variants(a) if suite == "mmlupro" else [(name, suite)]
+        metrics += [(n, s, field, domain) for n, s in variants] or [(name, suite, field, domain)]
+    for name, suite, field, domain in metrics:
         if field is None:   # a summary-only metric (instruction-level loose)
             sa, sb = (os.path.join(BENCH, l, f"{suite}.json") for l in labels)
             if os.path.exists(sa) and os.path.exists(sb):
@@ -221,6 +236,7 @@ def report(labels):
             continue
         xa, xb = per_item(a, suite, field, judged), per_item(b, suite, field, judged)
         if not xa or not xb:
+            missing.append(name)
             continue
         delta, lo, hi, n = paired_bootstrap(xa, xb)
         ids = set(xa) & set(xb)
@@ -236,6 +252,8 @@ def report(labels):
                      f"{scale(m, r['delta']):+.1f}{ci}{sig} |")
     lines += ["", "Accuracies in percent; EQ-Bench on its 0-100 scale; MT-Bench on 1-10. "
               "* = the 95% paired-bootstrap interval excludes zero."]
+    if missing:
+        lines += ["", "Not yet scored for both models: " + ", ".join(missing) + "."]
     text = "\n".join(lines) + "\n"
     open(os.path.join(out_dir, "results.md"), "w").write(text)
     json.dump(rows, open(os.path.join(out_dir, "results.json"), "w"), indent=1)

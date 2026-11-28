@@ -3,6 +3,11 @@
     python src/bench_kaggle.py --label base  --gguf bench-gguf/Inkling-2-Mini-Q4_K_M.gguf
     python src/bench_kaggle.py --label quill --gguf bench-gguf/Quill-v2-cmp-Q4_K_M.gguf
     python src/bench_kaggle.py --label base  --gguf ... --suites gsm8k --limit 40   # speed test
+    python src/bench_kaggle.py --label base  --gguf ... --mmlupro-per-subject 50     # smaller MMLU-Pro sample
+
+The MMLU-Pro sample is nested: the 50 questions per subject are the first 50 of the 100,
+so a later run with a larger --mmlupro-per-subject answers only the new questions, and the
+smaller run's files are kept beside the larger one as mmlupro-<n>.json(l).
 
 Both models are served by the same llama.cpp build (CUDA, pinned commit) at the same
 quant, with the same settings and seeds. The chat template is Inkling's format with
@@ -24,6 +29,14 @@ Suites, each with its own published scoring:
   mtbench     MT-Bench, 80 two-turn questions; answers only, judged afterwards.
   eqbench     EQ-Bench Creative Writing v3, 32 prompts x 3 seeds; pieces only, judged afterwards.
 
+The suites run in the order of SUITES: the four that test what Quill was trained for come
+first, so they finish even if a session or the weekly quota runs out.
+
+The server starts with the first slot count in --slots that fits in memory (default 24,
+then 16, then 12) and an 8-bit KV cache. The count and the full command line go into
+meta.json, and a resumed session reuses them, so one model's answers never mix settings.
+Pass the base model's --slots to the Quill run.
+
 Every prompt, response, finish reason, token count and score is written to
 /kaggle/working/bench/<label>/<suite>.jsonl with a summary in <suite>.json, and the
 folder is uploaded to the private scratch repo after each suite, so a crashed session
@@ -39,8 +52,11 @@ SCRATCH = os.environ.get("QUILL_SCRATCH_REPO", "leafyalex/quill-v2-scratch")
 OUT = os.environ.get("QUILL_BENCH_OUT", "/kaggle/working/bench")
 TMP = os.environ.get("QUILL_BENCH_TMP", "/tmp/quill-bench")
 PORT = 8199
-SLOTS = int(os.environ.get("QUILL_BENCH_SLOTS", "12"))
+SLOTS = 12          # set by start_server() to the slot count that fit
+SLOT_LADDER = [24, 16, 12]
+KV_TYPE = "q8_0"
 CTX_PER_SLOT = 5120
+MMLUPRO_FULL = 100  # questions per subject in the full sample
 BIN_ARCHIVE = f"bench-bin/llama-server-cuda75-{LLAMA_CPP_SHA[:8]}.tar.gz"
 
 PINS = {
@@ -58,7 +74,7 @@ PINS = {
     "eqbench": "https://raw.githubusercontent.com/EQ-bench/creative-writing-bench/c7c3ceef54c40a8ae02dc1c2e1a5e40970fe5c0b/"
                "data/creative_writing_prompts_v3.json",
 }
-SUITES = ["ifeval", "ifbench", "humaneval", "mbpp", "gsm8k", "math500", "mmlupro", "gpqa", "mtbench", "eqbench"]
+SUITES = ["ifeval", "ifbench", "mtbench", "eqbench", "humaneval", "mbpp", "gsm8k", "math500", "gpqa", "mmlupro"]
 
 CHAT_TEMPLATE = """\
 {%- set role_token = {"user": "<|message_user|>", "assistant": "<|message_model|>", "system": "<|message_system|>"} -%}
@@ -161,33 +177,59 @@ def gpu_split():
 
 
 class Server:
-    def __init__(self, binary, gguf, log):
+    """llama-server with `slots` parallel slots. The raw log, at debug level so it shows the buffer sizes and
+    graph splits, stays in TMP; keep_log() copies its start and end next to the results."""
+    def __init__(self, binary, gguf, slots, kv_type, log):
         template = os.path.join(TMP, "inkling-answer.jinja")
         with open(template, "w") as f:
             f.write(CHAT_TEMPLATE)
-        cmd = [binary, "-m", gguf, "--host", "127.0.0.1", "--port", str(PORT), "-ngl", "999", "-sm", "layer",
-               "-c", str(SLOTS * CTX_PER_SLOT), "-np", str(SLOTS), "-fa", "on", "--jinja",
-               "--chat-template-file", template, "--no-webui", "-t", str(os.cpu_count()),
-               *gpu_split(), *os.environ.get("QUILL_SERVER_ARGS", "").split()]
-        print("+", " ".join(cmd), flush=True)
-        self.log = log
-        self.proc = subprocess.Popen(cmd, stdout=open(log, "w"), stderr=subprocess.STDOUT)
+        self.cmd = [binary, "-m", gguf, "--host", "127.0.0.1", "--port", str(PORT), "-ngl", "999", "-sm", "layer",
+                    "-c", str(slots * CTX_PER_SLOT), "-np", str(slots), "-fa", "on", "-ctk", kv_type, "-ctv", kv_type,
+                    "--jinja", "--chat-template-file", template, "--no-webui", "-t", str(os.cpu_count()), "-lv", "4",
+                    *gpu_split(), *os.environ.get("QUILL_SERVER_ARGS", "").split()]
+        print("+", " ".join(self.cmd), flush=True)
+        self.raw_log, self.log, self.ready = os.path.join(TMP, f"llama-server-{slots}.log"), log, False
+        self.proc = subprocess.Popen(self.cmd, stdout=open(self.raw_log, "w"), stderr=subprocess.STDOUT)
         for _ in range(900):
             try:
                 if json.load(urllib.request.urlopen(f"http://127.0.0.1:{PORT}/health", timeout=5))["status"] == "ok":
                     print("llama-server ready", flush=True)
+                    if shutil.which("nvidia-smi"):
+                        subprocess.run(["nvidia-smi", "--query-gpu=index,memory.used,memory.total", "--format=csv"])
+                    self.ready = True
                     return
             except Exception:
                 pass
             if self.proc.poll() is not None:
-                print(open(log).read()[-3000:])
-                sys.exit("llama-server exited")
+                print(open(self.raw_log, errors="replace").read()[-3000:])
+                return
             time.sleep(2)
-        sys.exit("llama-server did not become ready")
+        self.stop()
+
+    def keep_log(self, head=400, tail=300):
+        lines = open(self.raw_log, errors="replace").readlines()
+        keep = lines if len(lines) <= head + tail else \
+            lines[:head] + [f"... {len(lines) - head - tail} lines left out ...\n"] + lines[-tail:]
+        with open(self.log, "w") as f:
+            f.writelines(keep)
 
     def stop(self):
-        self.proc.terminate()
-        self.proc.wait(timeout=60)
+        if self.proc.poll() is None:
+            self.proc.terminate()
+            self.proc.wait(timeout=60)
+
+
+def start_server(binary, gguf, ladder, kv_type, log):
+    """Start with the first slot count in `ladder` that fits in GPU memory."""
+    global SLOTS
+    for slots in ladder:
+        server = Server(binary, gguf, slots, kv_type, log)
+        server.keep_log()
+        if server.ready:
+            SLOTS = slots
+            return server
+        print(f"llama-server did not start with {slots} slots", flush=True)
+    sys.exit("llama-server did not start with any slot count in " + str(ladder))
 
 
 def chat(messages, max_tokens, temperature=0.0, **extra):
@@ -383,22 +425,38 @@ def mmlupro_prompt(d):
             f"Question: {d['question']}\nOptions:\n{options}\nAnswer: Let's think step by step.")
 
 
-def suite_mmlupro(limit, per_subject=100):
+def nested_sample(items, k, seed):
+    """The first k of a seeded shuffle, so a smaller sample is always the start of a larger one.
+    (random.sample switches method with k, so its 50 are not the first 50 of its 100.)"""
+    order = list(items)
+    random.Random(seed).shuffle(order)
+    return order[:k]
+
+
+def mmlupro_docs(rows, per_subject):
+    by_cat = {}
+    for d in sorted(rows, key=lambda d: d["question_id"]):
+        by_cat.setdefault(d["category"], []).append(d)
+    return [d for cat in sorted(by_cat) for d in nested_sample(by_cat[cat], per_subject, f"mmlupro-{cat}")]
+
+
+def suite_mmlupro(limit, per_subject=MMLUPRO_FULL, dest=None):
+    """Answers already in dest/mmlupro.jsonl (from a smaller sample) are reused; only new questions run."""
     from datasets import load_dataset
     rows = list(load_dataset(PINS["mmlupro"][0], split="test", revision=PINS["mmlupro"][1]))
-    by_cat = {}
-    for d in rows:
-        by_cat.setdefault(d["category"], []).append(d)
-    docs = []
-    for cat in sorted(by_cat):   # the same 100 questions per subject for both models
-        docs += random.Random(0).sample(by_cat[cat], min(per_subject, len(by_cat[cat])))
-    docs = docs[:limit]
-    out = generate(docs, lambda d: user(mmlupro_prompt(d)), 2048)
-    for r in out:
+    docs = mmlupro_docs(rows, per_subject)[:limit]
+    old = os.path.join(dest, "mmlupro.jsonl") if dest and not limit else None
+    done = {r["question_id"]: r for r in map(json.loads, open(old))} if old and os.path.exists(old) else {}
+    new = generate([d for d in docs if d["question_id"] not in done], lambda d: user(mmlupro_prompt(d)), 2048)
+    for r in new:
         r["pred"] = extract_choice(r["response"])
         r["correct"] = r["pred"] == r["answer"]
+    fresh = {r["question_id"]: r for r in new}
+    out = [done.get(d["question_id"]) or fresh[d["question_id"]] for d in docs]
     cats = sorted({r["category"] for r in out})
-    summary = {"accuracy": sum(r["correct"] for r in out) / len(out)}
+    summary = {"accuracy": sum(r["correct"] for r in out) / len(out), "per_subject": per_subject,
+               "partial": per_subject < MMLUPRO_FULL, "reused_answers": len(out) - len(new),
+               "generated_tokens": sum(r["completion_tokens"] for r in new)}
     summary.update({f"acc_{c}": sum(r["correct"] for r in out if r["category"] == c) /
                     sum(r["category"] == c for r in out) for c in cats})
     return out, summary
@@ -496,12 +554,21 @@ def sync(label, pull=False):
                           commit_message=f"Benchmark results: {label}")
 
 
+def mmlupro_sample_size(dest):
+    path = os.path.join(dest, "mmlupro.json")
+    return json.load(open(path)).get("per_subject", MMLUPRO_FULL) if os.path.exists(path) else None
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--label", required=True)
     p.add_argument("--gguf", required=True, help="path inside the scratch repo")
     p.add_argument("--suites", nargs="+", default=SUITES, choices=SUITES)
     p.add_argument("--limit", type=int, help="speed test: only this many items per suite (results not kept)")
+    p.add_argument("--slots", type=int, nargs="+",
+                   help=f"slot counts to try in order (default: the label's meta.json, else {SLOT_LADDER})")
+    p.add_argument("--kv-type", help=f"KV cache type (default: the label's meta.json, else {KV_TYPE})")
+    p.add_argument("--mmlupro-per-subject", type=int, default=MMLUPRO_FULL)
     p.add_argument("--no-upload", action="store_true")
     a = p.parse_args()
     from huggingface_hub import hf_hub_download
@@ -510,27 +577,39 @@ def main():
     if not a.limit:
         sync(label, pull=True)
     os.makedirs(dest, exist_ok=True)
+    prev = json.load(open(os.path.join(dest, "meta.json"))) if os.path.exists(os.path.join(dest, "meta.json")) else {}
+    ladder = a.slots or ([prev["slots"]] if prev.get("slots") else SLOT_LADDER)
+    kv_type = a.kv_type or prev.get("kv_type", KV_TYPE)
     todo = [s for s in a.suites if not os.path.exists(os.path.join(dest, f"{s}.json"))]
-    print("suites to run:", todo, flush=True)
+    smaller = mmlupro_sample_size(dest)
+    if "mmlupro" in a.suites and smaller and smaller < a.mmlupro_per_subject:
+        for ext in ("json", "jsonl"):   # keep the smaller sample's results beside the larger one
+            shutil.copy(os.path.join(dest, f"mmlupro.{ext}"), os.path.join(dest, f"mmlupro-{smaller}.{ext}"))
+        os.remove(os.path.join(dest, "mmlupro.json"))
+        todo.append("mmlupro")
+    print("suites to run:", todo, "| slots", ladder, "| KV", kv_type, flush=True)
     if not todo:
         return
     binary = llama_server()
     t0 = time.time()
     gguf = os.environ.get("QUILL_GGUF_LOCAL") or hf_hub_download(SCRATCH, a.gguf, local_dir=os.path.join(TMP, "models"))
     print(f"model downloaded in {time.time() - t0:.0f}s", flush=True)
-    server = Server(binary, gguf, os.path.join(dest, "llama-server.log"))
-    meta = {"label": a.label, "gguf": a.gguf, "llama_cpp": LLAMA_CPP_SHA, "slots": SLOTS,
-            "ctx_per_slot": CTX_PER_SLOT, "pins": PINS, "chat_template": CHAT_TEMPLATE}
+    server = start_server(binary, gguf, ladder, kv_type, os.path.join(dest, "llama-server.log"))
+    meta = {"label": a.label, "gguf": a.gguf, "llama_cpp": LLAMA_CPP_SHA, "slots": SLOTS, "kv_type": kv_type,
+            "ctx_per_slot": CTX_PER_SLOT, "server_cmd": [os.path.basename(server.cmd[0])] + server.cmd[1:],
+            "mmlupro_per_subject": a.mmlupro_per_subject, "pins": PINS, "chat_template": CHAT_TEMPLATE}
+    meta["server_cmd"][meta["server_cmd"].index("-m") + 1] = a.gguf
     json.dump(meta, open(os.path.join(dest, "meta.json"), "w"), indent=1)
+    runners = {**RUNNERS, "mmlupro": lambda limit: suite_mmlupro(limit, a.mmlupro_per_subject, dest)}
     try:
-        for s in todo:
+        for s in [s for s in SUITES if s in todo]:
             print(f"=== {s}", flush=True)
             t0 = time.time()
-            rows, summary = RUNNERS[s](a.limit)
+            rows, summary = runners[s](a.limit)
             if "skipped" in summary:   # write nothing, so a later run tries again
                 continue
             secs = time.time() - t0
-            toks = sum(r.get("completion_tokens", 0) for r in rows)
+            toks = summary.pop("generated_tokens", None) or sum(r.get("completion_tokens", 0) for r in rows)
             summary.update(n=len(rows), seconds=round(secs), completion_tokens=toks,
                            tokens_per_second=round(toks / max(secs, 1), 1),
                            hit_length_limit=sum(r.get("finish_reason") == "length" for r in rows))
@@ -539,10 +618,12 @@ def main():
                     f.write(json.dumps(r, ensure_ascii=False, default=str) + "\n")
             json.dump(summary, open(os.path.join(dest, f"{s}.json"), "w"), indent=1)
             print(s, json.dumps(summary)[:600], flush=True)
+            server.keep_log()
             if not a.no_upload:
                 sync(label)
     finally:
         server.stop()
+        server.keep_log()
         if not a.no_upload:
             sync(label)
 

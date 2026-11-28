@@ -4,7 +4,12 @@ Quill is a fine-tune of [Inkling 2 Mini](https://huggingface.co/thinkingmachines
 
 This repository has everything needed to reproduce it: data preparation, training, the GGUF conversion, the benchmark harness, every raw benchmark output, and the technical report.
 
-Status, November 2026: Quill v2 is in its training run on Kaggle. Benchmarks against the base model follow, and the results table below fills in when they finish. The model repositories open when the results are in.
+Status, November 28, 2026: Quill v2 is trained and converted to GGUF, and its benchmarks against the base model are running on Kaggle. **The benchmark results are partial until the week of December 5.** Full runs for both models take about 23 GPU hours, and after training and speed tests about 19 of Kaggle's 30 weekly hours were left, so this week's runs leave out two things:
+
+- MMLU-Pro gets 50 questions per subject (700 in total) instead of 100 (1,400).
+- GPQA Diamond does not run.
+
+Both models run these in the week of December 5, after the quota resets, with the same settings. The 100-per-subject MMLU-Pro sample starts with the same 50 questions, so the second run only answers the other 50. The final report keeps both MMLU-Pro results, the 50-question sample and the full 100. The results table below fills in as the runs finish, and the model repositories open when the results are in.
 
 | | |
 |---|---|

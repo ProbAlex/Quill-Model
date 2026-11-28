@@ -74,6 +74,20 @@ python src/kaggle_run.py bench --bench-args "--label quill --gguf bench-gguf/Qui
 
 The GGUF path is inside the scratch repo. `--suites` picks a subset and `--limit N` runs a quick speed test. Results upload to the scratch repo under `bench-results/<label>/` after every suite, so a session that stops early resumes where it left off. Each benchmark is pinned to a dataset revision and scored with its own published code; the list and the pins are at the top of the script.
 
+The server tries 24 parallel slots first, then 16, then 12, and keeps the first count that fits in the two cards' memory. The KV cache is 8-bit (`q8_0`). The chosen count, the KV type and the full server command go into `meta.json`. A resumed session reads them from there, and `--slots N` pins the count, which keeps the second model on the first model's settings. The suites run with the four that test Quill's training (IFEval, IFBench, MT-Bench, EQ-Bench) first and MMLU-Pro last.
+
+In our measurements two T4s produced about 28 to 35 tokens per second at 12 slots, and one model's full run is about two million tokens, so both models do not fit in one week's quota. `--mmlupro-per-subject` shrinks MMLU-Pro, the largest suite. The sample is nested: each subject's questions are shuffled with a fixed seed and the first N are taken, so the 50-per-subject questions are the first half of the 100-per-subject ones. Rerunning with a larger number answers only the new questions and keeps the smaller sample's results as `mmlupro-<n>.json(l)`, and the report shows both. Quill v2 was benchmarked this way over two weeks:
+
+```sh
+# week 1: everything except GPQA, MMLU-Pro at 50 per subject
+python src/kaggle_run.py bench --bench-args "--label base --gguf bench-gguf/Inkling-2-Mini-Q4_K_M.gguf \
+    --suites ifeval ifbench mtbench eqbench humaneval mbpp gsm8k math500 mmlupro --mmlupro-per-subject 50"
+python src/kaggle_run.py bench --bench-args "--label quill --gguf bench-gguf/Quill-v2-cmp-Q4_K_M.gguf --slots <base's> \
+    --suites ifeval ifbench mtbench eqbench humaneval mbpp gsm8k math500 mmlupro --mmlupro-per-subject 50"
+# week 2: GPQA Diamond and the other 50 MMLU-Pro questions per subject, for each label
+python src/kaggle_run.py bench --bench-args "--label base --gguf bench-gguf/Inkling-2-Mini-Q4_K_M.gguf --suites gpqa mmlupro"
+```
+
 Both models use a chat template that opens the answer channel at thinking effort 0. With the stock template the base model writes hidden reasoning first even at effort 0, which would turn every comparison into a comparison of reasoning budgets.
 
 Then, locally:

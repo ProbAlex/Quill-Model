@@ -299,3 +299,47 @@ def test_bench_chat_template_opens_answer_channel():
     sys_first = [{"role": "system", "content": "S"}, {"role": "user", "content": "Q"}]
     assert t.render(messages=sys_first, add_generation_prompt=True).startswith(
         "<|message_system|><|content_text|>S<|end_message|><|message_system|><|content_text|>Thinking effort level: 0")
+
+
+def test_mmlupro_samples_nest():
+    import bench_kaggle as b
+    for n in (381, 410, 499, 717, 798, 1101, 1351, 2542):   # MMLU-Pro subject sizes span this range
+        small, large = b.nested_sample(range(n), 50, "mmlupro-x"), b.nested_sample(range(n), 100, "mmlupro-x")
+        assert large[:50] == small and len(set(large)) == 100
+    rows = [{"question_id": i, "category": c} for c in ("law", "math", "biology") for i in range(len(c), 400, 3)]
+    half, full = b.mmlupro_docs(rows, 50), b.mmlupro_docs(list(reversed(rows)), 100)
+    assert {r["question_id"] for r in half} <= {r["question_id"] for r in full}
+    assert [r["category"] for r in full[::100]] == ["biology", "law", "math"]
+
+
+def test_mmlupro_top_up_reuses_answers(tmp_path, monkeypatch):
+    import types
+    import bench_kaggle as b
+    rows = [{"question_id": i, "category": "c" + str(i % 2), "question": "q", "options": ["x", "y"], "answer": "A"}
+            for i in range(300)]
+    monkeypatch.setitem(sys.modules, "datasets", types.SimpleNamespace(load_dataset=lambda *a, **k: rows))
+    asked = []
+
+    def fake_generate(items, make, max_tokens):
+        asked.extend(i["question_id"] for i in items)
+        return [{**i, "response": "the answer is (A)", "finish_reason": "stop", "completion_tokens": 5} for i in items]
+    monkeypatch.setattr(b, "generate", fake_generate)
+    out, summary = b.suite_mmlupro(None, 50, str(tmp_path))
+    assert len(out) == 100 and summary["partial"] and summary["reused_answers"] == 0
+    with open(tmp_path / "mmlupro.jsonl", "w") as f:
+        f.writelines(json.dumps(r) + "\n" for r in out)
+    asked.clear()
+    out2, summary2 = b.suite_mmlupro(None, 100, str(tmp_path))
+    assert len(out2) == 200 and not summary2["partial"] and summary2["reused_answers"] == 100
+    assert len(asked) == 100 and not set(asked) & {r["question_id"] for r in out}
+    assert summary2["generated_tokens"] == 500
+
+
+def test_report_lists_both_mmlupro_samples(tmp_path, monkeypatch):
+    import bench_report as r
+    monkeypatch.setattr(r, "BENCH", str(tmp_path))
+    (tmp_path / "base").mkdir()
+    json.dump({"per_subject": 100}, open(tmp_path / "base" / "mmlupro.json", "w"))
+    json.dump({"per_subject": 50}, open(tmp_path / "base" / "mmlupro-50.json", "w"))
+    assert r.mmlupro_variants("base") == [("MMLU-Pro (100 per subject)", "mmlupro"),
+                                          ("MMLU-Pro (50 per subject, partial)", "mmlupro-50")]
