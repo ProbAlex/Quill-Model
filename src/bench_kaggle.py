@@ -262,6 +262,10 @@ def suite_ifeval(limit):
     keys = ["prompt_level_strict_acc", "inst_level_strict_acc", "prompt_level_loose_acc", "inst_level_loose_acc"]
     scores = {k: [] for k in keys}
     for row in rows:
+        # lm_eval's checkers fall back to random choices for some kwargs (letter_frequency picks a random letter
+        # when the target is "!", as in item 1129), unseeded. Seed per item so scoring is repeatable and the
+        # same for every model.
+        random.seed(f"ifeval-{row['key']}")
         r = process_results(row, [row["response"]])
         row.update(r)
         for k in keys:
