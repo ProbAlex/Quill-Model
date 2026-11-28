@@ -1,0 +1,34 @@
+{
+ "Quill-v2-baseimx-IQ1_M": {
+  "size_gb": 8.95,
+  "mean_kld": 0.322797,
+  "kld_99": 2.240001,
+  "same_top_p": 75.843,
+  "ppl": 10.520987,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-baseimx-IQ1_S": {
+  "size_gb": 8.56,
+  "mean_kld": 0.382893,
+  "kld_99": 2.57189,
+  "same_top_p": 74.157,
+  "ppl": 11.114545,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-baseimx-IQ2_M": {
+  "size_gb": 10.73,
+  "mean_kld": 0.194982,
+  "kld_99": 1.100662,
+  "same_top_p": 79.98,
+  "ppl": 9.330956,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-baseimx-IQ2_XXS": {
+  "size_gb": 9.6,
+  "mean_kld": 0.214507,
+  "kld_99": 1.317225,
+  "same_top_p": 80.059,
+  "ppl": 9.399511,
+  "ppl_ref": 7.751845
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "Quill-v2-IQ1_M": {
+  "size_gb": 8.95,
+  "mean_kld": 0.310259,
+  "kld_99": 2.085146,
+  "same_top_p": 75.667,
+  "ppl": 10.413288,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-IQ1_S": {
+  "size_gb": 8.56,
+  "mean_kld": 0.375207,
+  "kld_99": 2.541931,
+  "same_top_p": 73.137,
+  "ppl": 11.02156,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-IQ2_M": {
+  "size_gb": 10.73,
+  "mean_kld": 0.191809,
+  "kld_99": 1.055776,
+  "same_top_p": 79.392,
+  "ppl": 9.263202,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-IQ2_XXS": {
+  "size_gb": 9.6,
+  "mean_kld": 0.210716,
+  "kld_99": 1.409774,
+  "same_top_p": 80.255,
+  "ppl": 9.457437,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-IQ3_XXS": {
+  "size_gb": 11.75,
+  "mean_kld": 0.061798,
+  "kld_99": 0.447594,
+  "same_top_p": 89.353,
+  "ppl": 8.072613,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-IQ4_XS": {
+  "size_gb": 14.38,
+  "mean_kld": 0.017282,
+  "kld_99": 0.141563,
+  "same_top_p": 94.255,
+  "ppl": 7.824284,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q2_K": {
+  "size_gb": 10.86,
+  "mean_kld": 0.100828,
+  "kld_99": 0.735585,
+  "same_top_p": 86.392,
+  "ppl": 8.452913,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q3_K_M": {
+  "size_gb": 13.72,
+  "mean_kld": 0.029324,
+  "kld_99": 0.232972,
+  "same_top_p": 92.549,
+  "ppl": 7.943289,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q4_K_M": {
+  "size_gb": 17.48,
+  "mean_kld": 0.012935,
+  "kld_99": 0.090071,
+  "same_top_p": 94.686,
+  "ppl": 7.812242,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q5_K_M": {
+  "size_gb": 19.91,
+  "mean_kld": 0.006187,
+  "kld_99": 0.050207,
+  "same_top_p": 96.294,
+  "ppl": 7.779512,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q6_K": {
+  "size_gb": 23.49,
+  "mean_kld": 0.003706,
+  "kld_99": 0.030237,
+  "same_top_p": 97.412,
+  "ppl": 7.755744,
+  "ppl_ref": 7.751845
+ },
+ "Quill-v2-Q8_0": {
+  "size_gb": 27.82,
+  "mean_kld": 0.002467,
+  "kld_99": 0.02193,
+  "same_top_p": 97.647,
+  "ppl": 7.75247,
+  "ppl_ref": 7.751845
+ }
+}
