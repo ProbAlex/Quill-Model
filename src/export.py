@@ -46,6 +46,7 @@ QUANTS = ["Q8_0", "Q6_K", "Q5_K_M", "Q5_K_S", "Q4_K_M", "Q4_K_S", "Q4_0", "IQ4_N
 MAX_FILE = 45 * 10**9   # split anything bigger before uploading to Hugging Face
 
 WORK = os.path.expanduser(os.environ.get("QUILL_EXPORT_DIR", "~/quill-export"))
+THREADS = int(os.environ.get("QUILL_THREADS", os.cpu_count()))
 LLAMA = os.path.join(WORK, "llama.cpp")
 BIN = os.path.join(LLAMA, "build", "bin")
 
@@ -348,8 +349,11 @@ def verify(adapters, name):
     print("OK: deltas reached", ", ".join(sorted(changed_kinds)))
 
 
-def quantize(types, name):
-    src = os.path.join(out_dir(name), f"{name}-BF16.gguf")
+def quantize(types, name, imatrix=None, source=None):
+    """imatrix defaults to ggml-org's matrix for the base model; source to <name>-BF16.gguf."""
+    src = source or os.path.join(out_dir(name), f"{name}-BF16.gguf")
+    imatrix = imatrix or os.path.join(WORK, "base", IMATRIX)
+    os.makedirs(out_dir(name), exist_ok=True)
     known = subprocess.run([os.path.join(BIN, "llama-quantize"), "--help"], capture_output=True, text=True)
     listing = known.stdout + known.stderr
     for t in types:
@@ -360,8 +364,56 @@ def quantize(types, name):
         if f" {t} " not in listing and f" {t}:" not in listing:
             print(f"llama-quantize at {LLAMA_CPP_SHA[:8]} does not list {t}; skipping")
             continue
-        run(os.path.join(BIN, "llama-quantize"), "--imatrix", os.path.join(WORK, "base", IMATRIX),
-            src, out, t, os.cpu_count())
+        run(os.path.join(BIN, "llama-quantize"), "--imatrix", imatrix, src, out, t, THREADS)
+
+
+def make_imatrix(gguf, calib, out, chunks):
+    """Importance matrix from calibration text. --parse-special reads the chat tokens as tokens."""
+    run(os.path.join(BIN, "llama-imatrix"), "-m", gguf, "-f", calib, "-o", out, "--parse-special",
+        "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack")
+
+
+KLD_LINES = {"mean_kld": r"Mean\s+KLD:\s+([-\d.]+)", "kld_99": r"99\.0%\s+KLD:\s+([-\d.]+)",
+             "same_top_p": r"Same top p:\s+([\d.]+)", "ppl": r"Mean\s+PPL\(Q\)\s*:\s+([\d.]+)",
+             "ppl_ref": r"Mean\s+PPL\(base\)\s*:\s+([\d.]+)"}
+
+
+def kld(name, text, chunks, ref=None, quants=None):
+    """For each quant: size, KL divergence and top-token agreement against the reference (BF16)
+    on held-out text. Writes eval/<name>-kld.json and a markdown table."""
+    ref = ref or os.path.join(out_dir(name), f"{name}-BF16.gguf")
+    ev = os.path.join(WORK, "eval")
+    os.makedirs(ev, exist_ok=True)
+    logits = os.path.join(ev, f"{name}-ref-logits.bin")
+    common = ["-f", text, "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack"]
+    if not os.path.exists(logits):
+        run(os.path.join(BIN, "llama-perplexity"), "-m", ref, *common, "--kl-divergence-base", logits)
+    files = quants or [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name)))
+                       if f.endswith(".gguf") and "BF16" not in f and "imatrix" not in f]
+    table_path = os.path.join(ev, f"{name}-kld.json")
+    rows = json.load(open(table_path)) if os.path.exists(table_path) else {}
+    for q in files:
+        tag = os.path.basename(q)[:-5]
+        if tag in rows:
+            continue
+        log = os.path.join(ev, f"{tag}-kld.log")
+        with open(log, "w") as f:
+            subprocess.run([os.path.join(BIN, "llama-perplexity"), "-m", q, *map(str, common),
+                            "--kl-divergence-base", logits, "--kl-divergence"],
+                           stdout=f, stderr=subprocess.STDOUT, check=True)
+        out = open(log).read()
+        row = {"size_gb": round(os.path.getsize(q) / 1e9, 2)}
+        for key, pattern in KLD_LINES.items():
+            m = re.search(pattern, out)
+            row[key] = float(m.group(1)) if m else None
+        rows[tag] = row
+        json.dump(rows, open(table_path, "w"), indent=1)
+        print(tag, row, flush=True)
+    lines = ["| Quant | Size (GB) | Mean KLD | 99th pct KLD | Same top token | PPL |", "|---|---|---|---|---|---|"]
+    for tag, r in sorted(rows.items(), key=lambda kv: -kv[1]["size_gb"]):
+        lines.append(f"| {tag} | {r['size_gb']} | {r['mean_kld']} | {r['kld_99']} | {r['same_top_p']}% | {r['ppl']} |")
+    open(os.path.join(ev, f"{name}-kld.md"), "w").write("\n".join(lines) + "\n")
+    print("\n".join(lines))
 
 
 # The Inkling 2 chat format with reasoning effort "none", written out so no template engine is involved.
@@ -410,12 +462,17 @@ def upload(gguf_repo, lora_repo, adapter, card, name, public=False):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("step", choices=["check", "tools", "base", "merge", "verify", "quantize", "test", "upload"])
+    p.add_argument("step", choices=["check", "tools", "base", "merge", "verify", "imatrix", "quantize", "kld", "test",
+                                     "upload"])
     p.add_argument("--adapter", action="append", default=[],
                    help="local folder or hf://user/repo/subfolder; repeat to stack adapters")
     p.add_argument("--name", default=NAME, help="release name, e.g. Quill-v2-abliterated")
     p.add_argument("--types", nargs="+", default=QUANTS)
-    p.add_argument("--gguf", help="test: GGUF file to load")
+    p.add_argument("--gguf", help="test / imatrix: GGUF file to load; quantize: source instead of <name>-BF16")
+    p.add_argument("--imatrix", help="quantize: importance matrix (default ggml-org's, for the base model); "
+                                     "imatrix: output file")
+    p.add_argument("--calib", help="imatrix: calibration text; kld: held-out text")
+    p.add_argument("--chunks", default="400", help="imatrix / kld: number of 512-token chunks")
     p.add_argument("--gguf-repo")
     p.add_argument("--lora-repo")
     p.add_argument("--public", action="store_true", help="upload: create new repos as public (default private)")
@@ -432,8 +489,13 @@ def main():
         merge([fetch_adapter(x) for x in a.adapter], a.name)
     elif a.step == "verify":
         verify([fetch_adapter(x) for x in a.adapter], a.name)
+    elif a.step == "imatrix":
+        make_imatrix(a.gguf or os.path.join(out_dir(a.name), f"{a.name}-Q8_0.gguf"), a.calib,
+                     a.imatrix or os.path.join(out_dir(a.name), f"{a.name}-imatrix.gguf"), a.chunks)
     elif a.step == "quantize":
-        quantize(a.types, a.name)
+        quantize(a.types, a.name, a.imatrix, a.gguf)
+    elif a.step == "kld":
+        kld(a.name, a.calib, a.chunks)
     elif a.step == "test":
         smoke_test(a.gguf or os.path.join(out_dir(a.name), f"{a.name}-Q4_K_M.gguf"))
     else:
