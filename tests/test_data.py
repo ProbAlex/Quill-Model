@@ -131,6 +131,30 @@ def test_user_prefix_and_drop_pattern():
     assert report["skipped"] == {"matches drop_pattern": 1}
 
 
+def test_oasst_paths_follow_top_ranked_replies():
+    from prepare_data import oasst_paths
+
+    def msg(mid, parent, role, text, rank=None, lang="en", deleted=False, review=True, t="1"):
+        return {"message_id": mid, "parent_id": parent, "role": role, "text": text, "rank": rank,
+                "lang": lang, "deleted": deleted, "review_result": review, "created_date": t}
+    rows = [
+        msg("r", None, "prompter", "Hi"),
+        msg("a1", "r", "assistant", "second best", rank=1),
+        msg("a0", "r", "assistant", "best", rank=0),
+        msg("p2", "a0", "prompter", "later follow-up", t="2"),
+        msg("p1", "a0", "prompter", "early follow-up", t="1"),
+        msg("b0", "p1", "assistant", "reply to early", rank=0),
+        msg("c0", "p2", "assistant", "reply to later", rank=0),
+        msg("x", None, "prompter", "Hola", lang="es"),
+        msg("x0", "x", "assistant", "Hola!", rank=0, lang="es"),
+        msg("d", None, "prompter", "deleted reply"),
+        msg("d0", "d", "assistant", "gone", rank=0, deleted=True),
+    ]
+    assert oasst_paths(rows) == [{"messages": [
+        {"role": "user", "content": "Hi"}, {"role": "assistant", "content": "best"},
+        {"role": "user", "content": "early follow-up"}, {"role": "assistant", "content": "reply to early"}]}]
+
+
 def test_repeat_must_be_positive_int():
     assert normalize_spec("a/b")["repeat"] == 1
     with pytest.raises(ValueError):
@@ -225,7 +249,14 @@ def test_kaggle_build_embeds_code_and_stage(tmp_path):
     code = next(s for s in sources if "QUILL:CODE" in s)
     assert code.startswith("import json\n# QUILL:CODE (embedded") and "src/train.py" in code
     meta = json.load(open(tmp_path / "kernel-metadata.json"))
-    assert meta["is_private"] is True and meta["enable_gpu"] is True
+    assert meta["is_private"] is True and meta["enable_gpu"] is True and meta["dataset_sources"] == []
+
+
+def test_kaggle_build_attaches_token_dataset(tmp_path):
+    import kaggle_run
+    kaggle_run.build("check", "someone/quill-v2", str(tmp_path), "someone/quill-hf-token")
+    meta = json.load(open(tmp_path / "kernel-metadata.json"))
+    assert meta["dataset_sources"] == ["someone/quill-hf-token"] and meta["enable_gpu"] is False
 
 
 def test_kaggle_build_refuses_tokens(tmp_path, monkeypatch):

@@ -5,6 +5,12 @@
     python src/kaggle_run.py train
     python src/kaggle_run.py status
     python src/kaggle_run.py output                # download the latest run's log and files
+    python src/kaggle_run.py token                 # upload your HF token as a private Kaggle dataset
+
+Kaggle's API cannot set notebook secrets. `token` is the stopgap: it uploads
+~/.cache/huggingface/token as the private dataset <you>/quill-hf-token, which
+pushes attach when it exists. Prefer the HF_TOKEN secret (Add-ons > Secrets in
+the notebook editor); delete the dataset and rotate the token once you switch.
 
 The pushed notebook is notebooks/quill_kaggle_finetune.ipynb with two changes:
 STAGE is filled in, and the git clone cell is replaced by a cell that writes
@@ -19,6 +25,7 @@ NOTEBOOK = os.path.join(ROOT, "notebooks", "quill_kaggle_finetune.ipynb")
 STAGES = ["check", "smoke", "train", "eval", "abliterate-smoke", "abliterate"]
 EMBED = ["src/*.py", "configs/*.yaml", "evals/prompts.jsonl", "requirements.txt"]
 RUNS = os.path.expanduser(os.environ.get("QUILL_RUNS_DIR", "~/quill-runs"))
+TOKEN_DATASET = "quill-hf-token"
 
 
 def kaggle(*args, capture=False):
@@ -46,7 +53,29 @@ def git_label():
         return "unknown"
 
 
-def build(stage, kernel_id, workdir):
+def upload_token(user):
+    """Upload the local HF token as a private Kaggle dataset, never printing it."""
+    import shutil
+    src = os.path.expanduser("~/.cache/huggingface/token")
+    if not os.path.isfile(src):
+        sys.exit("No Hugging Face token at ~/.cache/huggingface/token. Run `hf auth login` first.")
+    with tempfile.TemporaryDirectory(prefix="quill-token-") as d:
+        shutil.copy(src, os.path.join(d, "token"))
+        os.chmod(os.path.join(d, "token"), 0o600)
+        with open(os.path.join(d, "dataset-metadata.json"), "w") as f:
+            json.dump({"title": TOKEN_DATASET, "id": f"{user}/{TOKEN_DATASET}", "licenses": [{"name": "other"}]}, f)
+        if token_dataset_exists(user):
+            kaggle("datasets", "version", "-p", d, "-m", "token update")
+        else:
+            kaggle("datasets", "create", "-p", d)   # private unless --public is given
+
+
+def token_dataset_exists(user):
+    r = subprocess.run(["kaggle", "datasets", "status", f"{user}/{TOKEN_DATASET}"], capture_output=True, text=True)
+    return r.returncode == 0 and "ready" in r.stdout.lower()
+
+
+def build(stage, kernel_id, workdir, token_dataset=None):
     files = {}
     for pattern in EMBED:
         for path in sorted(glob.glob(os.path.join(ROOT, pattern))):
@@ -80,7 +109,7 @@ def build(stage, kernel_id, workdir):
     meta = {"id": kernel_id, "title": kernel_id.split("/")[1], "code_file": "quill.ipynb",
             "language": "python", "kernel_type": "notebook", "is_private": True,
             "enable_gpu": stage != "check", "enable_internet": True,
-            "dataset_sources": [], "competition_sources": [], "kernel_sources": [], "model_sources": []}
+            "dataset_sources": [token_dataset] if token_dataset else [], "competition_sources": [], "kernel_sources": [], "model_sources": []}
     with open(os.path.join(workdir, "kernel-metadata.json"), "w") as f:
         json.dump(meta, f, indent=1)
 
@@ -117,7 +146,7 @@ def download(kernel_id, stage):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("action", choices=STAGES + ["status", "output"])
+    p.add_argument("action", choices=STAGES + ["status", "output", "token"])
     p.add_argument("--kernel", help="user/slug (default: <your kaggle user>/quill-v2)")
     p.add_argument("--wait", action="store_true", help="wait for the run, then download its output")
     a = p.parse_args()
@@ -126,9 +155,13 @@ def main():
         status(kernel_id)
     elif a.action == "output":
         download(kernel_id, "latest")
+    elif a.action == "token":
+        upload_token(kernel_id.split("/")[0])
     else:
+        user = kernel_id.split("/")[0]
+        token_dataset = f"{user}/{TOKEN_DATASET}" if token_dataset_exists(user) else None
         with tempfile.TemporaryDirectory(prefix="quill-kernel-") as workdir:
-            build(a.action, kernel_id, workdir)
+            build(a.action, kernel_id, workdir, token_dataset)
             extra = [] if a.action == "check" else ["--accelerator", "NvidiaTeslaT4"]
             kaggle("kernels", "push", "-p", workdir, *extra)
         print(f"https://www.kaggle.com/code/{kernel_id}")

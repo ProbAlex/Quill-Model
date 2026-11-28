@@ -68,23 +68,16 @@ datasets:
     config: smol-constraints
     rows: 800
 
-  # Conversation.
-  - id: HuggingFaceTB/smoltalk
-    revision: 5feaf2fd3ffca7c237fc38d1861bc30365d48ffa
-    config: everyday-conversations
-    rows: 600
+  # Conversation. Human-written OpenAssistant chats (English, top-ranked reply at each turn),
+  # plus UltraChat. No Llama-generated data: its prose is what Quill should move away from.
+  - id: OpenAssistant/oasst2
+    revision: 179dd21fc55192153d94adb0e0ce8f69e222bf75
+    format: oasst_tree
+    lang: en
+    rows: 1200
+    shareable: true
   - id: HuggingFaceH4/ultrachat_200k
     revision: 8049631c405ae6576f93f445c6b8166f76f5505a
     split: train_sft
     rows: 600
-    shareable: true
-
-  # Three-turn chats rated good or excellent, in the categories Quill is for.
-  - id: HuggingFaceTB/smoltalk
-    revision: 5feaf2fd3ffca7c237fc38d1861bc30365d48ffa
-    config: smol-magpie-ultra
-    rows: 600
-    where:
-      quality: [good, excellent]
-      category: [creative-writing, editing, advice-seeking, role-playing, brainstorming]
     shareable: true

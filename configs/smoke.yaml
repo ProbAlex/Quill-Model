@@ -30,13 +30,10 @@ datasets:
     columns: {user: prompt, assistant: chosen}
   - allenai/tulu-3-sft-personas-instruction-following
   - {id: HuggingFaceTB/smoltalk, config: smol-constraints}
-  - {id: HuggingFaceTB/smoltalk, config: everyday-conversations}
+  - {id: OpenAssistant/oasst2, format: oasst_tree, lang: en}
   - {id: HuggingFaceH4/ultrachat_200k, split: train_sft}
   - id: euclaise/WritingPrompts_curated
     where: {comment_score: {min: 50}}
     columns: {user: prompt, assistant: body}
     user_prefix: "Write a short story based on this prompt:\n\n"
     drop_pattern: " n't| , | \\.\\s|``"
-  - id: HuggingFaceTB/smoltalk
-    config: smol-magpie-ultra
-    where: {quality: [good, excellent], category: [creative-writing, editing, advice-seeking, role-playing, brainstorming]}

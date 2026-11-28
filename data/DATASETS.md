@@ -11,22 +11,22 @@ Kept rows come from a local dry run (`python src/prepare_data.py --config config
 | [euclaise/WritingPrompts_curated](https://huggingface.co/datasets/euclaise/WritingPrompts_curated) | Fiction | MIT | 500 | Human-written Reddit stories with a comment score of 50 or more (about the top quarter). Rows that kept the original tokenizer's spacing (`do n't`) are dropped. Attribution: euclaise. |
 | [allenai/tulu-3-sft-personas-instruction-following](https://huggingface.co/datasets/allenai/tulu-3-sft-personas-instruction-following) | Rule following | ODC-BY | 1,200 | Prompts with checkable constraints (word limits, banned words, formats). Synthetic; see the card for how it was generated. Attribution: Allen Institute for AI. |
 | [HuggingFaceTB/smoltalk](https://huggingface.co/datasets/HuggingFaceTB/smoltalk), `smol-constraints` | Rule following | Apache-2.0 | 800 | |
-| [HuggingFaceTB/smoltalk](https://huggingface.co/datasets/HuggingFaceTB/smoltalk), `smol-magpie-ultra` | Conversation | Apache-2.0 | 600 | Three-turn chats rated good or excellent, limited to creative writing, editing, advice, role-play and brainstorming. Generated with Llama 3.1 405B Instruct (see below). |
-| [HuggingFaceTB/smoltalk](https://huggingface.co/datasets/HuggingFaceTB/smoltalk), `everyday-conversations` | Conversation | See card | 600 | Comes from [everyday-conversations-llama3.1-2k](https://huggingface.co/datasets/HuggingFaceTB/everyday-conversations-llama3.1-2k), also generated with Llama 3.1. |
+| [OpenAssistant/oasst2](https://huggingface.co/datasets/OpenAssistant/oasst2) | Conversation | Apache-2.0 | 1,200 | Human-written chats from the OpenAssistant project. English only; at each turn we take the reply volunteers ranked best, skipping deleted or rejected messages (`format: oasst_tree` in `src/prepare_data.py`). Attribution: OpenAssistant (LAION). |
 | [HuggingFaceH4/ultrachat_200k](https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k), `train_sft` | Conversation | MIT | 600 | Multi-turn chats generated with ChatGPT. |
 
 The total is 4,726 training examples, or 1,182 optimizer steps at `grad_accum: 4`. Fiction is 926 rows (about 20%), rule following 2,000 (42%) and conversation 1,800 (38%).
 
-## Llama 3.1 outputs
+## Which models wrote the synthetic data
 
-`smol-magpie-ultra` and `everyday-conversations` were generated with Llama 3.1. The datasets themselves are tagged Apache-2.0, but the Llama 3.1 license asks that a model trained on Llama outputs and then distributed include "Llama" at the start of its name. Whether that binds people who only use a third party's dataset is not settled. If you want to avoid the question, replace these two subsets with human-written conversation such as [OpenAssistant/oasst_top1_2023-08-25](https://huggingface.co/datasets/OpenAssistant/oasst_top1_2023-08-25) (Apache-2.0).
+Quill uses no Llama-generated data: its prose style is one of the things Quill should move away from. The synthetic sources were written by GPT-4o (Tulu 3 personas, per the Tulu 3 paper), Qwen2.5-72B-Instruct (smol-constraints, per SmolTalk's generation code) and ChatGPT (UltraChat). The fiction and the OpenAssistant chats are human-written.
 
 ## Considered and left out
 
 | Dataset | Reason |
 |---|---|
-| [mlabonne/FineTome-100k](https://huggingface.co/datasets/mlabonne/FineTome-100k) | The card states no license. Replaced by `smol-magpie-ultra`. |
+| [mlabonne/FineTome-100k](https://huggingface.co/datasets/mlabonne/FineTome-100k) | The card states no license. |
 | [euclaise/writingprompts](https://huggingface.co/datasets/euclaise/writingprompts) | 252 of 300 sampled stories carry the original tokenizer's spacing. The curated version above is clean. |
+| HuggingFaceTB/smoltalk `smol-magpie-ultra` and `everyday-conversations` | Generated with Llama 3.1. Used in an earlier draft, replaced by OpenAssistant. |
 | [Gryphe/ChatGPT-4o-Writing-Prompts](https://huggingface.co/datasets/Gryphe/ChatGPT-4o-Writing-Prompts), [Gryphe/Opus-WritingPrompts](https://huggingface.co/datasets/Gryphe/Opus-WritingPrompts) | License listed as unknown. |
 | Claude- and GPT-written fiction sets | Quill is meant to sound less like an assistant, so the fiction is human-written. |
 

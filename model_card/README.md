@@ -12,6 +12,7 @@ datasets:
 - allenai/tulu-3-sft-personas-instruction-following
 - HuggingFaceTB/smoltalk
 - HuggingFaceH4/ultrachat_200k
+- OpenAssistant/oasst2
 tags:
 - creative-writing
 - instruction-following
@@ -78,8 +79,7 @@ QLoRA on the 4-bit base: rank 8, alpha 8, attention and MoE expert layers, learn
 | WritingPrompts curated, comment score 50 or more | Fiction | 500 |
 | Tulu 3 personas instruction following | Rule following | 1,200 |
 | SmolTalk smol-constraints | Rule following | 800 |
-| SmolTalk smol-magpie-ultra (writing, editing, advice, role-play, brainstorming) | Conversation | 600 |
-| SmolTalk everyday-conversations | Conversation | 600 |
+| OpenAssistant oasst2, English, top-ranked replies | Conversation | 1,200 |
 | UltraChat 200k | Conversation | 600 |
 
 ## Evaluation
@@ -94,4 +94,4 @@ Quill inherits the base model's limits: it can state wrong facts with confidence
 
 ## License and credits
 
-Apache-2.0, like the base model. Use is also subject to the [Thinking Machines Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/). Training data licenses are listed in `data/DATASETS.md` in the GitHub repo: the Gutenberg DPO data is CC-BY-4.0 (Jon Durbin), WritingPrompts curated is MIT (euclaise), and the Tulu 3 data is ODC-BY (Allen Institute for AI). Two SmolTalk subsets were generated with Llama 3.1. Trained with [Unsloth](https://github.com/unslothai/unsloth); quantized with [llama.cpp](https://github.com/ggml-org/llama.cpp).
+Apache-2.0, like the base model. Use is also subject to the [Thinking Machines Model Acceptable Use Policy](https://thinkingmachines.ai/model-acceptable-use-policy/). Training data licenses are listed in `data/DATASETS.md` in the GitHub repo: the Gutenberg DPO data is CC-BY-4.0 (Jon Durbin), WritingPrompts curated is MIT (euclaise), and the Tulu 3 data is ODC-BY (Allen Institute for AI). The OpenAssistant chats are Apache-2.0. No Llama-generated data was used. Trained with [Unsloth](https://github.com/unslothai/unsloth); quantized with [llama.cpp](https://github.com/ggml-org/llama.cpp).

@@ -175,6 +175,44 @@ def open_stream(spec):
                         revision=spec.get("revision"), streaming=True)
 
 
+def oasst_paths(rows, lang="en"):
+    """Turn OpenAssistant message trees into conversations.
+
+    OASST stores every message once, linked by parent_id, with volunteers ranking sibling
+    replies (rank 0 is best). From each root prompt in `lang`, follow the rank-0 assistant
+    reply, then a follow-up prompt that itself got a rank-0 reply, and so on. Deleted and
+    review-rejected messages are skipped. Returns rows in the usual {"messages": [...]} form.
+    """
+    def usable(m):
+        return m["lang"] == lang and not m["deleted"] and m["review_result"] is not False
+
+    children = {}
+    for m in rows:
+        if m["parent_id"] is not None and usable(m):
+            children.setdefault(m["parent_id"], []).append(m)
+
+    def best_reply(prompt):
+        ranked = [c for c in children.get(prompt["message_id"], []) if c["role"] == "assistant" and c["rank"] == 0]
+        return ranked[0] if ranked else None
+
+    paths = []
+    for root in rows:
+        if root["parent_id"] is not None or root["role"] != "prompter" or not usable(root):
+            continue
+        messages, prompt = [], root
+        while prompt is not None:
+            reply = best_reply(prompt)
+            if reply is None:
+                break
+            messages += [{"role": "user", "content": prompt["text"]}, {"role": "assistant", "content": reply["text"]}]
+            follow_ups = sorted((c for c in children.get(reply["message_id"], [])
+                                 if c["role"] == "prompter" and best_reply(c)), key=lambda c: c["created_date"])
+            prompt = follow_ups[0] if follow_ups else None
+        if messages:
+            paths.append({"messages": messages})
+    return paths
+
+
 def check_where(row, where):
     """`where` maps a column to a list of allowed values, or to {"min": x} / {"max": x}."""
     for column, rule in (where or {}).items():
@@ -227,7 +265,14 @@ def load_spec(spec, tokenizer, max_seq_length, seed, smoke=False, stream=None):
     text_tokenizer = getattr(tokenizer, "tokenizer", tokenizer)
     count_tokens = lambda t: len(text_tokenizer(t, add_special_tokens=False).input_ids)
     want = SMOKE_ROWS if smoke else spec["rows"]
-    if stream is None:
+    if stream is None and spec.get("format") == "oasst_tree":   # needs whole trees, so no streaming
+        from datasets import load_dataset
+        import random
+        rows = load_dataset(spec["id"], split=spec.get("split", "train"), revision=spec.get("revision"))
+        paths = oasst_paths(rows.to_list(), spec.get("lang", "en"))
+        random.Random(seed).shuffle(paths)
+        stream = iter(paths)
+    elif stream is None:
         stream = open_stream(spec).shuffle(seed=seed, buffer_size=200 if smoke else 10_000)
     texts, convos, skipped, seen = [], [], Counter(), 0
     for seen, row in enumerate(stream, start=1):
