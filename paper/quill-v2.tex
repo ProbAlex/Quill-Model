@@ -4,6 +4,7 @@
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage{amsmath}
+\usepackage{amssymb}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{xcolor}
@@ -26,7 +27,7 @@ Quill v2 is a QLoRA fine-tune of Inkling 2 Mini, a 26.4B-parameter mixture-of-ex
 
 \section{Introduction}
 
-Small open models are now good enough at general tasks that the interesting question for a hobbyist or a small team is whether they can be pushed toward a particular style of use without losing what they already do well. Quill targets three skills that matter to people who use a local model for writing: fiction that reads like a person wrote it, conversation that stays on topic across turns, and instructions with hard constraints such as word limits, required keywords or output formats.
+Small open models now handle general tasks well enough that a hobbyist or a small team can reasonably try to adapt one to a particular use, provided the adaptation does not cost what the model already does well. Quill targets three skills that matter to people who use a local model for writing: fiction that reads like a person wrote it, conversation that stays on topic across turns, and instructions with hard constraints such as word limits, required keywords or output formats.
 
 The base model, Inkling 2 Mini \cite{inkling}, is an unusual target for this. It is a sparse mixture of experts with 128 experts per layer, its middle layers run three times per token, and its weights ship in 4-bit NVFP4. Most fine-tuning and conversion tools assume a dense model or at least separate expert matrices, and several parts of the usual pipeline had to be adapted. This report describes those adaptations along with the results, because they are the part most likely to be useful to others working with similar models.
 

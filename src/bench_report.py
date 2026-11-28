@@ -19,7 +19,7 @@ what. evals/bench/judge/key.json maps task ids back to models and is only read b
 import argparse, glob, hashlib, json, math, os, random, re, shutil, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BENCH = os.path.join(ROOT, "evals", "bench")
+BENCH = os.environ.get("QUILL_BENCH_DIR") or os.path.join(ROOT, "evals", "bench")
 JUDGE = os.path.join(BENCH, "judge")
 SCRATCH = "leafyalex/quill-v2-scratch"
 
