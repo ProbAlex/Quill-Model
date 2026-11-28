@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+% Placeholder for numbers that come from runs still in progress. Must be gone before release.
+\newcommand{\tbd}[1]{\textcolor{red}{[TBD: #1]}}
+
+\title{Quill v2: Fine-Tuning a Looped Mixture-of-Experts Model\\for Fiction, Conversation and Instruction Following\\on Two Free T4 GPUs}
+\author{Alexander Dial}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Quill v2 is a QLoRA fine-tune of Inkling 2 Mini, a 26.4B-parameter mixture-of-experts language model with 3.4B active parameters and looped layers, aimed at three skills: writing fiction, holding a conversation and following explicit instructions. The whole run used free hardware: training took \tbd{hours} on Kaggle's two NVIDIA T4 GPUs, and the GGUF conversion ran on a home server. The adapter covers the attention projections and all 128 experts in every layer. llama.cpp's LoRA tooling cannot convert LoRA on fused expert tensors, so we merge those deltas directly into the GGUF and check the result value by value against the adapter. We compare Quill with the base model at the same 4-bit quantization on ten standard benchmarks. \tbd{one-sentence summary of gains and losses}. We release the adapter, 24 GGUF quantizations built with an importance matrix computed on Quill itself, the training and evaluation code, and every raw benchmark output.
+\end{abstract}
+
+\section{Introduction}
+
+Small open models are now good enough at general tasks that the interesting question for a hobbyist or a small team is whether they can be pushed toward a particular style of use without losing what they already do well. Quill targets three skills that matter to people who use a local model for writing: fiction that reads like a person wrote it, conversation that stays on topic across turns, and instructions with hard constraints such as word limits, required keywords or output formats.
+
+The base model, Inkling 2 Mini \cite{inkling}, is an unusual target for this. It is a sparse mixture of experts with 128 experts per layer, its middle layers run three times per token, and its weights ship in 4-bit NVFP4. Most fine-tuning and conversion tools assume a dense model or at least separate expert matrices, and several parts of the usual pipeline had to be adapted. This report describes those adaptations along with the results, because they are the part most likely to be useful to others working with similar models.
+
+The contributions are:
+\begin{itemize}
+\item a training recipe that fits LoRA on both the attention layers and all experts of a 26B mixture-of-experts model into two 15\,GB T4 GPUs;
+\item a method to merge LoRA trained on fused expert tensors into a llama.cpp GGUF, with a verification step that compares merged weights against the adapter;
+\item a like-for-like comparison of Quill and its base model on ten standard benchmarks, with paired confidence intervals and all raw outputs published;
+\item 24 quantizations from 8 bits down to 1.6 bits per weight, with KL-divergence measurements for each against the full-precision model.
+\end{itemize}
+
+\section{Base model}
+
+Inkling 2 Mini \cite{inkling} is released by Thinking Machines under the Apache-2.0 license. It has 24 transformer layers with a hidden size of 2304. Each layer has a mixture-of-experts feed-forward block with 128 experts, of which 8 are active per token, for 26.4B parameters in total and 3.4B active. Layers 6 to 17 form a loop that runs three times per token, so a forward pass evaluates 48 layer applications. The attention output projection is wrapped in a learned gate, and the model reads earlier layer outputs through learned queries (``attention residuals'') instead of a plain residual sum. The official checkpoint stores weights in NVFP4. The chat format marks each message with role tokens and a content-type token, and a system line sets a ``thinking effort'' level; at effort 0 the model is expected to answer without a reasoning section.
+
+\section{Training data}
+
+The training set has 4,726 examples drawn from seven public datasets (Table~\ref{tab:data}), pinned to fixed revisions. About 20\% is fiction, 42\% instruction following and 38\% conversation. Every example was rendered with Inkling's chat template at thinking effort 0, and examples longer than 2,048 tokens were dropped rather than truncated.
+
+The fiction is entirely human-written: chapters from public-domain Project Gutenberg novels, paired with a prompt that describes the chapter, and top-voted stories from Reddit's WritingPrompts forum \cite{fan2018}. Because only 213 Gutenberg chapters fit in 2,048 tokens, each was used twice. The conversation data combines human-written OpenAssistant chats \cite{oasst}, taking the reply that volunteers ranked best at each turn, with UltraChat \cite{ultrachat}. The instruction-following data comes from the Tulu~3 persona set \cite{tulu3} and SmolTalk's constraint subset \cite{smollm2}, both of which pair prompts with verifiable constraints. We excluded datasets generated by Llama models, whose prose style is one of the things Quill is meant to move away from, and datasets without a stated license.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llrl}
+\toprule
+Dataset & Skill & Examples & Written by \\
+\midrule
+Gutenberg DPO v0.1 (chosen side) & Fiction & $157 \times 2$ & Human \\
+Gutenberg2 DPO (chosen side) & Fiction & $56 \times 2$ & Human \\
+WritingPrompts, curated, score $\ge 50$ & Fiction & 500 & Human \\
+Tulu 3 personas, instruction following & Instructions & 1,200 & GPT-4o \\
+SmolTalk smol-constraints & Instructions & 800 & Qwen2.5-72B \\
+OpenAssistant oasst2 (English, top-ranked) & Conversation & 1,200 & Human \\
+UltraChat 200k (train\_sft) & Conversation & 600 & ChatGPT \\
+\midrule
+Total & & 4,726 & \\
+\bottomrule
+\end{tabular}
+\caption{Training data. Revisions and licenses are listed in the repository.}
+\label{tab:data}
+\end{table}
+
+\section{Training}
+
+We trained with QLoRA \cite{qlora, lora} through Unsloth \cite{unsloth}, loading the base model in 4 bits and splitting it across two T4 GPUs (about 7\,GB each). LoRA adapters of rank 8 and $\alpha = 8$ were attached to the attention query, key, value and output projections, to the attention output gate, and to both fused expert tensors in every layer (\texttt{gate\_up\_proj} and \texttt{down\_proj}, covering all 128 experts). The vision encoder was left untouched. The loss was computed on the model's replies only.
+
+We used one epoch of 1,182 optimizer steps with a batch of one example and four gradient-accumulation steps, a learning rate of $2 \times 10^{-5}$ with 50 warmup steps and linear decay, 8-bit AdamW, weight decay 0.001 and seed 3407. Peak memory in a test run was 13.45\,GB of the 14\,GB usable on each T4. Steps took about 28 seconds, and the full run took \tbd{hours} in a single Kaggle session. Training loss fell from 1.50 (mean of the first 50 steps) to about 1.3 by step 100 and stayed near that level \tbd{final loss}; individual steps vary between about 0.6 and 1.9 because human fiction is much harder to predict than chat or constrained answers. The run checkpointed every 50 steps to a private Hugging Face repository so that it could resume in a new session.
+
+\section{Merging expert LoRA into GGUF}
+\label{sec:merge}
+
+llama.cpp \cite{llamacpp} runs Inkling 2 Mini from GGUF files, and its \texttt{convert\_lora\_to\_gguf} tool converts the attention part of the adapter. It has no mapping for LoRA trained on fused expert tensors. PEFT stores such an adapter as one pair of matrices per expert tensor, with $A \in \mathbb{R}^{rE \times d_{in}}$ and $B \in \mathbb{R}^{d_{out} \times rE}$ for $E = 128$ experts. The update for expert $e$ is
+\begin{equation}
+\Delta W_e = \frac{\alpha}{r}\, B_{[:,\, :,\, e]} \, A_{[e]},
+\end{equation}
+where $B$ is reshaped to $(d_{out}, r, E)$ and $A$ to $(E, r, d_{in})$. We confirmed this indexing against PEFT's own \texttt{get\_delta\_weight} on the real tensors of a test adapter.
+
+The merge runs in two stages. First, the expert tensors are removed from a copy of the adapter, the remaining attention LoRA is converted with llama.cpp's tool, and \texttt{llama-export-lora} merges it into the BF16 base GGUF. Second, a script adds each expert's $\Delta W_e$ directly into the \texttt{ffn\_gate\_up\_exps} and \texttt{ffn\_down\_exps} tensors of the merged GGUF, in place and one expert at a time, which keeps peak memory under 5\,GB. In GGUF these tensors have the same memory layout as in the Hugging Face checkpoint, so no transposition is needed.
+
+A verification step then reads sampled experts from three layers of both the base and merged files and checks that the observed change matches the adapter's $\Delta W_e$ to within BF16 rounding. We tested the check itself on a synthetic GGUF into which we wrote a deliberately transposed delta; it failed as intended. On the final adapter, \tbd{verification result}. As an end-to-end check, a 4-bit quantization of the merged test model reproduced the greedy output of the same adapter running in PyTorch on Kaggle.
+
+\section{Quantization}
+
+We quantized the merged BF16 model to 24 GGUF formats from Q8\_0 (8.5 bits per weight) to IQ1\_S. Low-bit formats depend on an importance matrix that weights each column by how much it matters on typical inputs. Rather than reuse the matrix computed for the base model, we computed one on Quill from about 780,000 tokens of calibration text, 57\% of it conversations rendered in Inkling's chat format from Quill's own training sources and the rest WikiText-103 \cite{wikitext}, interleaved so that every chunk contains both. To measure what each quantization loses, we compared its next-token distribution with that of the BF16 model on held-out WikiText-2 text, reporting the mean and 99th-percentile KL divergence and how often both pick the same top token (Section~\ref{sec:quant}).
+
+\section{Evaluation}
+
+\subsection{Setup}
+
+Both models were evaluated as GGUF files at the same quantization (Q4\_K\_M), each quantized with the same importance matrix published with the base model, so that differences come from the fine-tune and not from the calibration. Both were served by the same build of llama.cpp (commit \texttt{8e23278}) on two T4 GPUs, with identical decoding settings and seeds. We used a chat template that opens the answer channel at thinking effort 0. With the stock template the base model often writes a hidden reasoning section first even at effort 0, which would mix a difference in reasoning budget into every comparison; Quill was trained without reasoning sections.
+
+\subsection{Benchmarks}
+
+We chose one or two established benchmarks per skill and used each benchmark's published prompts and scoring code wherever they exist.
+
+\begin{description}
+\item[Instruction following.] IFEval \cite{ifeval} (541 prompts) scored with Google's checker as packaged in lm-evaluation-harness 0.4.13, and IFBench \cite{ifbench} (300 prompts), scored with AllenAI's evaluation code. IFBench's constraint types do not appear in IFEval-style training data, which matters here because the Tulu~3 persona set was built from IFEval-like constraints.
+\item[Creative writing.] EQ-Bench Creative Writing v3 \cite{eqbench}: 32 prompts, three seeds each, temperature 0.7 and min-$p$ 0.1, scored on the benchmark's 22-criterion rubric.
+\item[Conversation.] MT-Bench \cite{mtbench}: 80 two-turn questions with FastChat's per-category temperatures and single-answer grading on a 1 to 10 scale, using GPT-4 reference answers for math, reasoning and coding.
+\item[Coding.] HumanEval+ and MBPP+ from EvalPlus 0.3.1 \cite{evalplus}, greedy, pass@1 on the extended tests.
+\item[Math.] GSM8K \cite{gsm8k} (1,319 problems) and MATH-500 \cite{math, lightman}, with final answers compared by Math-Verify \cite{mathverify}.
+\item[Knowledge.] MMLU-Pro \cite{mmlupro}, 100 questions sampled per subject with a fixed seed (1,400 in total) and the benchmark's chain-of-thought prompt, and GPQA Diamond \cite{gpqa} \tbd{if access is granted}.
+\end{description}
+
+MT-Bench and EQ-Bench are scored by a language-model judge by design. We used Claude Haiku 5.5 (\texttt{claude-haiku-5-5}) as the judge for both. The judge saw one answer at a time with no model name, and the tasks of both models were shuffled together. EQ-Bench recommends a different judge for leaderboard parity, so our EQ-Bench and MT-Bench numbers compare Quill with its base model and should not be compared with published leaderboards.
+
+For every benchmark we report the change from base to Quill with a 95\% confidence interval from a paired bootstrap over items (10,000 resamples), since both models answered the same items.
+
+\subsection{Results}
+
+\tbd{Table of results and delta chart.}
+
+\subsection{Quantization quality}
+\label{sec:quant}
+
+\tbd{Size vs. KL divergence table; Quill importance matrix vs. base importance matrix at the smallest quants.}
+
+\section{Limitations}
+
+The training set is small (4,726 examples, one epoch), and the learning rate and LoRA rank were not tuned. All benchmarks ran on 4-bit quantizations, which is how most people run a model of this size locally but adds a small amount of noise to both sides. The judged benchmarks use a single judge model, and LLM judges have known biases toward length and style \cite{mtbench}. Thinking was disabled for both models, so the math and knowledge scores understate what the base model reaches with reasoning enabled. The fiction data comes from English sources, and we did not evaluate other languages. Quill v2 is not abliterated; refusal behavior is inherited from the base model, and removing refusals is planned as separate work.
+
+\section{Release}
+
+\begin{itemize}
+\item LoRA adapter: \url{https://huggingface.co/leafyalex/Quill-v2-LoRA}
+\item GGUF quantizations: \url{https://huggingface.co/leafyalex/Quill-v2-GGUF}
+\item Code, configurations and raw benchmark outputs: \url{https://github.com/ProbAlex/Quill-Model}
+\end{itemize}
+
+Quill is released under Apache-2.0, the license of its base model, subject to the base model's acceptable use policy. Each dataset keeps its own license.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{inkling} Thinking Machines. Inkling 2 Mini. \url{https://huggingface.co/thinkingmachines/Inkling-2-Mini}, 2026.
+\bibitem{lora} E.~J. Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and W.~Chen. LoRA: Low-rank adaptation of large language models. arXiv:2106.09685, 2021.
+\bibitem{qlora} T.~Dettmers, A.~Pagnoni, A.~Holtzman, and L.~Zettlemoyer. QLoRA: Efficient finetuning of quantized LLMs. arXiv:2305.14314, 2023.
+\bibitem{unsloth} D.~Han, M.~Han, and the Unsloth team. Unsloth. \url{https://github.com/unslothai/unsloth}.
+\bibitem{llamacpp} G.~Gerganov and contributors. llama.cpp. \url{https://github.com/ggml-org/llama.cpp}.
+\bibitem{fan2018} A.~Fan, M.~Lewis, and Y.~Dauphin. Hierarchical neural story generation. arXiv:1805.04833, 2018.
+\bibitem{oasst} A.~K{\"o}pf et al. OpenAssistant conversations: Democratizing large language model alignment. arXiv:2304.07327, 2023.
+\bibitem{ultrachat} N.~Ding et al. Enhancing chat language models by scaling high-quality instructional conversations. arXiv:2305.14233, 2023.
+\bibitem{tulu3} N.~Lambert et al. Tulu 3: Pushing frontiers in open language model post-training. arXiv:2411.15124, 2024.
+\bibitem{smollm2} L.~Ben Allal et al. SmolLM2: When smol goes big. arXiv:2502.02737, 2025.
+\bibitem{wikitext} S.~Merity, C.~Xiong, J.~Bradbury, and R.~Socher. Pointer sentinel mixture models. arXiv:1609.07843, 2016.
+\bibitem{ifeval} J.~Zhou et al. Instruction-following evaluation for large language models. arXiv:2311.07911, 2023.
+\bibitem{ifbench} V.~Pyatkin et al. Generalizing verifiable instruction following. arXiv:2507.02833, 2025.
+\bibitem{eqbench} S.~J. Paech. EQ-Bench Creative Writing v3. \url{https://github.com/EQ-bench/creative-writing-bench}, 2025.
+\bibitem{mtbench} L.~Zheng et al. Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. arXiv:2306.05685, 2023.
+\bibitem{evalplus} J.~Liu, C.~S. Xia, Y.~Wang, and L.~Zhang. Is your code generated by ChatGPT really correct? Rigorous evaluation of large language models for code generation. arXiv:2305.01210, 2023.
+\bibitem{gsm8k} K.~Cobbe et al. Training verifiers to solve math word problems. arXiv:2110.14168, 2021.
+\bibitem{math} D.~Hendrycks et al. Measuring mathematical problem solving with the MATH dataset. arXiv:2103.03874, 2021.
+\bibitem{lightman} H.~Lightman et al. Let's verify step by step. arXiv:2305.20050, 2023.
+\bibitem{mathverify} Hugging Face. Math-Verify. \url{https://github.com/huggingface/Math-Verify}.
+\bibitem{mmlupro} Y.~Wang et al. MMLU-Pro: A more robust and challenging multi-task language understanding benchmark. arXiv:2406.01574, 2024.
+\bibitem{gpqa} D.~Rein et al. GPQA: A graduate-level Google-proof Q\&A benchmark. arXiv:2311.12022, 2023.
+\end{thebibliography}
+
+\end{document}

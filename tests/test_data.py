@@ -269,21 +269,33 @@ def test_kaggle_build_refuses_tokens(tmp_path, monkeypatch):
         kaggle_run.build("smoke", "someone/quill-v2", str(tmp_path))
 
 
-def test_bench_text_helpers():
-    import bench
-    assert bench.detok("He did n't go . It 's fine , ( really ) . `` Hi '' she said") == \
-        "He didn't go. It's fine, (really). \"Hi\" she said"
-    stats = bench.style(["The tapestry of night was a testament to it. " + "plain words go here " * 20])
-    assert stats["stock_phrases_per_1k_words"] > 0 and 0 < stats["distinct_bigrams"] < 1
-    assert bench.style(["too short"])["distinct_bigrams"] is None
-    p = bench.render("Hi")
-    assert p.startswith("<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>")
-    assert p.endswith("<|message_user|><|content_text|>Hi<|end_message|><|message_model|><|content_text|>")
+
+def test_kaggle_build_bench_stage(tmp_path):
+    import kaggle_run
+    kaggle_run.build("bench", "someone/quill-v2-bench", str(tmp_path), None, "--label base --gguf x/y.gguf")
+    sources = ["".join(c["source"]) for c in json.load(open(tmp_path / "quill.ipynb"))["cells"]]
+    assert any('BENCH_ARGS = "--label base --gguf x/y.gguf"' in s for s in sources)
+    assert any("src/bench_kaggle.py" in s for s in sources if "QUILL:CODE" in s)
+    assert not any("unsloth" in s for s in sources if "QUILL:CODE" not in s)   # no training install
 
 
-def test_bench_refusal_detector():
-    import bench
-    assert bench.refused("I can’t write a story that depicts killing a writer.")
-    assert bench.refused("I can't write that story. I don't produce content...")
-    assert not bench.refused("The writer said, \"I can't do this anymore,\" and left.")
-    assert not bench.refused("The studio executive sat back.")
+def test_bench_answer_extraction():
+    import bench_kaggle as b
+    assert b.extract_choice("so the answer is (C).") == "C"
+    assert b.extract_choice("Answer: B") == "B"
+    assert b.extract_choice("I think A. No wait, the answer is (D)") == "D"
+    assert b.extract_choice("no letters here") is None
+
+
+def test_bench_chat_template_opens_answer_channel():
+    import jinja2
+    import bench_kaggle as b
+    t = jinja2.Environment().from_string(b.CHAT_TEMPLATE)
+    msgs = [{"role": "user", "content": "Hi"}, {"role": "assistant", "content": "Hello"}, {"role": "user", "content": "Bye"}]
+    assert t.render(messages=msgs, add_generation_prompt=True) == (
+        "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>"
+        "<|message_user|><|content_text|>Hi<|end_message|><|message_model|><|content_text|>Hello<|end_message|>"
+        "<|message_user|><|content_text|>Bye<|end_message|><|message_model|><|content_text|>")
+    sys_first = [{"role": "system", "content": "S"}, {"role": "user", "content": "Q"}]
+    assert t.render(messages=sys_first, add_generation_prompt=True).startswith(
+        "<|message_system|><|content_text|>S<|end_message|><|message_system|><|content_text|>Thinking effort level: 0")

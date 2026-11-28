@@ -48,7 +48,10 @@ MAX_FILE = 45 * 10**9   # split anything bigger before uploading to Hugging Face
 WORK = os.path.expanduser(os.environ.get("QUILL_EXPORT_DIR", "~/quill-export"))
 THREADS = int(os.environ.get("QUILL_THREADS", os.cpu_count()))
 LLAMA = os.path.join(WORK, "llama.cpp")
-BIN = os.path.join(LLAMA, "build", "bin")
+BIN = os.environ.get("QUILL_LLAMA_BIN") or os.path.join(LLAMA, "build", "bin")   # e.g. a CUDA build
+# Extra flags for llama-imatrix and llama-perplexity, e.g. "-ngl 99 --n-cpu-moe 99" to put attention on
+# the GPU and stream the experts from RAM.
+GPU_ARGS = os.environ.get("QUILL_GPU_ARGS", "").split()
 
 
 def run(*cmd, **kw):
@@ -370,7 +373,7 @@ def quantize(types, name, imatrix=None, source=None):
 def make_imatrix(gguf, calib, out, chunks):
     """Importance matrix from calibration text. --parse-special reads the chat tokens as tokens."""
     run(os.path.join(BIN, "llama-imatrix"), "-m", gguf, "-f", calib, "-o", out, "--parse-special",
-        "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack")
+        "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack", *GPU_ARGS)
 
 
 KLD_LINES = {"mean_kld": r"Mean\s+KLD:\s+([-\d.]+)", "kld_99": r"99\.0%\s+KLD:\s+([-\d.]+)",
@@ -387,7 +390,7 @@ def kld(name, text, chunks, ref=None, quants=None):
     # Keyed by reference file and chunk count, so quant sets that share a reference (e.g. an imatrix A/B
     # under another --name) reuse one reference pass.
     logits = os.path.join(ev, f"{os.path.basename(ref)[:-5]}-{chunks}ch-logits.bin")
-    common = ["-f", text, "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack"]
+    common = ["-f", text, "-c", "512", "--chunks", chunks, "-t", THREADS, "--no-repack", *GPU_ARGS]
     if not os.path.exists(logits):
         run(os.path.join(BIN, "llama-perplexity"), "-m", ref, *common, "--kl-divergence-base", logits)
     files = [os.path.join(out_dir(name), f) for f in sorted(os.listdir(out_dir(name)))

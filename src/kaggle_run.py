@@ -6,6 +6,9 @@
     python src/kaggle_run.py status
     python src/kaggle_run.py output                # download the latest run's log and files
     python src/kaggle_run.py token                 # upload your HF token as a private Kaggle dataset
+    python src/kaggle_run.py bench --bench-args "--label base --gguf bench-gguf/X.gguf"
+                                                   # benchmarks (notebooks/quill_kaggle_bench.ipynb),
+                                                   # pushed to <user>/quill-v2-bench, never the training kernel
 
 Kaggle's API cannot set notebook secrets. `token` is the stopgap: it uploads
 ~/.cache/huggingface/token as the private dataset <you>/quill-hf-token, which
@@ -22,7 +25,8 @@ import argparse, glob, json, os, re, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTEBOOK = os.path.join(ROOT, "notebooks", "quill_kaggle_finetune.ipynb")
-STAGES = ["check", "smoke", "train", "eval", "abliterate-smoke", "abliterate"]
+BENCH_NOTEBOOK = os.path.join(ROOT, "notebooks", "quill_kaggle_bench.ipynb")
+STAGES = ["check", "smoke", "train", "eval", "abliterate-smoke", "abliterate", "bench"]
 EMBED = ["src/*.py", "configs/*.yaml", "evals/prompts.jsonl", "requirements.txt"]
 RUNS = os.path.expanduser(os.environ.get("QUILL_RUNS_DIR", "~/quill-runs"))
 TOKEN_DATASET = "quill-hf-token"
@@ -75,7 +79,7 @@ def token_dataset_exists(user):
     return r.returncode == 0 and "ready" in r.stdout.lower()
 
 
-def build(stage, kernel_id, workdir, token_dataset=None):
+def build(stage, kernel_id, workdir, token_dataset=None, bench_args=None):
     files = {}
     for pattern in EMBED:
         for path in sorted(glob.glob(os.path.join(ROOT, pattern))):
@@ -95,12 +99,17 @@ def build(stage, kernel_id, workdir, token_dataset=None):
         "        f.write(text)\n"
         f"print('Code: {len(files)} files from local git {git_label()}')\n"
     )
-    nb = json.load(open(NOTEBOOK))
+    nb = json.load(open(BENCH_NOTEBOOK if stage == "bench" else NOTEBOOK))
     for cell in nb["cells"]:
         src = "".join(cell["source"])
         if src.startswith("# QUILL:SETTINGS"):
             src, n = re.subn(r'^STAGE\s*=.*$', f'STAGE    = "{stage}"', src, count=1, flags=re.M)
             assert n == 1, "STAGE line not found in the settings cell"
+            if stage == "bench":
+                assert bench_args, "the bench stage needs --bench-args"
+                src, n = re.subn(r'^BENCH_ARGS\s*=.*$', lambda m: f"BENCH_ARGS = {json.dumps(bench_args)}", src,
+                                 count=1, flags=re.M)
+                assert n == 1, "BENCH_ARGS line not found in the settings cell"
             cell["source"] = src.splitlines(True)
         elif src.startswith("# QUILL:CODE"):
             cell["source"] = ("import json\n" + code_cell).splitlines(True)
@@ -149,8 +158,9 @@ def main():
     p.add_argument("action", choices=STAGES + ["status", "output", "token"])
     p.add_argument("--kernel", help="user/slug (default: <your kaggle user>/quill-v2)")
     p.add_argument("--wait", action="store_true", help="wait for the run, then download its output")
+    p.add_argument("--bench-args", help="bench: arguments for src/bench_kaggle.py")
     a = p.parse_args()
-    kernel_id = a.kernel or f"{kaggle_user()}/quill-v2"
+    kernel_id = a.kernel or f"{kaggle_user()}/quill-v2" + ("-bench" if a.action == "bench" else "")
     if a.action == "status":
         status(kernel_id)
     elif a.action == "output":
@@ -161,7 +171,7 @@ def main():
         user = kernel_id.split("/")[0]
         token_dataset = f"{user}/{TOKEN_DATASET}" if token_dataset_exists(user) else None
         with tempfile.TemporaryDirectory(prefix="quill-kernel-") as workdir:
-            build(a.action, kernel_id, workdir, token_dataset)
+            build(a.action, kernel_id, workdir, token_dataset, a.bench_args)
             extra = [] if a.action == "check" else ["--accelerator", "NvidiaTeslaT4"]
             kaggle("kernels", "push", "-p", workdir, *extra)
         print(f"https://www.kaggle.com/code/{kernel_id}")
