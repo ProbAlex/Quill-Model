@@ -107,10 +107,12 @@ No BF16 safetensors of the base exist, and a 16-bit merge would need about 60 GB
 ```
 leafyalex/
   quill-v2-scratch/        private: checkpoints, smoke/, final/, abliteration/, evals/
-  Quill-v2-LoRA/           public: SFT adapter, tokenizer, model card, LICENSE
-  Quill-v2-GGUF/           public: BF16 and Q8_0 down to IQ1_S, mmproj, model card
-  Quill-v2-abliterated-GGUF/   public, if you decide to release it
+  Quill-v2-LoRA/           SFT adapter, tokenizer, model card, LICENSE
+  Quill-v2-GGUF/           BF16 and Q8_0 down to IQ1_S, mmproj, model card
+  Quill-v2-abliterated-GGUF/   only if an abliterated variant is made
 ```
+
+`export.py upload` creates these repos as private. Pass `--public` to create them public, or change the visibility later in the repo settings.
 
 ## Training data
 

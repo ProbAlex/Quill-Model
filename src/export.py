@@ -374,11 +374,11 @@ def smoke_test(gguf):
         "-n", "40", "--temp", "0", "-c", "512", "-p", TEST_PROMPT, stdin=subprocess.DEVNULL)
 
 
-def upload(gguf_repo, lora_repo, adapter, card, name):
+def upload(gguf_repo, lora_repo, adapter, card, name, public=False):
     from huggingface_hub import HfApi
     api = HfApi()
     if lora_repo and adapter:
-        api.create_repo(lora_repo, exist_ok=True)
+        api.create_repo(lora_repo, private=not public, exist_ok=True)   # private unless --public
         stage = os.path.join(WORK, f"stage-{name}-lora")
         shutil.rmtree(stage, ignore_errors=True)
         shutil.copytree(adapter, stage, ignore=shutil.ignore_patterns("checkpoint-*", "*.pt", "rng_state*"))
@@ -386,7 +386,7 @@ def upload(gguf_repo, lora_repo, adapter, card, name):
         shutil.copy(os.path.join(os.path.dirname(__file__), "..", "LICENSE"), stage)
         api.upload_folder(repo_id=lora_repo, folder_path=stage, commit_message="Quill LoRA adapter")
     if gguf_repo:
-        api.create_repo(gguf_repo, exist_ok=True)
+        api.create_repo(gguf_repo, private=not public, exist_ok=True)
         stage = os.path.join(WORK, f"stage-{name}")   # hard links, so no extra disk space
         shutil.rmtree(stage, ignore_errors=True)
         os.makedirs(stage)
@@ -415,6 +415,7 @@ def main():
     p.add_argument("--gguf", help="test: GGUF file to load")
     p.add_argument("--gguf-repo")
     p.add_argument("--lora-repo")
+    p.add_argument("--public", action="store_true", help="upload: create new repos as public (default private)")
     p.add_argument("--card", default=os.path.join(os.path.dirname(__file__), "..", "model_card", "README.md"))
     a = p.parse_args()
     if a.step == "check":
@@ -433,7 +434,7 @@ def main():
     elif a.step == "test":
         smoke_test(a.gguf or os.path.join(out_dir(a.name), f"{a.name}-Q4_K_M.gguf"))
     else:
-        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter[0]) if a.adapter else None, a.card, a.name)
+        upload(a.gguf_repo, a.lora_repo, fetch_adapter(a.adapter[0]) if a.adapter else None, a.card, a.name, a.public)
 
 
 if __name__ == "__main__":
