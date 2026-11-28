@@ -81,6 +81,8 @@ python src/export.py verify --adapter $S/smoke --name smoke-test
 python src/export.py quantize --types Q4_K_M --name smoke-test && python src/export.py test --name smoke-test
 ```
 
+Tested on 2026-11-27 with the smoke adapter: merge took 5 minutes and 4.6 GB of RAM, verify passed on every sampled expert, Q4_K_M took 5 minutes, and `test` reproduced the smoke probe's greedy output from Kaggle ("The lighthouse keeper's lantern flickered, casting long shadows across the creaking wooden floorboards...") where the base model writes a different line.
+
 For the release, use `--adapter $S/final` and the default name `Quill-v2`, run `quantize` with no `--types` to build every size, then:
 
 ```
@@ -128,7 +130,7 @@ From the smoke run on 2026-11-27 (Unsloth 2026.11.12, transformers 5.24.0, torch
 
 So the full run of 1,182 steps needs about 15 GPU hours: one 11-hour session and a second of about 5 hours.
 
-The first abliteration smoke test (16 prompts, one candidate, base model) found a direction and hooked it in, but refusals stayed at 100%, so attention-only ablation is not a sure thing on this model. The full search tries six directions and twelve strengths, and also measures how much ablating the MoE outputs would add.
+The abliteration smoke test (16 prompts, one direction from layer 12, base model) ran end to end, and the saved adapter reproduced the hooks. But refusals stayed at 100%, even when the MoE outputs were ablated too (KL 0.11). So the method does not work yet on this model with that little data. One suspect is Inkling's attention residuals: each layer reads earlier layers through learned queries (`ffn_res_query`, `output_res_query`), so the residual stream is not the plain sum that directional ablation assumes. The full search tries six directions with 256 prompts each, which may be enough; if not, abliteration needs more work before it can ship.
 
 ## Results
 

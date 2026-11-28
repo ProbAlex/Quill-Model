@@ -112,7 +112,8 @@ def tools():
     run("git", "-C", LLAMA, "checkout", "--detach", LLAMA_CPP_SHA)
     run("cmake", "-S", LLAMA, "-B", os.path.join(LLAMA, "build"), "-DCMAKE_BUILD_TYPE=Release")
     run("cmake", "--build", os.path.join(LLAMA, "build"), "-j", min(6, os.cpu_count()), "--target",   # more jobs can run a 16 GB laptop out of memory
-        "llama-quantize", "llama-export-lora", "llama-server", "llama-cli", "llama-imatrix", "llama-gguf-split")
+        "llama-quantize", "llama-export-lora", "llama-server", "llama-cli", "llama-completion", "llama-imatrix",
+        "llama-gguf-split")
     venv = os.path.join(WORK, "venv")
     if not os.path.isdir(venv):
         run(sys.executable, "-m", "venv", venv)
@@ -360,9 +361,17 @@ def quantize(types, name):
             src, out, t, os.cpu_count())
 
 
+# The Inkling 2 chat format with reasoning effort "none", written out so no template engine is involved.
+TEST_PROMPT = ("<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>"
+               "<|message_user|><|content_text|>Write the opening line of a story set in a lighthouse.<|end_message|>"
+               "<|message_model|><|content_text|>")
+
+
 def smoke_test(gguf):
-    run(os.path.join(BIN, "llama-cli"), "-m", gguf, "-no-cnv", "-n", "120", "--temp", "0.7",
-        "-p", "Write the opening line of a story set in a lighthouse.")
+    """Greedy, so the result can be compared with the smoke probe's output on Kaggle.
+    --no-repack keeps the weights memory-mapped; repacking copies them all into RAM."""
+    run(os.path.join(BIN, "llama-completion"), "-m", gguf, "-no-cnv", "--no-repack", "--no-warmup", "--special",
+        "-n", "40", "--temp", "0", "-c", "512", "-p", TEST_PROMPT, stdin=subprocess.DEVNULL)
 
 
 def upload(gguf_repo, lora_repo, adapter, card, name):
