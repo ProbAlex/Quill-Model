@@ -147,6 +147,19 @@ def llama_server():
     return binary
 
 
+def gpu_split():
+    """Tensor split for two GPUs. llama.cpp splits Inkling 2 Mini's 48 layer slots (24 physical layers, then
+    24 cache slots for the second and third loop passes) by slot, so the default puts every weight on GPU 0.
+    55:145 puts slots 0-13 (physical layers 0-13, ~9.3 GB at Q4_K_M plus ~1.4 GB of cache) on GPU 0 and the
+    other layers, the output layer and the loop-pass cache (~10.2 GB in all) on GPU 1. Measured cache for
+    12 slots of 5,120 tokens: 1.9 GB for the 8 full-attention slots, 2.9 GB for the 40 sliding-window ones."""
+    try:
+        n = len(subprocess.run(["nvidia-smi", "-L"], capture_output=True, text=True).stdout.splitlines())
+    except OSError:
+        n = 0
+    return ["-ts", "55,145"] if n == 2 else []
+
+
 class Server:
     def __init__(self, binary, gguf, log):
         template = os.path.join(TMP, "inkling-answer.jinja")
@@ -155,7 +168,7 @@ class Server:
         cmd = [binary, "-m", gguf, "--host", "127.0.0.1", "--port", str(PORT), "-ngl", "999", "-sm", "layer",
                "-c", str(SLOTS * CTX_PER_SLOT), "-np", str(SLOTS), "-fa", "on", "--jinja",
                "--chat-template-file", template, "--no-webui", "-t", str(os.cpu_count()),
-               *os.environ.get("QUILL_SERVER_ARGS", "").split()]
+               *gpu_split(), *os.environ.get("QUILL_SERVER_ARGS", "").split()]
         print("+", " ".join(cmd), flush=True)
         self.log = log
         self.proc = subprocess.Popen(cmd, stdout=open(log, "w"), stderr=subprocess.STDOUT)
