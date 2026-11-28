@@ -70,7 +70,7 @@ The Thinking Machines [acceptable use policy](https://thinkingmachines.ai/model-
 
 ## Export
 
-On a machine with about 400 GB free disk. RAM matters little, because llama.cpp streams from disk.
+On a machine with about 400 GB free disk per variant. 16 GB of RAM is enough: llama.cpp streams from disk, and the expert merge works one expert at a time.
 
 ```
 S=hf://leafyalex/quill-v2-scratch
@@ -87,11 +87,16 @@ For the release, use `--adapter $S/final` and the default name `Quill-v2`, run `
 python src/export.py upload --adapter $S/final --lora-repo leafyalex/Quill-v2-LoRA --gguf-repo leafyalex/Quill-v2-GGUF
 ```
 
-The abliterated variant stacks both adapters: `--adapter $S/final --adapter $S/abliteration --name Quill-v2-abliterated`. Each full set of quants is about 350 GB to upload, so a shorter list (`--types Q8_0 Q6_K Q5_K_M Q4_K_M IQ4_XS Q3_K_M IQ2_M`) may suit the second variant.
+The abliterated variant stacks both adapters: `--adapter $S/final --adapter $S/abliteration --name Quill-v2-abliterated`. Each full set of quants is about 350 GB, so upload and delete the first variant's quants before building the second. A shorter list (`--types Q8_0 Q6_K Q5_K_M Q4_K_M IQ4_XS Q3_K_M IQ2_M`) may suit the second variant.
 
-## Export risk
+## How the expert LoRA reaches the GGUF
 
-Inkling 2 Mini stores its 128 experts per layer as fused 3D tensors, and the official weights are NVFP4. Unsloth trains LoRA on those experts when `finetune_mlp_modules` is true, and llama.cpp's LoRA converter expects ordinary 2D layers, so it may refuse the expert part of the adapter. `export.py check` prints what an adapter contains, and `export.py verify` fails if the merged GGUF has no changed expert tensors. `verify` cannot tell whether a delta landed on the wrong rows of the interleaved gate/up tensor; a per-expert check against `B @ A * alpha / r` can be added once the smoke adapter shows the real tensor layout. If the expert merge fails, either train with `finetune_mlp_modules: false` or write a merge that applies the expert deltas directly to the BF16 GGUF. The abliteration adapter touches attention only, so it does not have this problem.
+Inkling 2 Mini stores its 128 experts per layer as fused 3D tensors. Unsloth trains LoRA on them through PEFT's `target_parameters`, which saves each expert tensor's LoRA as one 2D pair (`lora_A` is `[r*128, in]`, `lora_B` is `[out, r*128]`). llama.cpp's LoRA converter has no mapping for these, so `export.py merge` works in two parts:
+
+1. It strips the expert tensors from a copy of the adapter, converts the attention LoRA with llama.cpp, and merges it into the BF16 base GGUF with `llama-export-lora`.
+2. It adds each expert's delta, `B_e @ A_e * alpha / r`, straight into `ffn_gate_up_exps` and `ffn_down_exps` of the merged GGUF, in place. Both tensors have the same layout in the GGUF as in transformers, so no transposes are involved.
+
+`export.py verify` then compares sampled experts in three layers against the adapter math, value by value. This was tested on the smoke adapter's real tensors against PEFT's own `get_delta_weight` formula, and on a synthetic GGUF where a deliberately transposed delta was caught.
 
 No BF16 safetensors of the base exist, and a 16-bit merge would need about 60 GB of RAM, so there is no 16-bit safetensors release. The GGUF repo includes a BF16 GGUF instead, split by `upload` into parts under 45 GB.
 
@@ -111,7 +116,19 @@ leafyalex/
 
 ## Measured on Kaggle
 
-Filled in from the smoke run.
+From the smoke run on 2026-11-27 (Unsloth 2026.11.12, transformers 5.24.0, torch 2.11):
+
+| | |
+|---|---|
+| Model placement | 7.3 GB on GPU 0, 6.9 GB on GPU 1 (4-bit) |
+| Training speed | 45.3 s per optimizer step (4 examples of up to 2,048 tokens) |
+| Peak memory | 13.45 GB of 14.0 GB usable per T4 |
+| Generation | 1.6 to 1.8 tokens/s for one prompt; the eval batches 8 at a time |
+| Loops | layers 6 to 17 run 3 passes, the rest once |
+
+So the full run of 1,182 steps needs about 15 GPU hours: one 11-hour session and a second of about 5 hours.
+
+The first abliteration smoke test (16 prompts, one candidate, base model) found a direction and hooked it in, but refusals stayed at 100%, so attention-only ablation is not a sure thing on this model. The full search tries six directions and twelve strengths, and also measures how much ablating the MoE outputs would add.
 
 ## Results
 

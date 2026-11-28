@@ -21,7 +21,7 @@ max_steps: null        # null = computed from the data
 learning_rate: 2.0e-5  # notebook default for long runs; first thing to ablate
 lora_r: 8
 lora_alpha: 8
-finetune_mlp_modules: true   # the MoE experts; see README "Export risk"
+finetune_mlp_modules: true   # the MoE experts; README "How the expert LoRA reaches the GGUF"
 save_steps: 50
 max_hours: 11.0        # stop and save before Kaggle's 12-hour limit
 seed: 3407
