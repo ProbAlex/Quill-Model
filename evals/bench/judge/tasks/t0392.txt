@@ -1,0 +1,119 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+Stone architecture features carved glyphs that reference old Earth myths. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The stone streets of the colony stretched before me, each slab carved with glyphs that mirrored the myths of old Earth, a reminder of the origins we had so long left behind. I was a young envoy, sent to address the growing tensions between the colony's various subspecies, each with their own distinct adaptations and traditions. 
+
+I had been instructed to observe and report, but the weight of the official briefings pressed heavily on me. I found myself slipping away from the official functions, walking alone through the markets and observing the ordinary citizens. In the bustling marketplace, I encountered a family of Vulcans, their skin a deep shade of amber, bartering for fresh produce. Their laughter was easy and unguarded, a stark contrast to the formality of the briefings I had received.
+
+A merchant, a Taurian with a silver sheen to his skin, offered me a glimpse of the colony's economy, where trade was as much about social connections as it was about goods. The social structures I had been taught about seemed to crumble under the weight of these real interactions, revealing a complexity that the briefings had glossed over.
+
+I returned to my quarters, feeling a mixture of awe and disillusionment. The next day, I was summoned before Command, where I was reprimanded for my unauthorized wanderings. "You were sent to observe, not to wander," the Commander snapped. "The subspecies are delicate, and your actions could jeopardize the delicate balance."
+
+"I understand, Commander," I replied, my voice steady. "But I believe that understanding the people is crucial to addressing the tensions."
+
+"Your role is to report, not to understand," the Commander sighed, turning to me with a stern expression. "Now, you are to meet with the Minister of Science. He will test your mettle. Be prepared."
+
+The Minister's office was a cavernous space, filled with the scent of old books and the hum of advanced technology. The Minister himself was a Vulcan, tall and imposing, with a demeanor that suggested he had seen it all.
+
+"Ah, the young envoy," he said, his voice resonant. "I see you have been exploring. Interesting."
+
+"Yes, Minister," I replied, my heart beating rapidly. "I believe that a deeper understanding of the people is essential."
+
+"A deeper understanding," he repeated, his eyes narrowing. "But the briefings said the subspecies are incompatible. How do you reconcile your observations with the official line?"
+
+"The briefings provide a framework, but they don't capture the nuances of the people," I countered, my mind racing. "The tensions are not just about biology but also about history, culture, and identity."
+
+The Minister's expression softened slightly. "You speak with a wisdom that surprises me. But let us test this wisdom. You are tasked with finding a solution that respects the diversity of the colony while maintaining stability. What is your plan?"
+
+"I believe in fostering dialogue," I said, my voice firm. "Creating spaces where the subspecies can interact and understand each other's perspectives. It's a delicate balance, but it's the only way to address the root causes of the tensions."
+
+The Minister nodded slowly, as if acknowledging a point well made. "And how will you achieve this without alienating the more conservative factions?"
+
+"By engaging with them," I replied. "Understanding their concerns and incorporating them into the dialogue. It's not about changing them but about finding common ground."
+
+The Minister studied me for a long moment, his eyes narrowing again. "You have a knack for diplomacy, young envoy. But remember, the stakes are high, and the path is fraught with challenges."
+
+"I am ready to face them, Minister," I said, my confidence swelling. "I am ready to listen, to understand, and to work towards a solution that respects the diversity of this colony."
+
+The Minister's expression softened once more. "Then we have a chance. But remember, your success will depend on your ability to adapt and to see beyond the official briefings. Good luck, envoy."
+
+As I left the Minister's office, I felt a mix of relief and apprehension. The challenges ahead were daunting, but I was determined to approach them with an open mind and a willingness to learn. The glyphs on the stone streets seemed to guide me, reminding me of the myths of old Earth and the stories of the people I sought to understand.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

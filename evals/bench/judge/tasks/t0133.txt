@@ -1,0 +1,373 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Prison Strings
+
+Jolyne Cujoh & Makima
+
+Write a story where Jolyne Cujoh (JoJo's Bizarre Adventure) and Makima (Chainsaw Man) cross paths at a supernatural prison facility. Jolyne is immediately suspicious of Makima's falsely sweet demeanor, while Makima is intrigued by Jolyne's Stand ability. Their battle of wits escalates dangerously as Jolyne realizes how manipulative Makima truly is.
+
+**Jolyne Cujoh (JoJo's Bizarre Adventure)**
+Jolyne is the daughter of Jotaro Kujo and the first female JoJo protagonist. Her Stand, Stone Free, allows her to unravel her body into string that she can control. She's hot-headed, foul-mouthed, and doesn't take disrespect from anyone. She was framed for murder and sent to prison. She has a distinctive butterfly tattoo on her arm and wears her hair in two buns. Despite her tough exterior, she's deeply loyal to her friends and family. She can be impulsive but is highly adaptable in battle. She inherited her father's ability to stay cool under pressure but is more emotionally expressive.
+Famous quote: "If there's no Mickey, this shit ain't Disney!"
+
+**Makima (Chainsaw Man)**
+Makima appears as a young woman with auburn hair and ringed yellow eyes. She's the Control Devil who can dominate anyone she considers beneath her (nearly everyone). She maintains a pleasant, soft-spoken demeanor that masks her manipulative, cold nature. She can create contracts with humans and devils, often exploiting their desires. She's obsessed with Chainsaw Man and wants to control him. She keeps numerous people and devils as pets on leashes. She's practically immortal due to a contract with the Prime Minister. She views humans as lesser beings but mimics human emotions perfectly.
+Famous quote: "It's okay. Dogs are supposed to die for their owners."
+
+Third person, present tense.
+
+Chain-link fences within the yard rattle whenever an inmate passes by. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The prison yard rattled with the sound of chain-link fences as Jolyne Cujoh marched through the gates. Her Stand, Stone Free, shimmered faintly at her command, strings dancing around her like a protective aura. She was on her way to a meeting with a lawyer, but her mind was elsewhere, consumed by the memories of her sister Nana and the injustice that had landed her here.
+
+As she passed the guards, one of them, a grizzled veteran named Captain Reynolds, sneered, "Another one of these fancy lawyers trying to get out of jail free?"
+
+Jolyne spun around, her expression hardening. "You think I'm some fancy lawyer?" she snapped, her voice echoing off the prison walls. "I'm Jolyne Cujoh, and I don't take shit from anyone."
+
+Captain Reynolds smirked, "You're just like your old man, aren't you? Tough as nails, but with a heart of gold."
+
+Jolyne's jaw tightened, but before she could respond, a gentle voice interrupted her. "Captain, let's go inside."
+
+Captain Reynolds looked at the woman who had appeared beside him, a soft smile on her lips. She was dressed in a simple black dress, her auburn hair cascading down her back, and her yellow eyes seemed to hold a thousand secrets.
+
+"Makima?" Captain Reynolds asked, his tone uncertain.
+
+"Yes, Captain Reynolds," Makima replied, her voice soothing and calm. "I've come to see Jolyne."
+
+Jolyne's eyes widened, her suspicion immediately piqued. She had heard whispers about a mysterious figure who appeared in prisons, offering help and a semblance of kindness. "Makima?" she whispered, her voice barely above a whisper.
+
+"Yes, Jolyne," Makima said, her smile widening. "I've heard so much about you. Your Stand, Stone Free, is truly something to behold."
+
+Jolyne's suspicion deepened. "You're not here to help me, are you?"
+
+"Oh, I'm here to help, Jolyne," Makima replied, her voice soft and reassuring. "I can offer you a way out of this place. A way to make amends for the past and start anew."
+
+Jolyne's hands tightened around her chains, her heart racing. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's suspicion turned to anger. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said, her eyes sparkling with a devilish glint. "Something that would make me happy."
+
+Jolyne's resolve wavered. "What are you, some kind of devil?"
+
+"Not exactly," Makima said, her smile widening. "But I'm not afraid of them either."
+
+Jolyne's suspicion turned to anger. "What do you want in return?"
+
+"Just a little something," Makima said, her voice gentle and soothing. "Something that would make me happy."
+
+Jolyne's resolve wavered. "Why would you help me?"
+
+"Because you're different," Makima said, her voice gentle and soothing. "You're brave, you're strong, and you're not like the other inmates. I want you to be free."
+
+Jolyne's suspicion deepened. "What do you want in return?"
+
+"Just a little something," Makima said,
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

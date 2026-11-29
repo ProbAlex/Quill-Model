@@ -1,0 +1,387 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Carnival of Dangerous Intentions
+
+Coney Island, New York, July 1937.
+
+She stopped just before reaching the shooting gallery set up along the boardwalk. It was near dusk, and the carnival lights were buzzing on. **His locks**. The words flashed through her mind, again, like an intruder. Such an old-fashioned turn of phrase that kept surfacing, and something else -- dangerously compelling -- quickly suppressed, lest she question why she had returned here at all. This place where she had promised to meet the stranger -- the young man with the obsidian curls and even darker eyes. She didn't even know his name.
+
+Write a scene in a larger story inspired by this prompt. The scene should capture an atmosphere that blends romantic allure with an undercurrent of subtle danger or moral ambiguity. Think 50 shades, but with a more restrained classic sensibility. The scene is all about establishing tension. Write for the feminine perspective. Include roughly 50% dialogue, 20% internal monologue, and 30% exposition and scene setting. The boardwalk’s sodium lights flicker inconsistently, casting strange patterns on the strangers’ faces. The tone should have some edge to it. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The sodium lights buzzed and flickered, casting strange patterns across the faces of the strangers along the boardwalk. Eleanor stood still, the carnival’s noise muffling around her as the dusk deepened. She felt a strange pull toward the shooting gallery, a place she’d promised to meet a young man with obsidian curls and eyes as dark as night. She didn't know his name, but the promise had kept her returning.
+
+“You came,” she said quietly, though he hadn't spoken yet.
+
+He turned, his gaze unreadable. “You shouldn’t have,” he replied, his voice low and steady.
+
+“Why not?” she asked, her fingers tightening around her scarf.
+
+“Because this place isn’t safe,” he said, his eyes lingering on her lips. “Not for someone who cares about what’s real.”
+
+Eleanor felt the words ripple through her, a mix of attraction and unease. The carnival lights flickered again, casting shadows across his face. “What’s real?” she asked softly.
+
+“What we choose to feel,” he said, stepping closer. “Even if it’s dangerous.”
+
+She stepped back, but the pull remained. “You’re a stranger,” she whispered.
+
+“I know,” he said, his voice dropping to a near whisper. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn't move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted. “Or maybe everyone.”
+
+He smiled, but it wasn’t warm. “Then maybe we shouldn’t be here.”
+
+“Why not?” she asked again, the tension building.
+
+“Because this place makes us feel things we shouldn’t,” he said, his gaze dropping to her throat. “And that’s dangerous.”
+
+She felt the chill of his presence, the weight of his words. “Dangerous how?”
+
+“In ways that don’t make sense,” he replied, his voice soft but firm. “But that’s the point.”
+
+Eleanor swallowed, the air thick with the smell of salt and ozone. “I don’t want to be dangerous,” she said, her voice tight.
+
+“Then don’t be,” he said, stepping closer. “Or do.”
+
+The carnival lights flickered again, casting strange patterns on his face. She felt the pull of his presence, the strange mix of attraction and fear. “I don’t know what to do,” she whispered.
+
+“Then maybe this is the moment to find out,” he said, his voice dropping to a near whisper.
+
+She didn’t move, the tension holding her in place. “You’re strange,” she said softly.
+
+“I know,” he replied, his eyes steady. “But I’m here.”
+
+The shooting gallery loomed ahead, its targets swaying in the wind. Eleanor didn’t move. “I promised someone else,” she said, though the words felt hollow.
+
+“Who?” he asked, his eyes narrowing.
+
+“No one,” she admitted
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

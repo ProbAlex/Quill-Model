@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+The envoy’s cloak draws curious stares from locals who dress more minimally. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The cloak of the offworlder was a heavy, velvet-lined garment, a relic of a homeworld where weather was a negotiation rather than a certainty. Here, the locals, the Verdant, dressed in linen and leather that clung to the humidity of their humid world, stared at it as if it were a piece of alien tech. To them, the cloak was a declaration of a different kind of existence, a reminder of the distant, cold ancestors who had colonized their lush world.
+
+The envoy walked the streets of the colony, a city of cascading gardens and glass-domed markets. The air was thick with the scent of exotic flora and the hum of communal life. The locals, their skin a shade of deep, earthy green, moved with a fluid grace that contrasted sharply with the rigid, formal bearing of the envoy. The envoy’s journey was not just a physical one but a psychological one, a test of their ability to navigate a society that had diverged from their own in both natural adaptation and lineage.
+
+In the market, the envoy observed the exchange of goods. Locals traded not just food and tools but stories and songs, a testament to the rich cultural heritage of the Verdant. The envoy’s official briefings had painted a picture of a harsh, competitive society, but the reality was one of communal harmony and mutual respect. The envoy’s cloak drew stares, a symbol of an alien presence in a world that had long since moved beyond the need for such a distinction.
+
+As the envoy returned to their quarters, they were reprimanded by Command. The reprimand was not just a warning but a test of their mettle. Command tasked the envoy with approaching the stationed Minister of Science, a political posting rather than a scientific one. The Minister was a seasoned political operator, someone who knew how to test the will of the offworlder.
+
+The conversation that ensued was a duel of wits and will. The Minister, with a calm, knowing smile, asked the envoy to explain the discrepancies between the official briefings and the reality on the ground. The envoy, unprepared for the depth of the Minister’s questioning, found themselves tested. The Minister’s probing questions forced the envoy to confront their own assumptions and the limitations of their training.
+
+Throughout the conversation, the envoy’s cloak drew curious stares from locals who dressed more minimally. The contrast between the envoy’s formal attire and the locals’ simpler clothing highlighted the divide between the offworlder and the Verdant. The envoy’s ability to navigate this divide would be crucial in their mission.
+
+As the conversation continued, the Minister’s questions became more personal, probing the envoy’s motivations and their understanding of the Verdant. The envoy found themselves challenged not just in their knowledge but in their values. The Minister’s calm demeanor and sharp intellect made the conversation a test of the envoy’s mettle.
+
+The envoy, though tested, did not falter. They engaged with the Minister, using their wits and will to navigate the challenging conversation. The Minister, recognizing the envoy’s resilience, offered a glimpse of the complexities of the Verdant society, hinting at the deeper issues at play.
+
+In the end, the envoy’s ability to adapt and engage with the Verdant would be a key factor in their mission. The cloak, a symbol of their alien status, would continue to draw stares, but it would also serve as a reminder of their journey and the challenges that lay ahead. The conversation with the Minister was not just a test of the envoy’s knowledge but a test of their ability to navigate a world that had diverged from their own in both natural adaptation and lineage.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

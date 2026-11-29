@@ -1,0 +1,3 @@
+The assistant substitutes x = 2 into f(x) = 4x^3 - 9x - 14 and works each term correctly: 4(2)^3 = 32, -9(2) = -18, and -14. The sum 32 - 18 - 14 = 0 is correct, and the final statement matches the reference answer. The working is clear and concise, with no errors.
+
+Rating: [[10]]

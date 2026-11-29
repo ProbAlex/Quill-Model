@@ -1,0 +1,3 @@
+The conversion follows the request. Each numeric rating is mapped to a letter grade (8.5 to B+, 8.0 to B, 7.5 to B-), the phone names are in capitals, and the output stays in JSON. The grades are reasonable against the reviews: the iPhone review is the most positive, the Galaxy review is positive with reservations, and the Pixel review lists the most weaknesses. B- for 7.5 is a fair but slightly generous mapping, since many grade scales put 7.5 closer to C+. The answer gives no note on the mapping, which the user did not ask for.
+
+Rating: [[8]]

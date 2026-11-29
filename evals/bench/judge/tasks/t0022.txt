@@ -1,0 +1,13 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a descriptive paragraph about a bustling marketplace, incorporating sensory details such as smells, sounds, and visual elements to create an immersive experience for the reader.
+
+[The Start of Assistant's Answer]
+The bustling marketplace buzzes with energy, a symphony of sounds and sights that fills the air with life. The aroma of freshly baked bread and spicy grilled meats intertwines with the earthy scent of ripe fruits and vegetables, creating a sensory tapestry that tantalizes the senses. Vibrant colors catch the eye at every turn, from the vibrant reds and yellows of mangoes to the deep purples of eggplants. The air is alive with the chatter of vendors calling out their wares and the laughter of shoppers navigating the crowded aisles. The rhythmic clatter of carts and the jingle of coins add to the lively atmosphere, making it a lively and immersive experience for all who enter.
+[The End of Assistant's Answer]

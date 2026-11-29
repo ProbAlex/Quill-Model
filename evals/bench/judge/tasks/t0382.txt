@@ -1,0 +1,19 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Suggest five award-winning documentary films with brief background descriptions for aspiring filmmakers to study.
+
+[The Start of Assistant's Answer]
+Here are five award-winning documentaries that aspiring filmmakers can study for their storytelling and technical craft:
+
+*   **Hoop Dreams** (1994): This film follows two young Black men in Chicago as they pursue college basketball. It is a masterclass in observational storytelling and the emotional weight of personal ambition.
+*   **The Act of Killing** (2012): This provocative documentary examines the perpetrators of the 1965 Indonesian genocide. It is a powerful study of memory, morality, and the complexities of historical truth.
+*   **Won't You Be My Neighbor?** (2018): This film explores the relationship between the late Fred Rogers and the late Roger Ailes. It highlights the power of empathy and the impact of media on public perception.
+*   **The Fog of War** (2003): Directed by Errol Morris, this film features interviews with former Secretary of Defense Robert McNamara. It is a deep dive into the psychology of decision-making and the nature of war.
+*   **Free Solo** (2018): This film captures the extreme physical and mental challenge of a solo rock climb. It is an excellent example of tension, pacing, and the raw documentation of human endurance.
+[The End of Assistant's Answer]

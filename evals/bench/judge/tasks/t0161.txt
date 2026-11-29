@@ -1,0 +1,135 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. The flickering gas lamps cast long, unsettling shadows across the stone floor. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The flickering gas lamps cast long, unsettling shadows across the stone floor. Aya felt the air grow colder as they descended into the underhold, the silence pressing down on her shoulders like a heavy, suffocating cloak. She had expected a struggle, a sudden eruption of chaos, but instead, the quiet was menacing in its stillness.
+
+"Stay low," Katra whispered, her voice barely a rasp. "Don't move."
+
+"I hear nothing," Simeon muttered, his eyes scanning the shadows. "Too quiet."
+
+Aya reached for the heavy iron door, her fingers brushing against the cold, slick metal. She steeled herself, willing the arcane to stay dormant, but the tension in the room was palpable. Then, a low growl echoed in the distance, and the air seemed to warp.
+
+Aya spun around, her heart hammering. Before she could react, a figure emerged from the shadows—a woman in a dark, tailored coat, her posture unyielding.
+
+"Well," the woman said, her voice a low, resonant rumble. "The guild's little scholar. It seems you’ve found your way to the right place after all."
+
+Aya felt the blood drain from her face. The woman stepped forward, a slender blade glinting in her hand. "You're not alone, are you?"
+
+Katra and Simeon froze, their expressions a mix of fear and defiance. "You caught us," Katra whispered.
+
+"I did," the woman replied, her eyes cold and calculating. "And I have every intention of keeping you."
+
+Aya's mind raced. Her mother's fate, the outlawed magick, the guild's power—everything was at stake. She took a deep breath, steeling herself for the confrontation.
+
+"You can't just—" she began, but the woman cut her off with a wave of her hand.
+
+"I can, and I will. You see, I’m the one who was supposed to be in that raid. The guild's leader, remember?"
+
+Aya felt the weight of her deception crash down on her. "But—"
+
+"But nothing. You're not alone, and neither am I." The woman's gaze swept over the trio, taking in Katra and Simeon. "You three have been playing a dangerous game. Now, let's discuss your fate."
+
+Aya glanced at Katra and Simeon, their eyes wide with fear. "We can negotiate," she said, her voice steadying despite the turmoil in her chest. "I can offer something of value—"
+
+"Valuable?" the woman scoffed. "I think you're mistaken. You're a liability, not an asset."
+
+"But I—" Aya's voice faltered. "I’m an important asset to the guild. My skills are—"
+
+"Skills?" the woman's laugh was bitter. "You think you can bargain with your talents? I have the power here."
+
+Katra stepped forward, her voice steady despite the fear in her eyes. "We didn’t come here to cause trouble. We were just... exploring."
+
+"Exploring?" the woman sneered. "You came to seize the artifact, didn't you? And you'll find that the cost of your ambition is your freedom."
+
+Aya felt the sting of betrayal. Her mother's legacy, the secrets she had uncovered, all of it was being laid bare. "We have a chance," she insisted, her voice tightening. "If you let us go, we can help you—"
+
+"Help me?" the woman’s eyes narrowed. "You think I need help? I have everything I need."
+
+The trio stood frozen, the gas lamps flickering, casting their shadows in grotesque shapes on the stone. Aya felt the weight of her choices pressing down, the consequences of her actions looming larger than ever.
+
+"You're wrong," she whispered, her voice barely above a murmur. "You don't understand what we've done."
+
+The woman's expression softened just a fraction, but only for a moment. "Perhaps not," she said, her gaze steady. "But I will."
+
+Aya felt the inevitability of her fate closing in. The flickering gas lamps cast long, unsettling shadows across the stone floor, and in that moment, she knew she was trapped in a world that had always been unforgiving.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

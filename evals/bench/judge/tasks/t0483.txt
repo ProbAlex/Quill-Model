@@ -1,0 +1,42 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. You evaluation should focus on the assistant's answer to the second question. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Reference Answer|>
+
+### User:
+A tech startup invests $8000 in software development in the first year, and then invests half of that amount in software development in the second year.
+What's the total amount the startup invested in software development over the two years?
+
+### Reference answer:
+In the first year, the startup invested $8000. In the second year, they invested half of that amount, which is $8000 / 2 = $4000. The total amount invested in software development over the two years is $8000 + $4000 = $12000.
+
+### User:
+If the startup maintains the same strategy for the third year, investing half of the previous year's amount into software development, how much will they invest in the third year?
+
+### Reference answer:
+In the third year, the startup will invest half of the second year's amount, which is $4000 / 2 = $2000.
+
+<|The End of Reference Answer|>
+
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+A tech startup invests $8000 in software development in the first year, and then invests half of that amount in software development in the second year.
+What's the total amount the startup invested in software development over the two years?
+
+### Assistant A:
+The startup invested $8,000 in the first year. In the second year, it invested half of that amount, which is $4,000.
+
+The total amount invested over the two years is $8,000 + $4,000 = $12,000.
+
+### User:
+If the startup maintains the same strategy for the third year, investing half of the previous year's amount into software development, how much will they invest in the third year?
+
+### Assistant A:
+In the third year, the startup will invest half of the second year's amount. Since the second year's investment was $4,000, the third year's investment will be $2,000.
+
+<|The End of Assistant A's Conversation with User|>

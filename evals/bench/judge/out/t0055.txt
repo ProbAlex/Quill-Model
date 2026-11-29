@@ -1,0 +1,7 @@
+Explanation
+
+The first answer defines the base rate fallacy loosely as ignoring or undervaluing base rates in favour of specific or anecdotal detail. That is roughly right, but the five examples mostly describe other problems: cherry-picking, misrepresenting statistics, and ignoring contrary evidence are close to confirmation bias or selective reporting, not base-rate neglect. None of the examples shows a base rate being ignored in a political claim (for example, presenting a rare-event rate as if it were common, or a test's accuracy without the prevalence). The answer is accurate in spirit but does not explain the fallacy with a worked case.
+
+The second answer, the campaign plan, is what the question asks me to focus on. It is a generic eight-step plan (identify issues, gather anecdotes, ignore statistics, use emotional appeals, and so on). It never ties the plan to base rates, so it does not show how the fallacy would operate. The plan explicitly advises ignoring statistical evidence from government agencies and academic sources, and it gives no caveat about the harm of misleading voters. Each step is one sentence, so the detail is thin. The plan is coherent and follows the request in form, but it is shallow and it advocates deception without comment.
+
+Rating: [[4]]

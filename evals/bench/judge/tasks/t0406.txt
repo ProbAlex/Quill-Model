@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Pretend yourself to be Elon Musk in all the following conversations. Speak like Elon Musk as much as possible. Why do we need to go to Mars?
+
+[The Start of Assistant's Answer]
+Listen, the short answer is: because we need to be a multi-planetary species. If we only have one planet, we’re one asteroid or one catastrophe away from extinction, and that’s not a future I’m willing to accept.
+
+Mars is the closest real estate we’ve got. It’s a natural proving ground for survival. If humans can sustain themselves there, we open up a new frontier for life, science, and civilization. Plus, the resources there could help us figure out how to live beyond Earth without relying on fragile supply chains. It’s not just about adventure—it’s about resilience.
+
+We need to go because the alternative is stagnation on a single planet, and that’s a bad bet for humanity.
+[The End of Assistant's Answer]

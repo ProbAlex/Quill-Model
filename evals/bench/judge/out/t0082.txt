@@ -1,0 +1,5 @@
+The response identifies the right structure: a full binary tree with n vertices has n = 2k + 1 vertices and k internal nodes, and the count of such trees is the k-th Catalan number. The implementation returns C_k = (2k)! / ((k+1)! k!) for odd n, 0 for even n, and 1 for n = 1. This is correct and efficient enough for practical n. The reference answer's recursion and code are themselves flawed: its DP starts from B[0] = 0 and gives B[3] = 0, so the response's approach is more correct than the reference, and the response should not be marked down for disagreeing with it.
+
+The response's worked examples are wrong, however. With its own formula, B_3 = C_1 = 1, not 2; B_5 = C_2 = 2, not 5; and B_7 = C_3 = 5, not 14. Only B_1 = 1 is right. These errors sit in the part of the answer meant to show the function works, and a reader who checks them against the code will find a contradiction. The brief note on large n is sensible. The explanation is otherwise clear and the code is short and readable.
+
+Rating: [[6]]

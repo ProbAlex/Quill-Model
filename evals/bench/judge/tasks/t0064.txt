@@ -1,0 +1,93 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Breaking Formation"**
+
+Write a first-person narrative from the perspective of a street dancer from a rough neighborhood who's won a scholarship to an elite K-pop training academy in Seoul. Desperately out of place culturally and technically, they struggle with a militaristically precise choreography that contradicts everything about their improvisational background. The punishing rehearsal takes place under a famous instructor known for breaking students to remake them, who sees potential in the narrator's raw talent but not their attitude.
+
+This scene MUST maintain complete physical coherence—each dance move, position shift, and spatial relationship must be tracked with precision throughout the studio. Paint an exceptionally vivid kinetic picture through descriptions that capture not just movement but the contrast between the narrator's fluid, expressive style and the mechanical precision demanded. Their internal monologue should reveal culture shock, class anxiety, and the threatening realization that success here might mean losing their authentic movement voice.
+
+Include technical terminology that highlights the collision of street and commercial styles, moments when muscle memory betrays them, and a crucial decision point about whether to conform or rebel. Physical clarity is essential—readers must be able to visualize exactly how bodies move through space, how rhythms align or clash, and how the protagonist's body struggles against unfamiliar discipline. A large digital clock on the wall relentlessly counts down rehearsal time. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The digital clock on the wall reads 14:07, then 14:08, ticking down with mechanical indifference while I stand at the front of the studio, my sneakers squeaking on the hardwood. The choreography is a grid—forty-eight dancers locked into a strict geometric formation, arms extended in rigid angles, feet placed precisely six inches apart. It is a choreography designed to look like a single organism, not a group of individuals. My body, however, is built for something else entirely.
+
+In my neighborhood, movement is a conversation. It is chaotic, improvised, and rooted in the rhythm of the street—a bounce, a slide, a sudden shift in weight that defies the predictable beat. Here, the choreography demands a different kind of discipline. I try to execute the sharp, snap-like arm extensions the instructor shouts, but my shoulders drop, my knees bend too softly, and my feet drag rather than strike. The contrast is visceral. I feel like a fish out of water, a body trying to breathe in a different atmosphere.
+
+The instructor, a imposing figure known for breaking students to remake them, stares at me from the side of the room. He sees the raw talent in my movement, the way I can still find a flash of expression in a stagnant position, but he is unimpressed by my attitude. He barks a correction: "Precision is not about feeling. It is about execution." I want to argue that feeling is the only thing that makes movement real, but my voice feels strangled.
+
+The tension builds as the rehearsal continues. The clock ticks to 14:15. My muscles begin to cramp, not from the physical exertion of the drills, but from the mental strain of suppressing my natural style. I feel the betrayal of my muscle memory—the sudden urge to break the formation, to improvise a move that feels true to my roots, rather than the mechanical sequence demanded.
+
+I stand there, trembling slightly, aware that the elite academy is not just a place of training but a crucible. To succeed here, I must either conform to the militaristic precision or risk losing the authentic voice that makes my movement unique. The clock keeps counting down, and the choice feels increasingly urgent. Do I become a cog in a machine, or do I find a way to hold my own rhythm within the constraints?
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

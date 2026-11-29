@@ -1,0 +1,15 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Describe a vivid and unique character, using strong imagery and creative language. Please answer in fewer than two paragraphs.
+
+[The Start of Assistant's Answer]
+The Archivist of Hollow Light was a woman whose shadow seemed to lag behind her, flickering like an unreliable candle. Her skin carried a faint, iridescent sheen, shifting between pewter and bruised violet depending on the angle of the room’s glow. She moved not with grace, but with a deliberate, almost mechanical rhythm—each gesture a tiny, silent negotiation with the air around her.
+
+Her voice was described as a low hum caught in a velvet throat, resonating in the spaces between sounds rather than within words. She carried a brass lantern that cast no light, only a cold, geometric pattern of shadows that rearranged the furniture each time she approached. People often felt a strange, prickling uneasiness near her, as if she were a living glitch in the fabric of reality, holding secrets that pulsed just beneath the surface.
+[The End of Assistant's Answer]

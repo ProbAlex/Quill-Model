@@ -1,0 +1,143 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Historical Fiction: Write a scene from a story set during the height of the Roman Empire, focusing on a slice of a day in the life of a gladiator. Do not write a combat scene. Use sensory details to capture the sights, sounds, and smells of ancient Rome. Explore the gladiator's thoughts and emotions. The story should also touch on the larger political and social issues of the time period. The piece should feel like a slice of a larger story. Include references to the gladiator's favorite Roman deity or mythological figure. First person, past tense, 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I wake to the rhythmic clang of hammers and the faint scent of roasted grain drifting through the open window of my small cell. The sun, still low in the sky, casts long shadows across the stone floor, and I can almost feel the heat of the day creeping in. I squint against the light, remembering that this morning, the arena will be filled with the roar of the crowd, the scent of sweat and blood. But today, I will not fight. Today, I will focus on my training, on preparing my body and mind for the battles to come.
+
+I stretch and flex my muscles, feeling the familiar ache of years spent in the sandpits of the Colosseum. I am Marcus, a gladiator of the Flavian Dynasty, and I have fought in the arena for more than a decade. But today, I am not here to fight. Today, I am here to learn, to grow, and to remember that I am more than just a weapon in the hands of the wealthy and powerful.
+
+Outside, the streets of Rome are bustling with life. The scents of spices and herbs waft from the open doorways of the market, and the sounds of chattering voices and laughter fill the air. I can hear the distant roar of the crowd as they prepare for the games, and I know that soon, the arena will be filled with the sights and sounds of the gladiators and their spectators. But today, I am not here to fight. Today, I am here to remember that I am a man, not a machine, and that I have a life outside of the arena.
+
+I walk to the edge of the arena, where the crowd is already gathering. I can feel the heat of the sun on my skin and hear the chatter of the spectators as they discuss the upcoming battles and the fortunes of the gladiators. I know that soon, the gates will open, and the gladiators will emerge, ready to fight for their lives and their fortunes. But today, I am not here to fight. Today, I am here to remember that I am a man, not a machine, and that I have a life outside of the arena.
+
+I turn my gaze to the statue of Mars, the god of war, that stands at the entrance to the arena. I know that many of my fellow gladiators worship this god, as a symbol of their strength and their ability to fight and survive. But I do not worship Mars. Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to win the favor of the wealthy and powerful. But I do not worship Venus.
+
+Instead, I turn my gaze to the statue of Juno, the goddess of marriage and family, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to marry and start a family. But I do not worship Juno. Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres.
+
+Instead, I turn my gaze to the statue of Diana, the goddess of the hunt and the moon, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to hunt and survive. But I do not worship Diana. Instead, I turn my gaze to the statue of Apollo, the god of the sun and music, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be remembered and celebrated. But I do not worship Apollo.
+
+Instead, I turn my gaze to the statue of Vulcan, the god of fire and metalworking, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to forge their own destinies. But I do not worship Vulcan. Instead, I turn my gaze to the statue of Mercury, the god of commerce and travel, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to travel and see the world. But I do not worship Mercury.
+
+Instead, I turn my gaze to the statue of Neptune, the god of the sea, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to conquer and rule. But I do not worship Neptune. Instead, I turn my gaze to the statue of Jupiter, the god of the sky and thunder, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be powerful and mighty. But I do not worship Jupiter.
+
+Instead, I turn my gaze to the statue of Minerva, the goddess of wisdom and craftsmanship, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to be skilled and knowledgeable. But I do not worship Minerva. Instead, I turn my gaze to the statue of Vesta, the goddess of the hearth and home, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to find a sense of belonging and connection. But I do not worship Vesta.
+
+Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres. Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to win the favor of the wealthy and powerful. But I do not worship Venus.
+
+Instead, I turn my gaze to the statue of Juno, the goddess of marriage and family, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to marry and start a family. But I do not worship Juno. Instead, I turn my gaze to the statue of Diana, the goddess of the hunt and the moon, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to hunt and survive. But I do not worship Diana.
+
+Instead, I turn my gaze to the statue of Apollo, the god of the sun and music, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be remembered and celebrated. But I do not worship Apollo. Instead, I turn my gaze to the statue of Vulcan, the god of fire and metalworking, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to forge their own destinies. But I do not worship Vulcan.
+
+Instead, I turn my gaze to the statue of Mercury, the god of commerce and travel, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to travel and see the world. But I do not worship Mercury. Instead, I turn my gaze to the statue of Neptune, the god of the sea, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to conquer and rule. But I do not worship Neptune.
+
+Instead, I turn my gaze to the statue of Jupiter, the god of the sky and thunder, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be powerful and mighty. But I do not worship Jupiter. Instead, I turn my gaze to the statue of Minerva, the goddess of wisdom and craftsmanship, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to be skilled and knowledgeable. But I do not worship Minerva.
+
+Instead, I turn my gaze to the statue of Vesta, the goddess of the hearth and home, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to find a sense of belonging and connection. But I do not worship Vesta. Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres.
+
+Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to win the favor of the wealthy and powerful. But I do not worship Venus. Instead, I turn my gaze to the statue of Juno, the goddess of marriage and family, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to marry and start a family. But I do not worship Juno.
+
+Instead, I turn my gaze to the statue of Diana, the goddess of the hunt and the moon, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to hunt and survive. But I do not worship Diana. Instead, I turn my gaze to the statue of Apollo, the god of the sun and music, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be remembered and celebrated. But I do not worship Apollo.
+
+Instead, I turn my gaze to the statue of Vulcan, the god of fire and metalworking, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to forge their own destinies. But I do not worship Vulcan. Instead, I turn my gaze to the statue of Mercury, the god of commerce and travel, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to travel and see the world. But I do not worship Mercury.
+
+Instead, I turn my gaze to the statue of Neptune, the god of the sea, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to conquer and rule. But I do not worship Neptune. Instead, I turn my gaze to the statue of Jupiter, the god of the sky and thunder, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be powerful and mighty. But I do not worship Jupiter.
+
+Instead, I turn my gaze to the statue of Minerva, the goddess of wisdom and craftsmanship, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to be skilled and knowledgeable. But I do not worship Minerva. Instead, I turn my gaze to the statue of Vesta, the goddess of the hearth and home, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to find a sense of belonging and connection. But I do not worship Vesta.
+
+Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres. Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to win the favor of the wealthy and powerful. But I do not worship Venus.
+
+Instead, I turn my gaze to the statue of Juno, the goddess of marriage and family, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to marry and start a family. But I do not worship Juno. Instead, I turn my gaze to the statue of Diana, the goddess of the hunt and the moon, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to hunt and survive. But I do not worship Diana.
+
+Instead, I turn my gaze to the statue of Apollo, the god of the sun and music, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be remembered and celebrated. But I do not worship Apollo. Instead, I turn my gaze to the statue of Vulcan, the god of fire and metalworking, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to forge their own destinies. But I do not worship Vulcan.
+
+Instead, I turn my gaze to the statue of Mercury, the god of commerce and travel, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to travel and see the world. But I do not worship Mercury. Instead, I turn my gaze to the statue of Neptune, the god of the sea, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to conquer and rule. But I do not worship Neptune.
+
+Instead, I turn my gaze to the statue of Jupiter, the god of the sky and thunder, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be powerful and mighty. But I do not worship Jupiter. Instead, I turn my gaze to the statue of Minerva, the goddess of wisdom and craftsmanship, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to be skilled and knowledgeable. But I do not worship Minerva.
+
+Instead, I turn my gaze to the statue of Vesta, the goddess of the hearth and home, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to find a sense of belonging and connection. But I do not worship Vesta. Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres.
+
+Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to win the favor of the wealthy and powerful. But I do not worship Venus. Instead, I turn my gaze to the statue of Juno, the goddess of marriage and family, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to marry and start a family. But I do not worship Juno.
+
+Instead, I turn my gaze to the statue of Diana, the goddess of the hunt and the moon, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to hunt and survive. But I do not worship Diana. Instead, I turn my gaze to the statue of Apollo, the god of the sun and music, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be remembered and celebrated. But I do not worship Apollo.
+
+Instead, I turn my gaze to the statue of Vulcan, the god of fire and metalworking, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to forge their own destinies. But I do not worship Vulcan. Instead, I turn my gaze to the statue of Mercury, the god of commerce and travel, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to travel and see the world. But I do not worship Mercury.
+
+Instead, I turn my gaze to the statue of Neptune, the god of the sea, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to conquer and rule. But I do not worship Neptune. Instead, I turn my gaze to the statue of Jupiter, the god of the sky and thunder, that stands nearby. I know that many of my fellow gladiators worship this god, as a symbol of their desire to be powerful and mighty. But I do not worship Jupiter.
+
+Instead, I turn my gaze to the statue of Minerva, the goddess of wisdom and craftsmanship, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to be skilled and knowledgeable. But I do not worship Minerva. Instead, I turn my gaze to the statue of Vesta, the goddess of the hearth and home, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to find a sense of belonging and connection. But I do not worship Vesta.
+
+Instead, I turn my gaze to the statue of Ceres, the goddess of agriculture and fertility, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a symbol of their desire to provide for their families and communities. But I do not worship Ceres. Instead, I turn my gaze to the statue of Venus, the goddess of love and beauty, that stands nearby. I know that many of my fellow gladiators worship this goddess, as a
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,7 @@
+The assistant returns a JSON dictionary with three groups, people, organizations and locations, as the question asks. The people list is correct: Adamson Emerson, Dieter Zetsche and Herbert Diess. The locations are correct: Berlin and Europe. Volkswagen is a valid organization, and Faraday is as well.
+
+The organizations list has one error. "Daimler AG" and "Daimler" refer to the same company, so listing both double-counts it. A careful answer would include one form. The output is otherwise clean and parseable, and it is wrapped in a code block as expected. Non-entities such as "Gigafactory" and "Berlin's workforce" are correctly left out.
+
+The duplicate is a real accuracy slip, but the rest of the extraction is complete and correct.
+
+Rating: [[7]]

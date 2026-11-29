@@ -1,0 +1,128 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Lost & Found in Osaka
+
+Slice of Life / Coming-of-Age: First Connection. Write one scene within a larger story set in Osaka, Japan. A shy, introverted teenager & synthesizer nerd, is browsing the electronics district of Den Den Town. She is drawn to the sound of an electric guitar. A girl, slightly older and radiating confidence, is busking near the entrance to a crowded arcade, playing a blistering rendition of a classic anime theme. The scene takes us through their initial awkward interaction, transitioning into a surprisingly easy conversation. The busker, intrigued by the teenager's quiet intensity and knowledge of music, suggests they grab some sushi at a nearby kaitenzushi (conveyor belt sushi) restaurant. A sudden burst of fireworks outside the arcade momentarily drowns out the guitar. Write primarily in dialogue, capturing the distinct voices of the two characters: the teenager's hesitant and -- initially -- awkward speech, and the busker's more outgoing and playful tone. 
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The fluorescent lights of Den Den Town hummed overhead, but the sound of the guitar cut through it all—a sharp, blistering riff that echoed off the concrete walls.
+
+"Wow," I muttered, clutching my synth case. "That’s... actually pretty good."
+
+The girl—maybe sixteen, maybe seventeen—glanced over her shoulder. She wore a denim jacket with too many patches and a grin that didn't need permission. "Thanks? Or is that a compliment?"
+
+"It’s a little loud," I said, my voice barely a whisper. "But the rhythm’s tight. You’re hitting the high notes like they’re personal."
+
+She stopped strumming. "You know what you’re talking about?"
+
+"I’m not sure. I’m more of a synth person. But I’ve listened to a lot of rock." I shifted my weight, unsure if I should be standing this close.
+
+"Then you’re in the right place." She tucked her guitar under her arm and stepped closer, her voice relaxed. "Want to hear something else?"
+
+"I don’t know..." I started, then stopped. "Actually, yeah."
+
+She played a slower, more haunting melody—a classic anime theme I recognized instantly. The tension in my chest eased.
+
+"That’s..." I stammered, "that’s the one from the old anime? The one with the flying motorcycles?"
+
+"Yeah?" she asked, her eyes bright. "You know it?"
+
+"I’ve heard it a hundred times." I nodded, my voice steadier. "It feels different when it’s played live. Like it’s actually alive."
+
+She smiled. "That’s what I’m trying to do."
+
+A sudden burst of fireworks erupted outside the arcade—a loud, chaotic roar that swallowed the guitar. We both jumped, but she laughed, shaking her head. "That’s the neighborhood’s way of saying hello."
+
+"It’s loud," I said, still a bit dazed.
+
+"Yeah, but it’s fun." She looked around, scanning the crowd. "You ever been to a kaitenzushi before?"
+
+"I’ve been to one once. It was... weird."
+
+"Perfect. Come with me." She grabbed my wrist—not aggressively, but firmly. "I’ll be the one who’s not shy."
+
+We walked toward the entrance, the fireworks fading into a distant rumble. The air smelled of fried fish and ozone.
+
+"So," she said, leaning against the railing. "What’s your deal? You into synths?"
+
+"Yeah. I make music. I’m not really into the guitar, but..." I hesitated. "I’m into the sound."
+
+"That’s enough." She laughed, and the sound was easy, like she’d been waiting for it. "Let’s get some sushi. I’ll teach you how to eat it without making a mess."
+
+"Okay," I said, my voice finally steady. "But I’m not sure I’m ready for that."
+
+"You’re ready." She grinned, and the tension in my chest vanished. "Let’s go."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

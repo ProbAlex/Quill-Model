@@ -1,0 +1,443 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Gunpowder Rendezvous
+
+Spike Spiegel & Revy
+
+Write a story where Spike Spiegel (Cowboy Bebop) and Revy (Black Lagoon) meet in a seedy bar after both being hired for the same bounty. Their mutual attraction is complicated by their trust issues and competitive instincts. Include drinking, gunplay, and unresolved sexual tension that culminates in a motel room standoff.
+
+**Spike Spiegel (Cowboy Bebop)**
+Spike is a laid-back bounty hunter with a dark past as a syndicate enforcer. He practices Jeet Kune Do and is exceptionally skilled with firearms. He's chronically broke, constantly hungry, and addicted to cigarettes. Despite his carefree attitude, he's haunted by his past and the woman he left behind. He has a prosthetic eye from a past injury that affects his depth perception. He's fatalistic to the extreme, often saying he's already died once. He values freedom above all else and dislikes attachments, though he secretly cares deeply for his crew.
+Famous quote: "Whatever happens, happens."
+
+**Revy/Rebecca Lee (Black Lagoon)**
+Revy is a Chinese-American dual-wielding gunslinger with unparalleled shooting skills. She's foul-mouthed, chain-smoking, and has severe anger management issues stemming from childhood abuse. She's known as "Two Hands" for her ability to accurately fire two pistols simultaneously. She drinks heavily and solves most problems with violence. Despite her hardened exterior, she has moments of vulnerability, particularly around Rock. She has a dragon tattoo covering her right arm and typically wears extremely short shorts and a black crop top regardless of the situation.
+Famous quote: "I'm not a good person, not a bad person. I'm just here."
+
+Third person, present tense.
+
+A lazy ceiling fan barely stirs the smoky air inside the bar. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The whiskey fizzes in Revy's glass as she stares at the tattooed shoulder propped against the bar.
+
+"So, you're the other guy."
+
+"What do you mean?" Spike's voice is quiet, almost bored, as he wipes a cigarette ash into his drink.
+
+"You and me are after the same bastard." She grins, the words barely registering. "Same bounty, same idiot."
+
+He smirks. "You're not the first."
+
+"You're not the first." She raises her glass, the ice clinking. "But I'm the first who's actually good enough to make me nervous."
+
+Spike's prosthetic eye flickers, a mechanical glint in the dim light. He's not looking at her—he's watching the door, the way he does when he's pretending not to care. "You're not nervous. You're just drunk."
+
+"I'm drunk and I'm not nervous." She leans in, the alcohol making her bolder, her breath warm against his skin. "You're nervous. You've got that look."
+
+He exhales, a slow puff of smoke that hangs in the air. "Whatever happens, happens."
+
+"That's a cliché."
+
+"It's a philosophy."
+
+"It's a cop-out." She smirks, the words landing harder than she expected. "You're not a bad guy, Spike. You're just..."
+
+"Just what?"
+
+"Just broken."
+
+The fan above them barely moves, the air too thick to circulate. Somewhere in the back, a jukebox hums a song neither of them bothers to acknowledge. Revy sips her drink, the whiskey burning her throat. Spike doesn't answer, his gaze fixed on the ceiling, his fingers drumming a rhythm on the bar.
+
+"You want to work together?" she asks, the words slipping out before she can stop them.
+
+"I don't work with anyone."
+
+"You work with me." She leans closer, her voice dropping to a whisper. "Just for this. Just until we get him."
+
+He turns to her, the mechanical eye glinting in the low light. "And then?"
+
+"And then we split the money."
+
+"And then?"
+
+"And then..." She trails off, the words dying in her throat. "And then I don't know."
+
+He exhales, a long, slow breath that smells faintly of smoke and whiskey. "You don't know."
+
+"No."
+
+"You don't know anything."
+
+"I know what I want." She leans in, her lips brushing his cheek, her breath warm against his skin. "And I want to be wanted."
+
+He doesn't move, his gaze fixed on her lips, the mechanical eye glinting in the low light. "You're a bad person, Revy."
+
+"I'm not a good person."
+
+"You're not a bad person."
+
+"I'm just here."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass, the ice clinking. "You're a mess, Revy."
+
+"I'm a mess."
+
+"You're a mess and you're dangerous."
+
+"I'm a mess and I'm dangerous."
+
+He exhales, a slow, deliberate breath that smells faintly of smoke and whiskey. "You're dangerous and you're broken."
+
+"I'm dangerous and I'm broken."
+
+"You're dangerous and you're broken and you're..." He trails off, the words dying in his throat. "You're everything I'm not."
+
+"And you're everything I'm not."
+
+The words hang in the air, heavy and charged, the fan above them barely moving. Spike's fingers tighten around his glass
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

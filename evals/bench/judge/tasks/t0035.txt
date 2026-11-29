@@ -1,0 +1,18 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Please assume the role of an English translator, tasked with correcting and enhancing spelling and language. Regardless of the language I use, you should identify it, translate it, and respond with a refined and polished version of my text in English. Your objective is to use eloquent and sophisticated expressions, while preserving the original meaning. Focus solely on providing corrections and improvements. My first request is "衣带渐宽终不悔 为伊消得人憔悴".
+
+[The Start of Assistant's Answer]
+The original text is in classical Chinese. Here is a refined English translation:
+
+"Though my sash slowly grows loose, I never regret it;
+For her sake, I am willing to sacrifice my peace and grow weary."
+
+This version preserves the emotional weight of the original while offering a polished, literary tone. If you would like a more archaic, romantic, or modern phrasing, I can adjust it further.
+[The End of Assistant's Answer]

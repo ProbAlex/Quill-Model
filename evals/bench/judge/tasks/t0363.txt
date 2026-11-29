@@ -1,0 +1,93 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Historical Fiction: Write a scene from a story set during the height of the Roman Empire, focusing on a slice of a day in the life of a gladiator. Do not write a combat scene. Use sensory details to capture the sights, sounds, and smells of ancient Rome. Explore the gladiator's thoughts and emotions. The story should also touch on the larger political and social issues of the time period. The piece should feel like a slice of a larger story. Mention a superstition or ritual the gladiator performs before each fight. First person, past tense, 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The morning sun filtered through the narrow slits of my cell, casting long, wavering shadows across the stone floor. I stretched, feeling the familiar ache in my muscles. The air smelled of dirt and sweat, a scent I had grown accustomed to. Today, I had to perform in the Colosseum, and the weight of this task rested heavy on my shoulders.
+
+I stood and walked to the small window, peering out at the bustling streets of Rome. The sounds of the city filled the air: the clatter of hooves, the shouts of vendors, and the chatter of people going about their daily lives. I had come from the far reaches of the empire, a slave once, but now a gladiator, a man who could win or lose his freedom based on his performance.
+
+My mind drifted to the political turmoil that was brewing in the city. The emperors were vying for power, and the common people were caught in the crossfire. The Colosseum was more than just a place of entertainment; it was a stage where the ruling class could exert its influence and quell any signs of rebellion. I knew that my fights were not just for entertainment but a tool of the state.
+
+I returned to my cell and began my ritual. I always performed this before each fight, a simple act that had become a lifeline. I took a small vial of holy water from a niche in the wall and sprinkled it on my body. I whispered prayers to the gods, asking for their protection and favor. I believed that my success on the sands of the Colosseum was not solely due to my skill but also to their blessing.
+
+As I dressed, I thought about the other gladiators around me. We were a diverse group, a mix of slaves, criminals, and sometimes, free men. We shared a common fate, bound by the sands of the arena. My friend, Marcus, had been captured in a recent battle and was now one of us. He was a skilled fighter, but his mind was haunted by the memories of his homeland. We talked late into the night, sharing our hopes and fears.
+
+The roar of the crowd grew louder as I approached the arena. The air was thick with anticipation, and I could feel the tension in the crowd. The emperor and his court were present, as was the governor of my province. I knew that my performance today would be scrutinized, not just by the crowd but by those in power.
+
+As I stepped into the arena, I took a deep breath and focused on my ritual. I felt the weight of the world on my shoulders, but I also felt the strength to carry it. I knew that my life was more than just a performance in the arena; it was a testament to the resilience of the human spirit.
+
+The trumpets blared, and the crowd erupted into a deafening roar. I squared my shoulders, ready to face the challenges that lay ahead. As I walked towards the center of the arena, I knew that my fight was just the beginning of a larger story, one that would continue to unfold long after the sands of the arena had settled.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

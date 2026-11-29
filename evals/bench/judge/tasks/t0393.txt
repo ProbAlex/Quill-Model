@@ -1,0 +1,123 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi (Author style: Asimov)
+The Azra Gambit
+Colonial mars is being mined by corporations who take leases on indentured labourers. The thing they are mining is Azra, a recently discovered exotic metal which accelerates radioactive decay to such a rate that it is greatly sought after for interstellar drives and weapons alike. This has created both a gold rush and an arms race as various interests vie for control and endeavour to unlock Azra's secrets. The story follows Arthur Neegan, a first generation settler and mining engineer. Upon discovering that his unassuming plot sits atop an immense Azra vein, he is subjected to a flurry of interest and scrutiny. Write the next chapter in this story, in which an armed retinue descends on Arthur's home and politely but forcefully invites him to a meeting with some unknown party off-world. The insignia look like that of the Antares diplomatic corp -- diplomatic in name only. Arthur finds himself in the centre of a political tug of war. The chapter involves a meeting with this unknown party, who makes Arthur an offer. The scene should be primarily dialogue, interspersed with vivid description & scene setting. It should sow hints of the larger intrigue, stakes & dangers. Include Asimov's trademark big-and-small-picture world building and retrofuturistic classic scifi vibe. The chapter begins with Arthur aboard the transfer vessel, wondering just what he's gotten involved in.
+
+Arthur keeps adjusting his collar, unused to the formal attire he was instructed to wear. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Arthur keeps adjusting his collar, unused to the formal attire he was instructed to wear. The sterile, amber-lit corridor of the transfer vessel hummed with the low, steady vibration of machinery tuned for interstellar transit. Outside the viewport, the reddish haze of the Martian atmosphere churned in slow, ominous eddies—a landscape that felt both familiar and entirely alien to a man who had spent his life digging into the ground rather than staring at the sky.
+
+He had always thought of himself as a pragmatist, a man who understood the weight of a load-bearing beam more than the weight of a diplomatic handshake. Yet, here he stood, clutching a leather-bound folder that felt heavier than any ingot of Azra he had ever mined. The insignia on the vessel's hull—a stylized Antares star with a serpent-like crest—was familiar, yet the tone of the retinue that had descended on his home had been anything but friendly.
+
+"Arthur." A voice behind him, smooth and devoid of any trace of the rustic accent of the colonies. "You are looking a bit green, Neegan. It is understandable. The formalities of the Antares Diplomatic Corp can be intimidating for a first-generation settler."
+
+Arthur turned to find a woman standing in the doorway of the observation deck. She was dressed in a shimmering, midnight-blue uniform, her posture impeccable. Her name, according to the sleek digital plate beside her, was Elias Vane.
+
+"I am fine," Arthur said, his voice tight. "I am here because I found a vein. I am not a diplomat."
+
+"You are now," Vane replied, her tone remaining polite, though there was a cold edge beneath the silk. "And the vein is more than just a vein. It is a key. Do you know what Azra does, Arthur?"
+
+Arthur shook his head. "It accelerates decay. It powers the drives."
+
+"It powers the drives," Vane repeated, "but it also holds the secret to the stability of the colonies. If the Azra veins are over-tapped, the decay will accelerate beyond control. We are not here to discuss mining rights; we are here to discuss the fate of the colonies."
+
+The air in the room seemed to grow stiller, as if the very atmosphere were holding its breath. Arthur thought of his family, of the small, stubborn farm he had built against the odds. He wondered if the "unknown party" was a threat or a savior.
+
+"What do you want?" Arthur asked.
+
+"An offer," Vane said, gesturing toward the central table. It was sleek and polished, devoid of any clutter. "The Antares Corp offers you a position of authority. Not as a miner, but as a liaison. You would have the resources to study the vein, to understand its properties, and to ensure that the colonies remain stable."
+
+"And if I refuse?" Arthur asked.
+
+Vane’s expression did not change, but her eyes narrowed slightly. "Then the vein will be left to the highest bidder. The arms race is already heating up. If you do not cooperate, your home will be the next target."
+
+Arthur felt the weight of the folder in his hand again. He thought of the men who had descended on his home, the polite but forceful invitation that had led him here. He wondered if he was being recruited or if he was being coerced.
+
+"What is the cost?" he asked.
+
+"The cost is your independence," Vane said. "You will have to put aside your personal ambitions. You will have to be a pawn in a larger game."
+
+Arthur looked out at the Martian horizon, the vastness of the landscape stretching out beneath him. He wondered if he could survive the weight of this choice. He wondered if the "unknown party" was truly an ally or just another predator in a long line of them.
+
+"I need to think about it," he said.
+
+Vane nodded, a faint smile playing on her lips. "Of course you do. But the clock is ticking, Arthur. The Azra vein is unstable, and the time for hesitation is over."
+
+Arthur felt a chill run down his spine. He was no longer just a mining engineer; he was a player in a game he had never understood. He wondered if he could hold his own in the shadow of the Antares Corp. He wondered if he could find a way to protect his home while navigating the complex web of political and economic intrigue that had engulfed his life.
+
+He adjusted his collar once more, a small, nervous gesture that felt inadequate against the scale of the world he had just entered. He wondered what would happen next.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

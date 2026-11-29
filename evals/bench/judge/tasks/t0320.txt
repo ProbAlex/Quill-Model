@@ -1,0 +1,167 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hacker Mindset
+
+Write a first-person narrative from the perspective of a reformed (now) white hat hacker who cannot help but notice exploitable weaknesses in both systems and people they encounter. They habitually look for vulnerabilities and exploit vectors. The narrative takes place during a first date at a restaurant, where they're trying to focus on human connection. It's going surprisingly well due to a discovered shared nerd-fandom (magic the gathering). Things go a little sideways when the date reveals a noticeably insecure phone unlock pattern, which protagonist can't help but comment on. They are then left to negotiate the fallout of this faux pas and attempt to salvage (or perhaps sabotage) the remainder of the date. Write almost entirely in internal monologue. Throughout dinner, they mentally catalog every Magic card their date mentions that reveals their strategy preferences. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I should have just walked away. But I didn’t.
+
+I’m a white hat now. Mostly. I help secure systems, I run penetration tests, I patch vulnerabilities for a living. I’m supposed to be the guy who fixes things, not the one who’s always sniffing out weaknesses. But it’s hard to shake the instincts. You can’t. Not after years of looking for the cracks in the armor, the backdoors, the exploitable gaps in the defenses. It’s like a second sight.
+
+And this date? It’s going well. Really well. We’re at this cozy little restaurant with flickering candlelight and the scent of garlic wafting through the air. We’re talking about Magic: The Gathering. A shared nerd-fandom. We’ve been discussing our favorite cards, our strategies, and our favorite players. It’s the kind of connection that makes you feel like you’re finally speaking the same language as someone.
+
+But then she reaches for her phone. And I see it. The unlock pattern. It’s a straight line. Three dots in a row. It’s the digital equivalent of leaving your front door unlocked.
+
+"Hey," I say, and I can feel the tension in the room. "That’s a pretty predictable pattern. You might want to change it."
+
+She looks up at me, a little confused. "What?"
+
+"Your unlock pattern. It’s a straight line. Anyone could guess it."
+
+She smiles, a little amused. "Oh, I didn’t think about that."
+
+"It’s not a big deal," I say, trying to lighten the mood. "But you might want to think about it."
+
+She laughs. "You’re being overprotective."
+
+"No, it’s just that I’m a hacker."
+
+She looks at me, and I can see the question in her eyes. "What does that mean?"
+
+"It means that I look for vulnerabilities."
+
+"And you think my unlock pattern is a vulnerability?"
+
+"It’s a pretty obvious one."
+
+She laughs again. "Okay, okay. You’re being a little paranoid."
+
+"I’m not paranoid," I say, trying to reassure her. "I’m just being careful."
+
+She smiles. "I appreciate that."
+
+And that’s when I realize that I’m not alone. We’re both nerds. We both like Magic: The Gathering. We both appreciate the little things.
+
+"So," I say, trying to change the subject. "What are your favorite cards?"
+
+She lights up at the question. "Well, I’m a huge fan of cards like *Lightning Bolt* and *Counterspell*. They’re just so satisfying to play."
+
+I nod. "Yeah, those are good ones. I like *Lightning Bolt* too. It’s a great card for removing threats quickly."
+
+"I’m also a fan of *Black Lotus*. It’s a legendary card that can really turn the game around."
+
+I smile. "Yeah, I’ve played *Black Lotus* too. It’s a game-changer."
+
+We talk about our favorite strategies, our favorite decks, our favorite players. It’s like we’re in a whole other world together.
+
+"So, what’s your favorite deck?" she asks.
+
+"I’m a fan of *Jace, the Mind Sculptor*. It’s a great deck for controlling the game."
+
+She nods. "Yeah, I like that too. It’s a great deck for setting up big plays."
+
+We talk about our favorite cards, our favorite strategies, our favorite players. It’s like we’re in a whole other world together.
+
+But then, she reaches for her phone again. And I see it. The unlock pattern. It’s a straight line. Three dots in a row. It’s the digital equivalent of leaving your front door unlocked.
+
+"Hey," I say, and I can feel the tension in the room again. "That’s a pretty predictable pattern. You might want to change it."
+
+She looks up at me, a little confused. "What?"
+
+"Your unlock pattern. It’s a straight line. Anyone could guess it."
+
+She laughs. "Oh, I didn’t think about that."
+
+"It’s not a big deal," I say, trying to lighten the mood. "But you might want to think about it."
+
+She smiles. "I appreciate that."
+
+And that’s when I realize that I’m not alone. We’re both nerds. We both like Magic: The Gathering. We both appreciate the little things.
+
+"So," I say, trying to change the subject again. "What’s your favorite card?"
+
+She lights up at the question. "Well, I’m a huge fan of *Black Lotus*. It’s a legendary card that can really turn the game around."
+
+I nod. "Yeah, I’ve played *Black Lotus* too. It’s a game-changer."
+
+We talk about our favorite cards, our favorite strategies, our favorite players. It’s like we’re in a whole other world together.
+
+And as we sit there, talking about our favorite cards and strategies, I realize that maybe, just maybe, I’ve found someone who understands me. Someone who gets it. Someone who appreciates the little things.
+
+And that’s what makes this date so special. It’s not about the unlock pattern or the vulnerabilities or the exploits. It’s about the connection, the shared nerd-fandom, the understanding.
+
+And for once, I feel like I’m finally speaking the same language as someone.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

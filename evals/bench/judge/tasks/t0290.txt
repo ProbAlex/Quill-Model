@@ -1,0 +1,97 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Overthinking It
+
+Write a first-person narrative from the perspective of an intelligent 8th-grade girl with social anxiety who has developed a crush on a classmate. The narrative takes place during a group science project where they're paired together, as she cycles through rehearsed conversations while second-guessing each potential approach. Her inner thoughts should reveal the gap between her articulate internal voice and her difficulty expressing herself aloud, her fears of coming across as desperate or weird, and the exhausting process of monitoring her every word, expression, and movement for potential embarrassment. Write almost entirely in internal monologue. She doodles tiny sketches in her lab notes, each representing a different group member. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The fluorescent lights of Room 204 hum at a frequency that feels personal, like the building itself is listening in on my thoughts. I have my lab notebook open, and I'm sketching a tiny version of Maya—the one with the ponytail and the laugh that sounds like bubble wrap—with the concentration of someone trying to catch a firefly.
+
+Okay, so: Maya. Maya is... interesting. Maya is also the person I have to work with for this project. That's the part I keep circling. Not that I want to work with her. That's not the right frame. That's the frame I'm trying to avoid.
+
+I rehearse in my head, quietly, the way you'd rehearse a phone call you're afraid to make. "Hey, Maya. How's your day going?" No. Too casual, like we're friends, and I'm not sure that's true. "Hey, Maya. Do you want to start with the diagram?" That's functional. That's safe. It sounds like a lab partner, not a person with feelings. It sounds like the version of me that exists only in the margins.
+
+I sketch Maya again. Smaller this time. I don't know why. Maybe because she's already smaller in my head—a figure in the corner, not a person with a full inner life.
+
+Then there's Priya. I draw her with a little sparkle next to her, the one who talks to everyone and somehow makes it look effortless. I wonder if Maya does that too. I wonder if I'm the only one who feels like the world is too loud.
+
+The project is due Friday. I have a checklist. I have a plan. I have a version of myself that I can be in this room and not fall apart. But the plan keeps getting interrupted by the small, specific things—the way Maya's pen clicks, the way she laughs when someone says something dumb, the way she looks at the diagram like she actually cares about it.
+
+I sketch Priya again. Then Maya. Then Priya. The sketches are getting smaller. I don't know why. Maybe because the space between what I think and what I say is getting bigger, and I'm trying to make the gap smaller by shrinking the people inside it.
+
+The bell rings. I look up. Maya is looking at the diagram. She's not looking at me. I feel a small, sharp relief that I can't quite name, and then I feel the shame of feeling relief, and then I feel the relief again.
+
+I close the notebook. I don't know what to do with my hands. I put them in my lap. I try to think about the lab. I think about the diagram. I think about the fact that I'm going to be okay. I sketch one more tiny figure, and I don't know who it is.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

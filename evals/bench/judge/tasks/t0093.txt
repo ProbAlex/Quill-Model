@@ -1,0 +1,213 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. Include a brief anecdote that reveals a personal struggle or fear of one of the characters. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The chatter of phones and cameras faded as the actor slipped into the cozy bookstore. A bell above the door chimed softly, drawing the attention of the owner, Eleri. She paused, her brow furrowed, as she looked up from the book she was flipping through.
+
+"I'm sorry," he said, adjusting his suit jacket. "Just needed a minute."
+
+"You needed a minute?" Eleri asked, her eyes narrowing slightly. "Or did you just need to get out of that circus?"
+
+"I was hoping to escape the glare." He sighed, a hint of irritation flickering across his face. "It's exhausting. Everyone wants a piece of me."
+
+"Everyone wants a piece of you," Eleri repeated, the words echoing with a newfound curiosity. "That sounds exhausting, actually."
+
+The actor paused, the edge in his voice softening. "You don't understand. It's like being a star, but without the magic."
+
+"And you're not a star?"
+
+"I'm a rogue. A man of mystery." He smiled, a charming grin that seemed to melt even the hardest of hearts. "And I'm not afraid to be one."
+
+"That's a bold claim," Eleri said, her voice flat. "Especially in a place like this."
+
+"This place?" He raised an eyebrow, the charm faltering momentarily. "It's not so different from anywhere else, is it? Just quieter."
+
+"Quieter, yes. But that doesn't make it any less real." Eleri set her book aside, the weight of the moment pressing down on her. "I work here. I know these people. I'm not a stranger."
+
+"And that's what makes you different." He leaned against the counter, his eyes locking with hers. "You're not trying to impress me. You're just... being you."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+"The truth?" Eleri shook her head, a wry smile playing on her lips. "You're still a rogue. You're still not honest."
+
+"Maybe not," he said, his voice dropping to a whisper. "But sometimes, honesty is the most dangerous thing of all."
+
+Eleri felt a chill run down her spine, a mix of fear and excitement. "You're not scared?"
+
+"I'm a rogue," he said simply. "I'm not afraid of anything."
+
+"Except maybe the truth?"
+
+"Maybe," he admitted, a flicker of vulnerability in his eyes. "But I'm not afraid to face it."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+Eleri felt a flutter in her chest, a strange sensation that had nothing to do with the flutter of a heart. "That's not the same as being charmed, is it?"
+
+"No. It's something better." He reached out, his fingers brushing against the edge of the counter, close to hers. "It's being honest."
+
+"Honest?" Eleri laughed softly, the tension in the room breaking. "You're not honest. You're a rogue."
+
+"Yes," he admitted, the edge in his voice softening again. "But sometimes, honesty is a rogue's best disguise."
+
+Eleri felt a surge of unexpected emotion, something she couldn't quite name. "Why are you telling me this?"
+
+"Because you asked," he said, a hint of mischief in his tone. "And because you deserve the truth."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

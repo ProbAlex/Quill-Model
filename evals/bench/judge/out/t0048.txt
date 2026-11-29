@@ -1,0 +1,31 @@
+[Analysis]
+
+The piece opens with a workable format. The first two letters set up the device: a letter to Sisyphus, then a reply dictated to Crow, with the boulder as a scene-break refrain. The first few exchanges have a dry tone and Crow's voice is consistent.
+
+After about five letters the response collapses into a loop. The same letter from "A Self-Doubting Soul" appears about twenty times with the same reply ("being good enough is a choice... If they're still trying, they're still alive. That's enough."), alternating with "The boulder is heavy again. I need to push" and "The boulder is rolling. I need to keep pushing." The text then stops in the middle of a sentence. Most of its length is repetition, and the unique material is well short of the 1000 words requested.
+
+The advice that does appear is thin and follows one template: "Tell them that X is X. Don't try to change it." It is not insightful or practical as the prompt requires. The letters do not cover the range asked for (relationships, work-life balance, difficult people, purpose), and none of them is specific. There is no mundane-to-risque spread, no minor deity visit, no scene-setting interjection beyond the boulder line, and no sign that Sisyphus enjoys the work of helping. The humour is not Pratchett-like; if anything it comes from the repetition, which is not what the prompt intended. "Show, don't tell" is violated by flat statements of Sisyphus's state ("I need to push"). The piece has no real dialogue, so Weak Dialogue is excluded from the scores.
+
+[Scores]
+
+Adherence to Instructions: 3
+Believable Character Actions: 4
+Nuanced Characters: 3
+Consistent Voice/Tone of Writing: 6
+Imagery and Descriptive Quality: 2
+Elegant Prose: 3
+Emotionally Engaging: 3
+Emotionally Complex: 2
+Coherent: 2
+Meandering: 18
+Tell-Don't-Show: 12
+Unsurprising or Uncreative: 15
+Amateurish: 16
+Purple Prose: 1
+Overwrought: 2
+Incongruent Ending Positivity: 4
+Unearned Transformations: 3
+Well-earned Lightness or Darkness: 5
+Sentences Flow Naturally: 6
+Overall Reader Engagement: 3
+Overall Impression: 2

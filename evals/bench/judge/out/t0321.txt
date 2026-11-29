@@ -1,0 +1,7 @@
+The user asked for a rephrase of the previous email with a metaphor or simile in each sentence. The assistant keeps the same structure and subject line, and several sentences do gain a comparison: "as daunting as climbing a mountain," "a beacon of hope," "akin to planting a seed," "much like a melody," "like a blank canvas," "just as a butterfly emerges," "much like gaining a new pair of wings." The imagery is mostly apt and the email still reads as a friendly, persuasive note.
+
+The instruction is only partly met, though. Several sentences carry no metaphor or simile at all: "I wanted to reach out and encourage you to consider speaking at the upcoming local event," "Please consider this opportunity," "Let's discuss this further and find the best way to prepare together," and "Looking forward to hearing from you." Some of the comparisons are also stacked or strained, such as the "beacon of hope" sentence and the audience as a "blank canvas." The rewrite also drops the earlier point that others in the audience share similar challenges, which weakens the persuasion slightly.
+
+Overall this is a competent rewrite that follows the spirit of the request but misses the explicit "each sentence" constraint in roughly half the sentences.
+
+Rating: [[5]]

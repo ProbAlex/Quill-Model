@@ -1,0 +1,131 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Biopunk -- Polymerase Chain Reaction
+
+Write a chapter set in a near-future post-apocalyptic world where corporate genetic engineering was designed with built-in obsolescence—engineered DNA lasting only one generation to maximize profits before societal collapse. Follow a  biohacker working with salvaged equipment to splice viable food crops for their settlement using rapidly degrading genetic material. As world building / window dressing, include details about jury-rigged lab equipment, and the physical toll (and unexpected upsides) of using untested genetic modifications as medicine. The plot of this chapter is centred around a black market contract.
+
+Glow-in-the-dark mushrooms sprout in cracked lab tiles, remnants of old splicing tests. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The lab smelled of ozone and old copper, a combination that always made Mara’s skin tingle. She knelt beside the salvaged centrifuge, its motor humming with the uneasy energy of a machine that had outlived its purpose. The room was a maze of jury-rigged equipment—salvaged lab benches, mismatched beakers, and screens displaying flickering data from ancient corporate databases.
+
+“The contract’s for a specific strain of algae,” she whispered to herself, the words tasting bitter. “But the genetic material degrades so fast, it’s like trying to paint a masterpiece on a sandcastle.”
+
+Outside, the settlement’s population was growing, and the food supply dwindled. The settlement’s founders had gambled on corporate genetic engineering, hoping to create resilient crops that could survive the post-apocalyptic world. Instead, they’d been sold a lie. The engineered DNA, designed to last only one generation, was now worthless.
+
+Mara had been splicing crops for the settlement for years, using salvaged equipment and her own stubborn determination to keep the population fed. The genetic material was a constant struggle—fragile, unpredictable, and always one step ahead of the decay.
+
+She adjusted the temperature settings on the incubation chamber, a makeshift box lined with insulating foam. The air inside was thick with the scent of damp earth and decaying organic matter. It was a far cry from the sterile, clinical environment of the original corporate labs.
+
+“Come on,” she murmured, her fingers tracing the scars on her hands. “One more try.”
+
+The algae strain was supposed to be a breakthrough—a way to supplement the settlement’s food supply with nutrient-dense, fast-growing algae that could thrive in the harsh conditions outside. The black market contract was tempting: a large sum of credits for a successful splice.
+
+But the genetic material was a nightmare. It degraded rapidly, making it nearly impossible to maintain a stable strain. Mara had spent hours splicing, tweaking, and testing, all in an effort to find a viable solution.
+
+She pulled up the genetic sequence on the monitor, the letters flickering like dying embers. It was a jumble of code, a testament to the corporate engineers who had designed these systems to fail.
+
+“One generation, they promised,” she muttered, the words echoing in the cramped space. “One generation, and then it’s gone.”
+
+Mara adjusted the temperature again, her fingers numb from the cold. The genetic material was a ticking time bomb, and she was the one holding the fuse.
+
+Outside, the settlement’s children played in the dusty streets, oblivious to the struggles of those like Mara. But they were the ones who needed her most, and that was what kept her going.
+
+She took a deep breath, the air filling her lungs with a mixture of hope and despair. The contract was a shot in the dark, but the alternative was starvation.
+
+“One more try,” she whispered, her eyes fixed on the monitor. “One more try, and we might just make it.”
+
+The genetic material flickered, a beacon of hope in a world of decay. Mara pushed the button on the centrifuge, the machine whining to life. The algae strain would either thrive or fail, and the outcome would determine the fate of the settlement.
+
+She watched the algae bubble in its makeshift petri dish, a testament to her perseverance. The genetic material was fragile, but so was the settlement, and so was she.
+
+“One more try,” she whispered, the words echoing in the cramped space. “One more try, and we might just make it.”
+
+The genetic material flickered, a beacon of hope in a world of decay. Mara pushed the button on the centrifuge, the machine whining to life. The algae strain would either thrive or fail, and the outcome would determine the fate of the settlement.
+
+She watched the algae bubble in its makeshift petri dish, a testament to her perseverance. The genetic material was fragile, but so was the settlement, and so was she.
+
+“One more try,” she whispered, the words echoing in the cramped space. “One more try, and we might just make it.”
+
+The genetic material flickered, a beacon of hope in a world of decay. Mara pushed the button on the centrifuge, the machine whining to life. The algae strain would either thrive or fail, and the outcome would determine the fate of the settlement.
+
+She watched the algae bubble in its makeshift petri dish, a testament to her perseverance. The genetic material was fragile, but so was the settlement, and so was she.
+
+“One more try,” she whispered, the words echoing in the cramped space. “One more try, and we might just make it.”
+
+The genetic material flickered, a beacon of hope in a world of decay. Mara pushed the button on the centrifuge, the machine whining to life. The algae strain would either thrive or fail, and the outcome would determine the fate of the settlement.
+
+She watched the algae bubble in its makeshift petri dish, a testament to her perseverance. The genetic material was fragile, but so was the settlement, and so was she.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

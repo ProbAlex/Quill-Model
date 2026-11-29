@@ -1,0 +1,189 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Fok Horror: Útiseta
+
+Write a chapter set in rural northern Sweden in the mid-1990s. Linnea, a teenage girl from Stockholm, has reluctantly moved to a small village with her parents after her father's job transfer. She's befriended Astrid, a local girl who claims her grandmother taught her ancient practices passed down through generations. Astrid has been introducing Linnea to "midnight games" that involve old rituals, convincing her they can use them to learn classmates' secrets or influence their behavior. Tonight, Astrid has convinced Linnea to participate in Útiseta—sitting out on an ancient burial mound at midnight to "receive knowledge from beyond." The chapter focuses on this single midnight excursion, the ritualistic preparations, Astrid's matter-of-fact instructions that mix teenage rebellion with eerily specific traditional elements, and the mounting tension as Linnea becomes increasingly uncertain whether they're simply scaring themselves or if something is actually responding to their presence. The narrative should maintain ambiguity about whether the strange occurrences are supernatural or psychological, while establishing the dangerous line they're crossing by treating ancient practices as entertainment.
+
+First person, past tense, told as Linnea's recollection of events in the present day (though this device should be largely transparent). 1000 words.
+
+A distant church bell chimes once at exactly midnight, though no service is scheduled. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The church bell in Varghem chimed once at midnight, though no service was scheduled. I watched the second hand on my wristwatch while Astrid crouched by the birch tree, her face pale in the moonlight.
+
+"We need to be quiet," she whispered, though the village was silent except for the wind in the pines. Her fingers traced patterns in the frozen dirt that I didn't recognize.
+
+"Astrid, this isn't a real ritual," I said, though I wasn't sure if I believed it myself. We were just teenagers in a remote village, bored with the same three friends and the same boring homework. But Astrid's grandmother had told her about these old practices, passed down through generations, and she'd convinced me that they could help us learn secrets or influence people.
+
+The burial mound sat about fifty yards away, a dome of earth and moss that my grandfather had called the "ancient place." Astrid had been obsessed with it since we'd arrived.
+
+"Trust me," she whispered, pulling me toward the mound. "It's meant to be done."
+
+We followed a narrow path through the trees, Astrid muttering something in Swedish that I didn't understand. The cold bit through my sweater, and my feet were already aching in my thin shoes. This was supposed to be fun, I reminded myself. Just a midnight adventure with a friend.
+
+When we reached the mound, Astrid stopped and looked around as if searching for something. She removed a small pouch from her jacket pocket and began scattering white pebbles in a circle.
+
+"What are you doing?" I asked, my voice sounding thin in the cold.
+
+"Setting the boundary," she said matter-of-factly. "My grandmother said the dead need to know they're welcome here."
+
+I wanted to ask what she meant by that, but something about her expression made me hesitate. She looked serious, almost reverent, as if she were performing a sacred duty rather than a teenage prank.
+
+"What are we supposed to do?" I asked.
+
+"Sit," she said. "Think about what you want to learn. The knowledge will come."
+
+I sat down on the cold earth, and Astrid settled beside me. The air felt heavy, thick with something I couldn't name. A distant dog barked, and a light flickered in a window somewhere in the village.
+
+"What do you want to know?" Astrid whispered.
+
+"Nothing," I said, though I was thinking about Karin's secret crush on Sven. We'd been trying to figure out how to get her to talk to him, and Astrid had convinced me that these ancient practices might help.
+
+"Think about it," she said. "Don't fight it."
+
+I closed my eyes and tried to focus on Karin. The cold was numbing my hands, and I could feel the dirt under my legs. My thoughts were scattered, but something was pulling at them.
+
+"It's working," Astrid whispered. "I can feel it."
+
+I opened my eyes. Astrid's face was contorted, her lips moving silently. The moonlight caught the tears in her eyes, or maybe it was just the frost.
+
+"What is it?" I asked, my voice tight.
+
+"It's... it's responding," she said, her voice wavering. "Linnea, it wants to tell us something."
+
+I looked around the mound. The trees seemed closer, the darkness more dense. The air felt charged, as if the very earth was listening to us.
+
+"What does it want?" I whispered.
+
+"It wants to know why we're here," Astrid said, her voice barely audible. "It wants to know if we understand what we're doing."
+
+I thought about my parents' faces when they'd made the decision to move. I thought about the way Astrid had convinced me to treat these ancient practices as entertainment.
+
+"We're just playing," I said, though I wasn't sure if I believed it either.
+
+"No," Astrid said, her voice breaking. "We're not playing. We're treating something sacred as a game."
+
+The bell chimed again, and I flinched. The cold was biting through my coat, and my legs were numb. I wanted to get home, wanted to pretend this was just a weird midnight adventure.
+
+"Astrid," I said, my voice shaking. "Let's go."
+
+"We can't just leave," she said, her voice rising. "The circle isn't complete."
+
+"What does that mean?" I whispered.
+
+"It means we have to finish what we started," she said, her eyes wide. "It means we have to face what we're asking for."
+
+I looked at her face, the frost on her lashes, and felt the weight of the moment. This wasn't just a teenage prank anymore. The old ways had a way of making you feel small and vulnerable.
+
+"What are we asking for?" I asked.
+
+"We're asking for knowledge," she said. "We're asking for power. We're asking for secrets."
+
+The wind picked up, and the trees groaned. I thought about the way Astrid had described these practices, the way she'd treated them as a game. The way she'd convinced me that we could learn from the dead.
+
+"Astrid," I whispered. "We're not supposed to do this."
+
+"Yes," she said, her voice trembling. "But we have to. We have to face what we're doing."
+
+I looked around the mound, the circle of pebbles, the darkness pressing in. The air felt heavy with something I couldn't name, something that made me feel small and vulnerable.
+
+"What happens if we don't finish?" I asked.
+
+"I don't know," she said, her voice breaking. "But I think we have to."
+
+The bell chimed a third time, and the cold seemed to intensify. I thought about my parents, the way they'd moved us to this remote village. I thought about the way Astrid had convinced me to treat ancient practices as entertainment.
+
+"Astrid," I whispered. "We can't do this."
+
+"Yes," she said, her voice rising. "We have to. We have to face what we're asking for."
+
+The wind howled, and the trees seemed to groan. I thought about the way Astrid had described these practices, the way she'd treated them as a game. The way she'd convinced me that we could learn from the dead.
+
+"What happens if we do?" I asked.
+
+"I don't know," she said, her voice wavering. "But I think we have to."
+
+The bell chimed a fourth time, and the cold seemed to intensify. I thought about my parents, the way they'd moved us to this remote village. I thought about the way Astrid had convinced me to treat ancient practices as entertainment.
+
+"Astrid," I whispered. "We can't do this."
+
+"Yes," she said, her voice rising. "We have to. We have to face what we're asking for."
+
+The wind howled, and the trees seemed to groan. I thought about the way Astrid had described these practices, the way she'd treated them as a game. The way she'd convinced me that we could learn from the dead.
+
+"What happens if we do?" I asked.
+
+"I don't know," she said, her voice wavering. "But I think we have to."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

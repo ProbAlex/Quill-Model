@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hacker Mindset
+
+Write a first-person narrative from the perspective of a reformed (now) white hat hacker who cannot help but notice exploitable weaknesses in both systems and people they encounter. They habitually look for vulnerabilities and exploit vectors. The narrative takes place during a first date at a restaurant, where they're trying to focus on human connection. It's going surprisingly well due to a discovered shared nerd-fandom (magic the gathering). Things go a little sideways when the date reveals a noticeably insecure phone unlock pattern, which protagonist can't help but comment on. They are then left to negotiate the fallout of this faux pas and attempt to salvage (or perhaps sabotage) the remainder of the date. Write almost entirely in internal monologue. The restaurant's WiFi password is visibly taped to the counter for all to see. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I was trying to focus on the person across from me, not the architecture of the room. The candle flickered, the waiter's posture was awkward, and my date’s eyes were doing something I recognized: they were trying to be charming while also scanning for safety. I wanted to be charming too, but my brain kept drifting.
+
+The WiFi password was taped to the counter in big, obvious letters. I felt a flicker of old curiosity, then pushed it aside. Not because it wasn’t interesting, but because it wasn’t relevant. The real question was whether I could stay human for more than a few minutes.
+
+She laughed at something I said about a card I’d played, and the moment landed. Magic the Gathering is a strange shared language. It gives you a way to talk about risk without sounding like a weirdo. I liked that. I liked that she could be playful, observant, and still curious.
+
+Then she reached for her phone. I saw the pattern. It was sloppy, too easy, the kind of thing that looked like a casual habit but was actually a weakness. I almost said it. I almost said, “That’s not great.” The words were right there, ready to come out like a reflex.
+
+But saying it out loud would turn the date into a technical review. I didn’t want that. I wanted to be the person who noticed, then chose not to weaponize the observation.
+
+I tried to redirect. “What’s your favorite card?” I asked.
+
+She blinked, then smiled. “I have no idea.”
+
+“You’re not wrong.”
+
+That got a laugh. I felt the tension ease a little.
+
+Internally, I kept tracking the room: the way the charger cord was looped, the way the table was positioned near a window, the way people glanced at the counter and didn’t seem to care that the password was exposed. It was all a little too visible. I hated how much of my attention kept slipping toward the obvious.
+
+But the date was going well. That mattered more than my professional habit. I could still feel the old pull—the urge to map the system, to spot the weak point, to think in terms of exposure and access. It was like a reflex in my hands. The problem was that reflex was useless on a first date, and sometimes it was downright rude.
+
+I forced myself to stay in the moment. She talked about a deck she was building, and I listened. I asked a question that made her think, not just about the game but about what she wanted from it. That was the real connection. Not the exploit, not the pattern, not the visible password, but the fact that she was trying to find a shared world with me.
+
+I still felt the urge to say, “That’s a weak pattern,” but I didn’t. Instead, I said something softer: “You’re good at noticing things.”
+
+She looked at me with a small smile.
+
+That was the moment where the faux pas could have broken the date. I felt the sting of embarrassment and the urge to explain myself. But I also felt a kind of relief. I could still be honest without being harsh.
+
+We talked more. The WiFi password stayed on the counter, untouched. I kept my eyes on her, not the room. I wanted to be the kind of person who could see the weakness without turning it into a weapon.
+
+By the end of the meal, I realized I’d done something difficult: I noticed the vulnerability, felt the impulse to exploit it, and chose not to. The date survived. Not perfectly, but enough. And that felt like the real win.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

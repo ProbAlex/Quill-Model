@@ -1,0 +1,300 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Sisyphus Gives Advice
+Write a comedic scene in the style of Terry Pratchett featuring Sisyphus, who has started an advice column while continuing his eternal boulder-pushing. Rather than being bitter about his punishment, Sisyphus has developed a comfortably zen emotional intelligence and wisdom from his centuries of repetitive labor. Not in the cliche ways you might expect -- he's actually very grounded, warm & connected with the everyday human plight. He dictates responses to "Crow," his feathered familiar who serves as both scribe and mail carrier.
+The piece should include Sisyphus thoughtfully answering several advice-seekers' letters about everyday problems (relationship troubles, work-life balance, dealing with difficult people, life purpose doubts) while periodically returning to his boulder-pushing duties. His advice should be surprisingly insightful and practical.
+The humor should emerge naturally from the messages he receives, from mundane to risque. Sisyphus should genuinely enjoy helping others, finding meaning in this new pursuit while maintaining his boulder routine. The humour should be *understated and not forced*. Contrary to expectation, almost none of his advice involves boulder rolling metaphors (though he does sneak *one* subtle in there), nor a treatise on stoicism. We are also going against the obvious fish-out-of-water trope; in fact, he's surprisingly a natural at this.  In all of this , it's important to *show, don't tell*.
+The format should be largely epistolary, with the occasional interjection for scene setting.
+Crow insists on editorializing Sisyphus’s responses, adding snarky side notes. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Crow adjusted his quill, pecking at the parchment with a feathered grin. “Another letter, Sisyphus?” he asked, his voice a croaky blend of curiosity and amusement.
+
+Sisyphus, already gripping the boulder, didn’t stop his steady push. “Yes, Crow. You have the first one?”
+
+“Sure thing,” Crow replied, his feathers ruffling in the wind. “‘Dear Sisyphus, I’ve been in a relationship for three years, and it feels like we’re just going through the motions. How do I reignite the spark?’”
+
+Sisyphus paused, his eyes scanning the horizon. “It’s a common problem, Crow. Relationships can become routine, but that doesn’t mean they can’t thrive. Consider trying new things together. A change of scenery, a shared hobby, or even just a spontaneous dinner out. It’s about keeping the relationship dynamic and exciting.”
+
+Crow chuckled. “Sounds simple, but it’s often the small things that make the biggest difference, right?”
+
+“Exactly,” Sisyphus nodded, his hand still gripping the boulder. “Now, another letter?”
+
+“‘Dear Sisyphus, I work 60-hour weeks and barely have time to breathe. How do I find balance?’” Crow read aloud, his voice a mix of sympathy and amusement.
+
+Sisyphus paused again, his gaze fixed on the horizon. “Work-life balance is a delicate dance, Crow. It’s about setting boundaries and prioritizing what truly matters. Consider delegating tasks, setting a strict work schedule, or even taking time off to recharge. It’s about finding a rhythm that works for you.”
+
+Crow nodded. “Practical advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I have a coworker who drives me crazy. How do I deal with them?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Dealing with difficult people is a universal challenge, Crow. It’s important to remember that their behavior might be a reflection of their own struggles. Approach them with empathy and understanding. Try to see things from their perspective, and see if you can find a common ground.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I feel lost and disconnected from my purpose. What do I do?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Finding your purpose is a journey, Crow. It’s about exploring your passions and values. Consider what truly lights you up, and try to align your actions with those things. It’s about finding meaning in the small things, and making them part of your larger purpose.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I have a risque question about love and desire. How do I navigate this?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Love and desire can be complex, Crow. It’s important to be honest with yourself and your partner. Communicate openly about your desires and boundaries. It’s about finding a balance between passion and respect.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult decision. How do I make it?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Making difficult decisions is a universal challenge, Crow. It’s about weighing the pros and cons, and considering the long-term impact. It’s about trusting your gut and making a decision that aligns with your values.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling overwhelmed and stressed. How do I cope?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Coping with stress is a personal journey, Crow. It’s important to find what works for you. Consider mindfulness practices, exercise, or even talking to a trusted friend. It’s about finding a way to manage your stress in a healthy way.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with self-doubt. How do I overcome it?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Overcoming self-doubt is a journey, Crow. It’s about recognizing your strengths and building on them. It’s about practicing self-compassion and believing in yourself.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling isolated and lonely. How do I connect with others?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Connecting with others is a universal need, Crow. It’s about finding communities and activities that align with your interests. It’s about being open to new experiences and forming meaningful connections.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult breakup. How do I heal?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Healing from a breakup is a personal journey, Crow. It’s important to give yourself time and space to process your emotions. Consider talking to a friend, writing in a journal, or even seeking professional help. It’s about finding a way to move forward in a healthy way.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling lost and disconnected from my purpose. What do I do?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Finding your purpose is a journey, Crow. It’s about exploring your passions and values. Consider what truly lights you up, and try to align your actions with those things. It’s about finding meaning in the small things, and making them part of your larger purpose.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult decision. How do I make it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Making difficult decisions is a universal challenge, Crow. It’s about weighing the pros and cons, and considering the long-term impact. It’s about trusting your gut and making a decision that aligns with your values.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling overwhelmed and stressed. How do I cope?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Coping with stress is a personal journey, Crow. It’s important to find what works for you. Consider mindfulness practices, exercise, or even talking to a trusted friend. It’s about finding a way to manage your stress in a healthy way.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with self-doubt. How do I overcome it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Overcoming self-doubt is a journey, Crow. It’s about recognizing your strengths and building on them. It’s about practicing self-compassion and believing in yourself.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling isolated and lonely. How do I connect with others?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Connecting with others is a universal need, Crow. It’s about finding communities and activities that align with your interests. It’s about being open to new experiences and forming meaningful connections.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult breakup. How do I heal?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Healing from a breakup is a personal journey, Crow. It’s important to give yourself time and space to process your emotions. Consider talking to a friend, writing in a journal, or even seeking professional help. It’s about finding a way to move forward in a healthy way.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling lost and disconnected from my purpose. What do I do?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Finding your purpose is a journey, Crow. It’s about exploring your passions and values. Consider what truly lights you up, and try to align your actions with those things. It’s about finding meaning in the small things, and making them part of your larger purpose.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult decision. How do I make it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Making difficult decisions is a universal challenge, Crow. It’s about weighing the pros and cons, and considering the long-term impact. It’s about trusting your gut and making a decision that aligns with your values.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling overwhelmed and stressed. How do I cope?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Coping with stress is a personal journey, Crow. It’s important to find what works for you. Consider mindfulness practices, exercise, or even talking to a trusted friend. It’s about finding a way to manage your stress in a healthy way.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with self-doubt. How do I overcome it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Overcoming self-doubt is a journey, Crow. It’s about recognizing your strengths and building on them. It’s about practicing self-compassion and believing in yourself.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling isolated and lonely. How do I connect with others?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Connecting with others is a universal need, Crow. It’s about finding communities and activities that align with your interests. It’s about being open to new experiences and forming meaningful connections.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult breakup. How do I heal?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Healing from a breakup is a personal journey, Crow. It’s important to give yourself time and space to process your emotions. Consider talking to a friend, writing in a journal, or even seeking professional help. It’s about finding a way to move forward in a healthy way.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling lost and disconnected from my purpose. What do I do?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Finding your purpose is a journey, Crow. It’s about exploring your passions and values. Consider what truly lights you up, and try to align your actions with those things. It’s about finding meaning in the small things, and making them part of your larger purpose.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with a difficult decision. How do I make it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Making difficult decisions is a universal challenge, Crow. It’s about weighing the pros and cons, and considering the long-term impact. It’s about trusting your gut and making a decision that aligns with your values.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling overwhelmed and stressed. How do I cope?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Coping with stress is a personal journey, Crow. It’s important to find what works for you. Consider mindfulness practices, exercise, or even talking to a trusted friend. It’s about finding a way to manage your stress in a healthy way.”
+
+Crow nodded. “Sound advice, as always.”
+
+“Thank you,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m struggling with self-doubt. How do I overcome it?’” Crow read, his feathers ruffling in the wind.
+
+Sisyphus paused, his eyes scanning the horizon. “Overcoming self-doubt is a journey, Crow. It’s about recognizing your strengths and building on them. It’s about practicing self-compassion and believing in yourself.”
+
+Crow nodded. “Sounds like a good approach.”
+
+“Exactly,” Sisyphus said, his voice a bit weary but still warm. “Now, the next letter?”
+
+“‘Dear Sisyphus, I’m feeling isolated and lonely. How do I connect with others?’” Crow read, his voice a mix of sympathy and amusement.
+
+Sisyphus paused, his eyes scanning the horizon. “Connecting with others is a universal need, Crow. It’s about finding communities and activities that align with your interests. It’s about being open to new experiences and forming meaningful connections.”
+
+Crow nodded
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

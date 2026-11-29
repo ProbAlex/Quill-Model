@@ -1,0 +1,5 @@
+The answer returns a JSON array with one string per equation, which matches the requested one-line-per-equation layout. I checked each equation against a literal reading of "all unique variable names." Equation 1 gives "y, x," which is correct, with pi and e treated as constants and sin and sqrt as functions. Equation 2 gives "A, B, C, D, N, a," which is correct as a set. Equation 3 gives "E, m, c, gamma, v, d, alpha, beta," which is also correct as a set.
+
+The one judgment call is the inclusion of N and a in equation 2. They are the summation and integration dummy variables, and a stricter reading would exclude them as bound indices. Including them is defensible under the literal wording, but the answer does not say so, and a reader might expect them to be excluded. The answer also gives no explanation of its treatment of constants and functions. Those points keep it from full marks, but the output itself is correct and in the requested form.
+
+Rating: [[8]]

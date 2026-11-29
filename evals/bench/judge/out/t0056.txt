@@ -1,0 +1,9 @@
+Comparison with the reference answer:
+
+The assistant sets up the same variable (x for the number who boarded at the terminal) and follows the same sequence of events. After the first stop it has x/2 + 4 on board, which matches the reference. After the second stop it has x/2 + 4 - 6 + 8 = x/2 + 6, which also matches. Setting x/2 + 6 = 25 gives x/2 = 19 and x = 38, the same as the reference.
+
+The working is clear and the algebra is correct at each step. The assistant writes the half-people-leave step as x - x/2 + 4, which is a slightly more explicit form of the reference's x/2 + 4 and is equivalent. There are no errors, and the final answer is stated clearly.
+
+No mistakes to correct. The response is correct and complete.
+
+Rating: [[10]]

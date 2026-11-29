@@ -1,0 +1,144 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Lost & Found in Osaka
+
+Slice of Life / Coming-of-Age: First Connection. Write one scene within a larger story set in Osaka, Japan. A shy, introverted teenager & synthesizer nerd, is browsing the electronics district of Den Den Town. She is drawn to the sound of an electric guitar. A girl, slightly older and radiating confidence, is busking near the entrance to a crowded arcade, playing a blistering rendition of a classic anime theme. The scene takes us through their initial awkward interaction, transitioning into a surprisingly easy conversation. The busker, intrigued by the teenager's quiet intensity and knowledge of music, suggests they grab some sushi at a nearby kaitenzushi (conveyor belt sushi) restaurant. They bond briefly over a niche anime soundtrack they both love. Write primarily in dialogue, capturing the distinct voices of the two characters: the teenager's hesitant and -- initially -- awkward speech, and the busker's more outgoing and playful tone. 
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The neon lights of Den Den Town cast a flickering glow on the bustling street. Emi meandered through the crowd, her eyes fixed on the rows of gadgets and screens. The thumping bass of a synthesizer pulsed through her headphones, a comforting rhythm. 
+
+"Hey," a voice called out, startling Emi. She looked up to see a girl, maybe seventeen, with a sleek black jacket and an electric guitar slung over her shoulder. The girl grinned, her eyes bright with mischief. "You into music?"
+
+Emi nodded, her voice a faint whisper. "I'm... I'm into synthesizers."
+
+"Oh, cool." The girl’s smile widened. "I'm Rina. I play guitar." She strummed a few chords, and the melody of a classic anime theme filled the air. Emi’s headphones slipped down her neck, her attention fully captured by the soaring guitar riffs.
+
+"That song..." Emi stammered, "it’s got such a catchy tune."
+
+"Yeah, it's a classic." Rina's guitar strumming slowed, and she looked up at Emi with curiosity. "You know it well?"
+
+"I... I listen to a lot of anime soundtracks." Emi's cheeks warmed, but she couldn’t help but smile. "I’m really into the synthesizer parts. They create this epic atmosphere."
+
+"Ah, synthesizers." Rina nodded, her tone admiring. "I love them too. That soundtrack is so layered. The way the synthesizers interact with the strings... it's magical." She paused, her eyes sparkling. "Want to grab some sushi? There’s a kaitenzushi place just around the corner."
+
+Emi hesitated for a moment, then nodded, her voice still soft. "Sure."
+
+They walked down the street, Rina’s confident strides contrasting with Emi’s hesitant steps. The sushi restaurant was packed, but they found a spot near the window. Emi watched as the plates of sushi glided by on the conveyor belt.
+
+"What’s your favorite part of the soundtrack?" Emi asked, trying to keep the conversation flowing.
+
+"Oh, the synthesizer solo?" Rina's eyes lit up. "It’s so intense. You can hear the emotion in every note."
+
+"Yeah, it’s incredible." Emi reached for a plate of nigiri, her voice barely audible. "The way it builds up... it's like the whole scene comes alive."
+
+"Exactly." Rina smiled, her voice warm. "It’s not just music; it’s a story."
+
+Emi nodded, a small smile spreading across her face. "Yeah, I guess you're right."
+
+They sat in comfortable silence for a moment, both lost in their own thoughts, but the bond between them was palpable. Emi's hesitation had given way to a sense of ease, and Rina's confidence had shone a light on Emi's quiet passion.
+
+"You want to try some of the special rolls?" Rina asked, pointing to a plate of uni sushi.
+
+Emi looked at the plate, then back at Rina. "Sure, why not?"
+
+They picked up their plates, the sushi still fresh and flavorful. Rina’s laughter filled the air as she tried to balance her plate on her lap.
+
+"You’re a little shaky." Emi chuckled, a genuine sound of amusement.
+
+"I’m fine," Rina teased, her voice light. "Just new to sushi."
+
+Emi smiled, the tension in her shoulders melting away. "It’s good."
+
+Rina nodded, her eyes twinkling. "Yeah, it’s delicious."
+
+They continued to chat, their voices growing louder as they found their rhythm. Rina’s playful tone and Emi’s quiet intensity created a unique harmony, and the conversation flowed naturally.
+
+"I love the way you talk about music," Rina said, her voice full of admiration.
+
+Emi looked down at her plate, a blush creeping up her neck. "I... I just really enjoy it."
+
+"Yeah, it’s amazing." Rina’s eyes sparkled. "It’s like a language of its own."
+
+They shared a laugh, the laughter filling the small space between them. Emi felt a sense of belonging, a connection that was more profound than she had ever experienced.
+
+As they finished their sushi, Rina’s guitar case sat beside her. "I’m going to play a bit more outside. Want to come?"
+
+Emi hesitated for a moment, then nodded, her voice soft but firm. "Sure."
+
+They stepped outside, the neon lights of Den Den Town still glowing. Rina settled herself, ready to play, and Emi stood beside her, a newfound confidence in her steps.
+
+Rina strummed a few chords, the familiar melody filling the air. Emi’s headphones slipped back on, but this time, she didn’t need them. The music was all around her, and she was part of it.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

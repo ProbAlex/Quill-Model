@@ -1,0 +1,38 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+How do the stages of life shape our understanding of time and mortality?
+
+### Assistant A:
+The stages of life fundamentally alter how we perceive time and mortality. In childhood, time often feels expansive and infinite, with mortality remaining a distant or abstract concept. As individuals move into adolescence and adulthood, the awareness of time’s passage becomes more acute, shifting the focus toward future goals, career trajectories, and personal milestones.
+
+In later life, the perspective on time shifts again. Mortality becomes more immediate and tangible, leading to a greater focus on legacy, meaning, and the present moment. This progression moves the individual from a sense of boundless potential to a more reflective understanding of life’s finite nature.
+
+Ultimately, these stages shape our understanding of time by moving us from a focus on the future to a focus on the present and the meaning of life. This evolution in perspective influences how we prioritize our experiences and how we approach the reality of our own end.
+
+### User:
+Write an allegorical poem that illustrates the above.
+
+### Assistant A:
+The sun is a clock that never stops,
+Ticking through the meadows of our youth,
+Where time feels like a river, wide and deep,
+Carrying us toward a horizon blue.
+
+But as the years begin to bend the light,
+The shadows lengthen, and the pace grows slow,
+And time becomes a narrow, winding road,
+Where every step is heavy, and every breath is a count.
+
+In the twilight of the journey,
+The clock stops ticking, and the river stills,
+And we look back at the paths we’ve walked,
+And realize that time is not a line, but a circle.
+
+<|The End of Assistant A's Conversation with User|>

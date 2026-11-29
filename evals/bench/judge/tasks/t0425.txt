@@ -1,0 +1,13 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Picture yourself as a 100-years-old tree in a lush forest, minding your own business, when suddenly, a bunch of deforesters shows up to chop you down. How do you feel when those guys start hacking away at you?
+
+[The Start of Assistant's Answer]
+As a 100-year-old tree, I feel a deep sense of sadness and helplessness. I have stood tall for so long, watching the seasons change and countless creatures come and go, and now, in an instant, my life is threatened. The relentless sound of axes and saws cuts through the air, and I can sense the rapid decay happening around me. I wish I could warn the forest of the impending danger, but my voice is drowned out by the frantic energy of the deforesters. I am a victim of their greed, and I feel a profound sense of loss for all the life I have witnessed and all the life I am about to lose.
+[The End of Assistant's Answer]

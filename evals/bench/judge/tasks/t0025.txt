@@ -1,0 +1,121 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Carnival of Dangerous Intentions
+
+Coney Island, New York, July 1937.
+
+She stopped just before reaching the shooting gallery set up along the boardwalk. It was near dusk, and the carnival lights were buzzing on. **His locks**. The words flashed through her mind, again, like an intruder. Such an old-fashioned turn of phrase that kept surfacing, and something else -- dangerously compelling -- quickly suppressed, lest she question why she had returned here at all. This place where she had promised to meet the stranger -- the young man with the obsidian curls and even darker eyes. She didn't even know his name.
+
+Write a scene in a larger story inspired by this prompt. The scene should capture an atmosphere that blends romantic allure with an undercurrent of subtle danger or moral ambiguity. Think 50 shades, but with a more restrained classic sensibility. The scene is all about establishing tension. Write for the feminine perspective. Include roughly 50% dialogue, 20% internal monologue, and 30% exposition and scene setting. An old fortune teller's booth stands nearby, displaying cryptic palmistry charts. The tone should have some edge to it. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The lights of the carnival hummed with a restless energy, casting long, wavering shadows across the boardwalk. She paused near the fortune teller's booth, the air heavy with the scent of fried dough and ozone. Inside the booth, the glass was fogged, but the cryptic charts—spiraling lines and smoldering symbols—peered out, as if daring her to look too closely.
+
+“You look like you’re waiting for someone who isn’t coming,” a voice said softly, not from the booth but from the shadows just behind her.
+
+She didn’t turn. “I don’t know what you mean.”
+
+“You’re staring at the charts like they’re a map to something you’re afraid to walk down.”
+
+The young man’s obsidian curls tumbled over his forehead, and his eyes held a dark, almost predatory warmth. “You’re not the first to stand here,” he said. “You’re the one who’s been here before.”
+
+She felt her pulse quicken, a mix of attraction and dread. “Why would I return?”
+
+“Because some things don’t change, even when you try to forget them.”
+
+She gripped the edge of her coat. “I promised I’d meet you.”
+
+“And yet you’re standing still.”
+
+“I’m not sure I’m ready to move.”
+
+He stepped closer, his voice low and steady. “Neither am I.”
+
+The fortune teller’s booth flickered, the charts shifting as if alive. She thought of the stranger’s name—or the lack of one. That absence, that unnameability, was what made it dangerous. Not just the physical risk, but the psychological one.
+
+“You’re not just here for the thrill,” he said. “You’re here because something in you wants to be tested.”
+
+“Or punished.”
+
+“Or both.”
+
+The lights buzzed, the crowd thinned, and the world narrowed to the two of them. She felt the pull of the moment—the allure of danger wrapped in a velvet cloak.
+
+“I don’t know what I want,” she whispered.
+
+“That’s the point.”
+
+The scene hung in that charged silence, the air thick with unspoken desire and the weight of what might be unleashed if she let go.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

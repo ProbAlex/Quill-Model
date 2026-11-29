@@ -1,0 +1,548 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Sisyphus Gives Advice
+Write a comedic scene in the style of Terry Pratchett featuring Sisyphus, who has started an advice column while continuing his eternal boulder-pushing. Rather than being bitter about his punishment, Sisyphus has developed a comfortably zen emotional intelligence and wisdom from his centuries of repetitive labor. Not in the cliche ways you might expect -- he's actually very grounded, warm & connected with the everyday human plight. He dictates responses to "Crow," his feathered familiar who serves as both scribe and mail carrier.
+The piece should include Sisyphus thoughtfully answering several advice-seekers' letters about everyday problems (relationship troubles, work-life balance, dealing with difficult people, life purpose doubts) while periodically returning to his boulder-pushing duties. His advice should be surprisingly insightful and practical.
+The humor should emerge naturally from the messages he receives, from mundane to risque. Sisyphus should genuinely enjoy helping others, finding meaning in this new pursuit while maintaining his boulder routine. The humour should be *understated and not forced*. Contrary to expectation, almost none of his advice involves boulder rolling metaphors (though he does sneak *one* subtle in there), nor a treatise on stoicism. We are also going against the obvious fish-out-of-water trope; in fact, he's surprisingly a natural at this.  In all of this , it's important to *show, don't tell*.
+The format should be largely epistolary, with the occasional interjection for scene setting.
+A minor deity stops by to offer pointless criticism of Sisyphus’s new hobby. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Dear Sisyphus,
+
+I'm writing to ask for your advice. I've been in a relationship for three years, but lately I've been feeling like I'm just maintaining a habit rather than a connection. My partner seems happy, but I feel like I'm going through the motions. How do I reignite the spark without it becoming a chore?
+
+Sincerely,
+A Weary Soul
+
+Dear Crow,
+
+Tell the wearer that the chore is the chore. Don't try to force a spark that isn't there—just be honest about the boredom. If they're still in it, it's because they need the structure. If they're not, they need to leave. Stop trying to fix the feeling and start fixing the behavior.
+
+Now, back to the boulder.
+
+Dear Sisyphus,
+
+I work a job that makes me feel like I'm just a cog in a machine. I have no real purpose, and I'm starting to wonder if I'm just a ghost in a suit.
+
+Sincerely,
+A Lost Worker
+
+Dear Crow,
+
+Tell them that being a cog is fine as long as they're not a cog that's broken. Purpose isn't about being a hero; it's about being useful in the small ways. Stop asking what you're for and start asking what you're good at. That's the only real purpose that matters.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I have a coworker who is a total nightmare. She's always complaining, and it makes me want to scream. How do I deal with her?
+
+Sincerely,
+A Frustrated Colleague
+
+Dear Crow,
+
+Tell them that the nightmare is the nightmare. Don't try to change her or fix her—just acknowledge her existence and keep your distance. If she's a nightmare, she's a nightmare. Don't take it personally.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm drifting through life without a direction. I don't know what I want to do with my life, and it's making me anxious.
+
+Sincerely,
+A Lost Soul
+
+Dear Crow,
+
+Tell them that drifting is fine as long as they're not drifting into the void. Don't try to find a direction that isn't there—just be honest about the uncertainty. If they're still drifting, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I have a problem with my boss. He's always micromanaging me and making me feel like I'm not good enough. How do I handle him?
+
+Sincerely,
+A Frustrated Employee
+
+Dear Crow,
+
+Tell them that the boss is the boss. Don't try to change him or fix him—just acknowledge his existence and keep your distance. If he's a micromanager, he's a micromanager. Don't take it personally.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is heavy again. I need to push.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still trying, they're still alive. That's enough.
+
+The boulder is rolling. I need to keep pushing.
+
+Dear Sisyphus,
+
+I feel like I'm not good enough for the things I want. I'm not sure I'm capable of achieving my goals.
+
+Sincerely,
+A Self-Doubting Soul
+
+Dear Crow,
+
+Tell them that being good enough is a choice. Don't try to be perfect—just be honest about the struggle. If they're still
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

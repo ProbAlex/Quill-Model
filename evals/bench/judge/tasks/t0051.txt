@@ -1,0 +1,56 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+How many integers are in the solution of the inequality |x + 5| < 10
+
+[The Start of Reference Answer]
+To solve the inequality |x + 5| < 10, we can break it down into two separate inequalities:
+
+1) x + 5 < 10
+2) -(x + 5) < 10
+
+Now, let's solve each inequality:
+
+1) x + 5 < 10
+Subtract 5 from both sides:
+x < 5
+
+2) -(x + 5) < 10
+Distribute the negative sign:
+-x - 5 < 10
+Add 5 to both sides:
+-x < 15
+Multiply both sides by -1 (and remember to flip the inequality sign):
+x > -15
+
+Now, we can combine the two inequalities:
+-15 < x < 5
+
+To find the number of integers in this range, we can count them:
+-14, -13, -12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4
+
+There are 19 integers in the solution of the inequality |x + 5| < 10.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The inequality |x + 5| < 10 means:
+
+-10 < x + 5 < 10
+
+Subtract 5 from all parts:
+
+-15 < x < 5
+
+The integers satisfying this are:
+
+-14, -13, -12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4
+
+Count them: from -14 to 4 inclusive is 4 - (-14) + 1 = 19.
+
+**Answer: 19 integers**
+[The End of Assistant's Answer]

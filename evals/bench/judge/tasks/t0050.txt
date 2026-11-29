@@ -1,0 +1,111 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. Muffled television dialogue seeps through the neighbor’s wall. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I pace the hallway, my heels clicking against the tile. The TV through the wall is low—maybe a cooking show, a woman laughing, someone saying, "You can't taste the butter." It sounds like a joke. It sounds like a judgment.
+
+*They're going to think I'm too much.* That's the line. *They're going to see right through me.* I rehearse it—how I'll say I'm fine, how I'll look casual, how I won't reach for my phone, how I'll keep my voice level. But my voice won't stay level. It keeps tightening.
+
+*She'll ask why I'm so tense.* And then: *Because I'm not.* *Because you're being dramatic.* *Because you're always like this.* I hear it in her tone—flat, a little tired. I've built her a whole voice in my head, and it's not wrong enough to be real, but it's wrong enough to stick.
+
+The doorbell rings. I almost drop the glass.
+
+She comes in. Not the woman in my head—the real one. She looks like herself, softer around the edges, and she says, "Hey, I brought you something." She doesn't ask what's wrong. She doesn't look at me like I'm a problem to be managed. She just comes in and sits down.
+
+And for a second—just a second—the imagined version of her dissolves. The real one is warm. She says, "You seemed distant. I didn't want to make it weird." That's not a judgment. That's a person reaching toward me.
+
+But then my brain catches up.
+
+*She's being kind.* *She's being kind so I don't make a scene.* *She's being kind because she's already decided I'm unreliable.* The warmth becomes a performance. The reaching becomes a strategy. I feel the old pull—the urge to rehearse the confrontation, to build the case that I'm not what they think I am, to make the imagined version of her feel real enough to fight.
+
+I look at her and I want to say: *I know you're trying. I know it's not about me.* But I can't hold onto that. It slips.
+
+"You look like you're somewhere else," she says.
+
+And I hear it—not as care, but as evidence. *She's noticing. She's paying attention. She's going to ask me why.*
+
+The television through the wall laughs again. I almost laugh with it. But the sound is flat, and so am I.
+
+For a moment, I think I see it—the loop, the way I turn every kindness into a test, the way I build a villain out of someone who's actually trying. I almost interrupt it. I almost say, "That's not what you're doing."
+
+But the imagined version is stronger. It's more organized. It's more certain. The real one is messier, and I don't know how to hold it without collapsing into the version I've built.
+
+She reaches for my hand. I feel the warmth of it. And then I feel the question: *Is this real? Or is this just another performance I'm supposed to believe?*
+
+I don't answer. The television keeps talking through the wall, and I keep rehearsing, and I keep not interrupting.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

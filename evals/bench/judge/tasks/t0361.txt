@@ -1,0 +1,20 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+What is the central dogma of molecular biology? What processes are involved? Who named this?
+
+[The Start of Assistant's Answer]
+The central dogma of molecular biology describes the flow of genetic information within a biological system. It posits that information generally flows from DNA to RNA to protein, though exceptions exist, such as reverse transcription.
+
+The processes involved are:
+- **Replication**: DNA makes a copy of itself.
+- **Transcription**: DNA is used as a template to synthesize RNA.
+- **Translation**: RNA is used to synthesize proteins.
+
+The central dogma was named by Francis Crick in 1958.
+[The End of Assistant's Answer]

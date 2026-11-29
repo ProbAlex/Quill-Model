@@ -1,0 +1,19 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+In the field of quantum physics, what is superposition, and how does it relate to the phenomenon of quantum entanglement?
+
+[The Start of Assistant's Answer]
+Superposition is a fundamental concept in quantum physics that describes the ability of a quantum system to exist in multiple states simultaneously. In classical physics, an object can only be in one state at a time, such as being either up or down. However, in quantum mechanics, an object can be in a superposition of states, meaning it can be in both states at the same time.
+
+Superposition is a key concept in quantum entanglement, which is a phenomenon where two or more particles become correlated in such a way that the state of one particle cannot be described independently of the state of the other particle, even when they are separated by a large distance. In a superposition state, the particles are entangled, meaning that their states are correlated in a way that cannot be explained by classical physics.
+
+For example, consider two particles that are entangled in a superposition state. If one particle is measured to be in a particular state, the other particle will instantaneously collapse into the corresponding state, even if it is separated by a large distance. This phenomenon is known as "spooky action at a distance" and is a key feature of quantum entanglement.
+
+In summary, superposition is a fundamental concept in quantum physics that describes the ability of a quantum system to exist in multiple states simultaneously. Superposition is closely related to quantum entanglement, which is a phenomenon where two or more particles become correlated in such a way that their states cannot be described independently of each other.
+[The End of Assistant's Answer]

@@ -1,0 +1,32 @@
+[Analysis]
+
+The prompt asked for precise physical tracking, technical vocabulary that sets street styles against commercial choreography, and a clear decision point. The response delivers the clock and the basic conflict, but it does not deliver the physical clarity the prompt insisted on. There is no concrete choreography: "robotic arm movements, each one calculated to the millimeter" is the only description of the steps, and the narrator's body is described as "twist my torso" or "stumbling over the steps." Positions and spatial relationships are not tracked. The narrator is "in the back row, second from the left," and that position is never used again. The reader cannot tell where anyone stands or how bodies move through the room. No technical terms from either street or commercial dance appear, so the requested collision of styles is only asserted.
+
+The clock works as a device. It moves 6:47, 6:52, 6:58, 7:00, and the narrator's sense of time running out is clear. Kwon is given a few sharp lines ("You're trying too hard," "You need to understand the discipline"), but the exchanges repeat the same beat: stop, again, the narrator tries to balance, Kwon says no. The conflict is circular rather than escalating.
+
+Tell-don't-show is a major problem. Lines like "I'm the odd one out, a glitch in the system," "To succeed here, I have to abandon everything that makes me who I am," and "It's a dance of survival, a struggle for my identity" state the theme instead of dramatizing it. The narrator repeatedly writes "I'm not sure if I can do it" and "I have to find a way to be myself," which is cliched and flattens the decision point. The climax, the choice to conform or rebel, is never made on the page. The narrator "stands up" and says "The choice is mine," then the clock moves on, so the decision is deferred rather than enacted. The piece runs about 730 words against the 1000 requested. The prose is clean and readable with few errors, but it is generic, and the sentences often repeat the same structure. Its tone is serious and the darkness is earned in a basic way, though the ending does not resolve anything.
+
+[Scores]
+
+Adherence to Instructions: 6
+Believable Character Actions: 9
+Nuanced Characters: 8
+Consistent Voice/Tone of Writing: 10
+Imagery and Descriptive Quality: 6
+Elegant Prose: 7
+Emotionally Engaging: 9
+Emotionally Complex: 8
+Coherent: 9
+Meandering: 8
+Weak Dialogue: 8
+Tell-Don't-Show: 13
+Unsurprising or Uncreative: 14
+Amateurish: 13
+Purple Prose: 4
+Overwrought: 9
+Incongruent Ending Positivity: 6
+Unearned Transformations: 5
+Well-earned Lightness or Darkness: 9
+Sentences Flow Naturally: 9
+Overall Reader Engagement: 8
+Overall Impression: 6

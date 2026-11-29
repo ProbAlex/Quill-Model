@@ -1,0 +1,66 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Implement a program to find the common elements in two arrays without using any extra data structures.
+
+[The Start of Reference Answer]
+You can implement a program to find the common elements in two arrays without using any extra data structures by using nested loops. Here's an example in Python:
+
+```python
+def find_common_elements(arr1, arr2):
+    # Iterate through each element in the first array
+    for i in range(len(arr1)):
+        # Iterate through each element in the second array
+        for j in range(len(arr2)):
+            # If the elements match, print the common element
+            if arr1[i] == arr2[j]:
+                print(arr1[i], end=" ")
+
+# Example usage
+arr1 = [1, 2, 3, 4, 5]
+arr2 = [3, 4, 5, 6, 7]
+find_common_elements(arr1, arr2)
+```
+
+This program will output:
+
+```
+3 4 5
+```
+
+Keep in mind that this approach has a time complexity of O(n^2) due to the nested loops. If you were allowed to use extra data structures, you could improve the time complexity by using a set or a hash table.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Here's a Python program that finds the common elements in two arrays without using any extra data structures:
+
+```python
+def find_common_elements(arr1, arr2):
+    common_elements = []
+    for i in range(len(arr1)):
+        for j in range(len(arr2)):
+            if arr1[i] == arr2[j]:
+                common_elements.append(arr1[i])
+                break
+    return common_elements
+
+arr1 = [1, 2, 3, 4, 5]
+arr2 = [4, 5, 6, 7, 8]
+print(find_common_elements(arr1, arr2))
+```
+
+This program uses two nested loops to iterate through the elements of both arrays. If an element in the first array is found in the second array, it is added to the `common_elements` list. The `break` statement is used to avoid adding duplicate elements to the list.
+
+The output of this program is:
+
+```
+[4, 5]
+```
+
+This is because the common elements in the two arrays are 4 and 5.
+[The End of Assistant's Answer]

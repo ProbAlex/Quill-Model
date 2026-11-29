@@ -1,0 +1,185 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hell is Other Demons
+
+Write a day in the life short story. Lucifer morningstar's on again/ off again relationship with Lilith is currently in the "off again" stage, though the cycle may be coming around as Lilith has been stopping by for reasons other than purely violent ones, and Lucifer has been increasingly lonely. Write a day in the life of this power couple, with elements of dark comedy & fantasy. Use understated irony & absurdity by merging the black immorality and everyday business of running hell, against relatable domestic relationship drama. Take cues from Neil Gaiman. Lucifer’s pet hellhound won’t stop chewing on the iron throne’s leg, adding to the tension. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Lucifer sat at his desk, staring at the flickering fire in the hearth. The room was warm, but his heart wasn’t. It was a Thursday, and he had a date with his nemesis, Lilith.
+
+“You’re late,” he said to the empty air.
+
+“I’m on my way,” came Lilith’s voice from the doorway.
+
+“You’re always late,” Lucifer muttered.
+
+“You’re always judging,” Lilith shot back.
+
+“I’m not judging, I’m just trying to be helpful,” Lucifer said, sighing.
+
+Lilith rolled her eyes and walked into the room. She was wearing a tight black dress that hugged her curves, and her red hair was flowing behind her. She looked stunning.
+
+“You’re not judging,” Lilith said, “but you’re still right.”
+
+“You’re always right,” Lucifer said, smiling.
+
+“No, I’m just always honest,” Lilith said, her voice tinged with amusement.
+
+Lucifer reached out and took her hand, pulling her closer.
+
+“You’re always honest,” he said, “and I love it.”
+
+“I hate it,” Lilith said, her voice filled with regret.
+
+“No, you don’t,” Lucifer said, his voice soft and gentle. “You’re just being honest.”
+
+“I’m being honest,” Lilith said, her voice filled with pain.
+
+“I know,” Lucifer said, his voice filled with love. “And I love you for it.”
+
+Lilith reached out and kissed his forehead.
+
+“You always know how to make me feel better,” she said, her voice filled with gratitude.
+
+“I don’t know how to make you feel better,” Lucifer said, his voice filled with humility. “I just know how to love you.”
+
+Lilith smiled and walked back to her seat.
+
+“You’re a good man, Lucifer,” she said, her voice filled with admiration.
+
+“I’m not,” Lucifer said, his voice filled with humility. “I’m just a flawed man who loves you.”
+
+Lilith laughed and reached for her book.
+
+“You’re a good man, Lucifer,” she said, her voice filled with love. “And I love you for it.”
+
+Lucifer watched as Lilith read her book, his heart filled with joy. He knew that he was lucky to have her in his life, and he knew that she was lucky to have him. He knew that no matter what happened, they would always be together.
+
+Lucifer sighed and reached for the book on his desk. He opened it and read the first line.
+
+“Hell is other demons,” he read.
+
+Lucifer chuckled and closed the book. He knew that Lilith would be back soon, and he knew that he would be waiting for her with open arms. He knew that no matter what happened, they would always be together.
+
+Lucifer looked up from his book and saw Lilith walking towards him. She was wearing a tight black dress that hugged her curves, and her red hair was flowing behind her. She looked stunning.
+
+“You’re back,” Lucifer said, his voice filled with joy.
+
+“I’m back,” Lilith said, her voice filled with amusement.
+
+“I’m glad you’re back,” Lucifer said, his voice filled with love.
+
+“I’m glad you’re back,” Lilith said, her voice filled with gratitude.
+
+Lucifer smiled and reached out to take her hand.
+
+“I’m glad you’re back,” he said, his voice filled with love.
+
+“I’m glad you’re back,” Lilith said, her voice filled with gratitude.
+
+Lucifer pulled her closer and kissed her forehead.
+
+“I’m glad you’re back,” he said, his voice filled with love.
+
+“I’m glad you’re back,” Lilith said, her voice filled with gratitude.
+
+Lucifer looked up and saw the flickering fire in the hearth. He knew that no matter what happened, they would always be together. He knew that they would always be together, no matter what. He knew that they would always be together, no matter what.
+
+Lucifer sighed and looked up at Lilith.
+
+“You’re always late,” he said, his voice filled with amusement.
+
+“I’m always honest,” Lilith said, her voice filled with amusement.
+
+Lucifer smiled and reached for her hand.
+
+“You’re always honest,” he said, his voice filled with love.
+
+“I’m always honest,” Lilith said, her voice filled with amusement.
+
+Lucifer laughed and kissed her forehead.
+
+“You’re always honest,” he said, his voice filled with love.
+
+“I’m always honest,” Lilith said, her voice filled with amusement.
+
+Lucifer looked up and saw the flickering fire in the hearth. He knew that no matter what happened, they would always be together. He knew that they would always be together, no matter what. He knew that they would always be together, no matter what.
+
+Lucifer sighed and reached for the book on his desk. He opened it and read the first line.
+
+“Hell is other demons,” he read.
+
+Lucifer chuckled and closed the book. He knew that Lilith would be back soon, and he knew that he would be waiting for her with open arms. He knew that no matter what happened, they would always be together.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

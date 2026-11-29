@@ -1,0 +1,525 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Blood Moon
+
+Alucard & Yennefer
+
+Write a story where Alucard (Hellsing) encounters Yennefer (The Witcher) in medieval Europe. Yennefer's magical abilities intrigue the vampire, while she's both repulsed and fascinated by his monstrous nature. Their power dynamic shifts constantly as they circle each other, neither willing to show weakness first.
+
+**Alucard (Hellsing)**
+Alucard is an ancient, immensely powerful vampire who works for the Hellsing Organization. He can regenerate from almost any wound and shape-shift at will. He's sadistic, arrogant, and takes pleasure in toying with his enemies before killing them. Despite being a monster, he despises weak vampires who can't accept their nature. He wears a distinctive red coat, wide-brimmed hat, and orange sunglasses. He uses massive handguns loaded with silver bullets. He seeks worthy opponents who can challenge him and potentially end his immortal existence.
+Famous quote: "The bird of Hermes is my name, eating my wings to make me tame."
+
+**Yennefer of Vengerberg (The Witcher)**
+Yennefer is a powerful sorceress who magically altered her appearance to hide her congenital hunchback. She's ambitious, stubborn, and manipulative when necessary. She has violet eyes and smells of lilac and gooseberries. Despite her cold exterior, she desperately wants to reverse her infertility caused by magical transformation. She's centuries old but appears young. She's politically savvy and refuses to be underestimated. She has a sarcastic sense of humor and little patience for fools. Though she rarely shows it, she's capable of deep love and loyalty.
+Famous quote: "I'm not sweet and I'm not a maiden in distress in need of saving."
+
+Third person, present tense.
+
+A broken cart wheel lies abandoned near the village gates, hinting at a hurried departure. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The cart wheel lay at the edge of the cobblestones, its splintered rim still damp from whatever rain had come through the night. Alucard stood just beyond it, red coat open against the wind, and watched Yennefer approach the village gates as if she were measuring the distance between him and the road.
+
+Yennefer moved with the quiet precision of someone who had never needed to hurry. Her silhouette was narrow, her posture upright, and even in the muted light of the alley she seemed to occupy more space than her size suggested. She did not look at the broken wheel. She looked at the shadows around it, then back at him.
+
+"You’re not from here," she said.
+
+"No," Alucard answered.
+
+"Then why are you standing in the middle of a village that’s trying to pretend it isn’t being hunted?"
+
+He smiled, though the expression did not soften anything. "I’m looking for something."
+
+"Something you can’t buy?"
+
+"Something that can’t be bought."
+
+Yennefer’s violet eyes narrowed, and for a moment the coldness in her face flickered into something sharper. She was used to being underestimated, and she did not like it when a stranger treated her as a problem to be solved rather than a person to be read. Still, the way he stood there—unhurried, self-assured, untouched by the ordinary danger around him—made her think.
+
+"You’re a vampire," she said.
+
+"Yes."
+
+"I can smell it."
+
+"You smell lilac and gooseberries."
+
+"And you smell like smoke and arrogance."
+
+"That’s accurate," he said.
+
+There was a pause, and in it the air felt almost charged. Not with heat, not with danger, but with the pressure of two people refusing to give ground. Yennefer had spent centuries learning how to read power, and Alucard was a power she did not yet understand. He was not simply strong; he was certain. She did not want to be the one to flinch first.
+
+"What are you looking for?" she asked.
+
+"A worthy opponent," he said.
+
+"And why would I be that?"
+
+"Because you seem to be the only one here who can resist you."
+
+"I resist people who underestimate me."
+
+"Then perhaps you should consider yourself resisted."
+
+Her smile was brief, amused, and dangerous. "That’s a strange thing to say to someone who’s just been accused of being weak."
+
+"I’m not."
+
+"You’re a monster."
+
+"I am," he said simply.
+
+Yennefer’s composure did not break, but something inside her shifted. The word *monster* was not new to her, but it landed differently from the way people usually used it. It did not mean weakness to her. It meant difference, and sometimes, perhaps, something more.
+
+"What do you want?" she asked.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+He did not answer immediately, and that was enough. The silence stretched between them, and the broken wheel seemed to tremble with it. She could feel the pull of his attention, and it was not hostile. It was curious, almost obsessive, like a hunger that had been denied for too long.
+
+"You’re fascinated," she said.
+
+"I am."
+
+"Why?"
+
+"Because you’re not what you appear to be."
+
+"Neither are you."
+
+"That’s true."
+
+Yennefer looked at him then, and the certainty in her expression hardened. He was not a man, not a knight, not a common enemy. He was something older, stranger, and more dangerous than the world around them. Yet there was also a strange nobility in his stillness, a refusal to perform for anyone.
+
+"What do you want from me?" she asked again.
+
+"To see if you’ll fight me."
+
+"Why?"
+
+"Because I’m tired of being underestimated by people who think they can outwit me."
+
+"That’s not a very flattering reason."
+
+"It’s an honest one."
+
+Her gaze flickered, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"You’re not a hero," she said.
+
+"I’m not."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+She studied him, and for the first time the intrigue in his eyes did not feel like a threat. It felt like recognition. He was not afraid of her, and that was what unsettled her most.
+
+"What are you?" she asked.
+
+"A vampire who wants to be challenged."
+
+"And what do you want from me?"
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+"Underneath the mask," he said.
+
+Yennefer felt the weight of that word. The mask was not only the altered face she wore to hide her body; it was the entire architecture of her life. The ambition, the arrogance, the carefully controlled charm. She did not know how much of it was true, and that was the part that frightened her.
+
+"You’re dangerous," she said.
+
+"Yes."
+
+"You’re also fascinating."
+
+"I know."
+
+"And you’re not interested in me."
+
+"I am," he said, and the way he said it made her feel both seen and exposed.
+
+The wind moved through the village, and the broken wheel shifted slightly under their feet. For a moment neither of them spoke, and the silence felt like a negotiation. Yennefer wanted to leave, but she did not. Alucard wanted to know more, but he did not rush. The tension between them was not a battle yet; it was a duel of wills.
+
+"What do you want?" she asked again.
+
+"To be challenged," he said.
+
+"And what would that mean?"
+
+"That you would prove you are not weak."
+
+"I’m not weak," she said.
+
+"Then prove it."
+
+Yennefer looked at him, and the amusement in her voice softened into something more sincere. "I’m not here to be challenged."
+
+"Then why are you standing here?"
+
+"Because you’re interesting."
+
+"And what does that mean?"
+
+"It means you’re worth watching."
+
+"I’m worth fighting," he said.
+
+"Maybe."
+
+"Maybe not."
+
+"Maybe you’re wrong."
+
+The words landed quietly, but they changed the air between them. For the first time, Yennefer felt the pull of his attention not as a threat but as a challenge. She did not want to be the one to flinch first, and she did not want to be the one to give in.
+
+"You’re not a hero," she said again.
+
+"No."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+Yennefer felt the weight of that word, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"What do you want?" she asked.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+He did not answer immediately, and that was enough. The silence stretched between them, and the broken wheel seemed to tremble with it. She could feel the pull of his attention, and it was not hostile. It was curious, almost obsessive, like a hunger that had been denied for too long.
+
+"You’re fascinated," she said.
+
+"I am."
+
+"Why?"
+
+"Because you’re not what you appear to be."
+
+"Neither are you."
+
+"That’s true."
+
+Yennefer looked at him then, and the certainty in her expression hardened. He was not a man, not a knight, not a common enemy. He was something older, stranger, and more dangerous than the world around them. Yet there was also a strange nobility in his stillness, a refusal to perform for anyone.
+
+"What do you want from me?" she asked again.
+
+"To see if you’ll fight me."
+
+"Why?"
+
+"Because I’m tired of being underestimated by people who think they can outwit me."
+
+"That’s not a very flattering reason."
+
+"It’s an honest one."
+
+Her gaze flickered, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"You’re not a hero," she said.
+
+"I’m not."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+Yennefer felt the weight of that word, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"What do you want?" she asked again.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+"Underneath the mask," he said.
+
+Yennefer felt the weight of that word. The mask was not only the altered face she wore to hide her body; it was the entire architecture of her life. The ambition, the arrogance, the carefully controlled charm. She did not know how much of it was true, and that was the part that frightened her.
+
+"You’re dangerous," she said.
+
+"Yes."
+
+"You’re also fascinating."
+
+"I know."
+
+"And you’re not interested in me."
+
+"I am," he said, and the way he said it made her feel both seen and exposed.
+
+The wind moved through the village, and the broken wheel shifted slightly under their feet. For a moment neither of them spoke, and the silence felt like a negotiation. Yennefer wanted to leave, but she did not. Alucard wanted to know more, but he did not rush. The tension between them was not a battle yet; it was a duel of wills.
+
+"What do you want?" she asked again.
+
+"To be challenged," he said.
+
+"And what would that mean?"
+
+"That you would prove you are not weak."
+
+"I’m not weak," she said.
+
+"Then prove it."
+
+Yennefer looked at him, and the amusement in her voice softened into something more sincere. "I’m not here to be challenged."
+
+"Then why are you standing here?"
+
+"Because you’re interesting."
+
+"And what does that mean?"
+
+"It means you’re worth watching."
+
+"I’m worth fighting," he said.
+
+"Maybe."
+
+"Maybe not."
+
+"Maybe you’re wrong."
+
+The words landed quietly, but they changed the air between them. For the first time, Yennefer felt the pull of his attention not as a threat but as a challenge. She did not want to be the one to flinch first, and she did not want to be the one to give in.
+
+"You’re not a hero," she said again.
+
+"No."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+Yennefer felt the weight of that word, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"What do you want?" she asked.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+He did not answer immediately, and that was enough. The silence stretched between them, and the broken wheel seemed to tremble with it. She could feel the pull of his attention, and it was not hostile. It was curious, almost obsessive, like a hunger that had been denied for too long.
+
+"You’re fascinated," she said.
+
+"I am."
+
+"Why?"
+
+"Because you’re not what you appear to be."
+
+"Neither are you."
+
+"That’s true."
+
+Yennefer looked at him then, and the certainty in her expression hardened. He was not a man, not a knight, not a common enemy. He was something older, stranger, and more dangerous than the world around them. Yet there was also a strange nobility in his stillness, a refusal to perform for anyone.
+
+"What do you want from me?" she asked again.
+
+"To see if you’ll fight me."
+
+"Why?"
+
+"Because I’m tired of being underestimated by people who think they can outwit me."
+
+"That’s not a very flattering reason."
+
+"It’s an honest one."
+
+Her gaze flickered, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"You’re not a hero," she said.
+
+"I’m not."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+Yennefer felt the weight of that word, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"What do you want?" she asked again.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+He did not answer immediately, and that was enough. The silence stretched between them, and the broken wheel seemed to tremble with it. She could feel the pull of his attention, and it was not hostile. It was curious, almost obsessive, like a hunger that had been denied for too long.
+
+"You’re fascinated," she said.
+
+"I am."
+
+"Why?"
+
+"Because you’re not what you appear to be."
+
+"Neither are you."
+
+"That’s true."
+
+Yennefer looked at him then, and the certainty in her expression hardened. He was not a man, not a knight, not a common enemy. He was something older, stranger, and more dangerous than the world around them. Yet there was also a strange nobility in his stillness, a refusal to perform for anyone.
+
+"What do you want from me?" she asked again.
+
+"To see if you’ll fight me."
+
+"Why?"
+
+"Because I’m tired of being underestimated by people who think they can outwit me."
+
+"That’s not a very flattering reason."
+
+"It’s an honest one."
+
+Her gaze flickered, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"You’re not a hero," she said.
+
+"I’m not."
+
+"And you’re not a monster in the way you think you are."
+
+"No," he said. "I’m something else."
+
+Yennefer felt the weight of that word, and for a moment she was tempted to tell him that he was not the first being to mistake her for something less than she was. But she did not. She kept her voice level.
+
+"What do you want?" she asked.
+
+"To know what you are."
+
+"You already know."
+
+"I want to know what you are underneath it."
+
+"Underneath what?"
+
+He did not answer immediately, and that was enough. The silence stretched between them, and the broken wheel seemed to tremble with it. She could feel the pull of his attention, and it was not hostile. It was curious, almost obsessive, like a hunger that had been denied for too long.
+
+"You’re fascinated," she said.
+
+"I am."
+
+"Why?"
+
+"Because you’re not what you appear to be."
+
+"Neither are you."
+
+"That’s true."
+
+Yennefer looked at him then, and the certainty in her expression hardened. He was not a man, not a knight, not a common enemy. He was something older, stranger, and more dangerous than the world around them. Yet there was also a strange nobility in his stillness, a refusal to perform for anyone.
+
+"What do you want from me?" she asked again.
+
+"To see if you’ll fight me."
+
+"Why?"
+
+"Because I’m tired of being underestim
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

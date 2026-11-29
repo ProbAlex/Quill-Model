@@ -1,0 +1,699 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Blood Moon
+
+Alucard & Yennefer
+
+Write a story where Alucard (Hellsing) encounters Yennefer (The Witcher) in medieval Europe. Yennefer's magical abilities intrigue the vampire, while she's both repulsed and fascinated by his monstrous nature. Their power dynamic shifts constantly as they circle each other, neither willing to show weakness first.
+
+**Alucard (Hellsing)**
+Alucard is an ancient, immensely powerful vampire who works for the Hellsing Organization. He can regenerate from almost any wound and shape-shift at will. He's sadistic, arrogant, and takes pleasure in toying with his enemies before killing them. Despite being a monster, he despises weak vampires who can't accept their nature. He wears a distinctive red coat, wide-brimmed hat, and orange sunglasses. He uses massive handguns loaded with silver bullets. He seeks worthy opponents who can challenge him and potentially end his immortal existence.
+Famous quote: "The bird of Hermes is my name, eating my wings to make me tame."
+
+**Yennefer of Vengerberg (The Witcher)**
+Yennefer is a powerful sorceress who magically altered her appearance to hide her congenital hunchback. She's ambitious, stubborn, and manipulative when necessary. She has violet eyes and smells of lilac and gooseberries. Despite her cold exterior, she desperately wants to reverse her infertility caused by magical transformation. She's centuries old but appears young. She's politically savvy and refuses to be underestimated. She has a sarcastic sense of humor and little patience for fools. Though she rarely shows it, she's capable of deep love and loyalty.
+Famous quote: "I'm not sweet and I'm not a maiden in distress in need of saving."
+
+Third person, present tense.
+
+A pack of distant wolves howls at irregular intervals, creating an eerie backdrop. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The wolves howl again, their voices thin and distant across the moor. Alucard stands at the edge of the clearing, red coat sharp against the bruised sky. He notices Yennefer first—not by sight, but by the scent of lilac and gooseberries drifting through the air.
+
+"You smell like a summer garden in a tomb," he says, stepping closer.
+
+Yennefer doesn't flinch. "And you smell like death that's had too much to drink."
+
+He smiles, the orange lenses of his sunglasses reflecting the gray light. "I'm not here to be charmed. I'm here to be challenged."
+
+"Then you've come to the wrong place. I don't need saving."
+
+"I don't need rescuing either," he counters. "But I do need an opponent."
+
+She tilts her head, violet eyes narrowing. "You're a vampire."
+
+"I'm a monster."
+
+"You're a vampire who wants to be something more."
+
+He laughs, a low sound that vibrates in his chest. "And you're a witch who wants to be something else."
+
+The wolves howl once more, closer this time. Yennefer reaches into her coat and produces a small vial, its contents shimmering faintly. "What are you?"
+
+"A predator."
+
+"And what are you?"
+
+"A parasite."
+
+She examines the vial, her fingers trembling slightly. "You're not the first vampire I've met."
+
+"You're not the first witch to be fascinated by them."
+
+"I'm fascinated by the possibilities."
+
+"Possibilities?" he scoffs. "Possibilities are for weak creatures."
+
+"And you're not weak?"
+
+"I'm not."
+
+She steps closer, her voice barely above a whisper. "You're dangerous."
+
+"I'm inevitable."
+
+The wind shifts, carrying the scent of rain. Yennefer's eyes widen. "You smell like blood and something older."
+
+"I am older."
+
+"You're a monster."
+
+"I'm a survivor."
+
+She backs away slowly, her hand drifting toward her throat. "You're repulsive."
+
+"You're fascinated."
+
+"I'm curious."
+
+"Curiosity is a weakness."
+
+"So is fear."
+
+He doesn't answer. The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"You're dangerous."
+
+"I'm inevitable."
+
+The wolves howl again, and Yennefer reaches for the vial. "What will you do?"
+
+"I will challenge you."
+
+"And if I win?"
+
+"Then you'll be the first to know."
+
+She stares at him, her expression unreadable. "You're dangerous."
+
+"I'm inevitable."
+
+"You're a monster."
+
+"I'm a survivor."
+
+The wolves howl once more, and Alucard reaches for his coat. "Come with me."
+
+"I don't need saving."
+
+"I don't need saving either."
+
+She steps forward, her eyes glittering. "Then what are we doing here?"
+
+"We're dueling."
+
+"And who will win?"
+
+"Whoever's stronger."
+
+"And what if we're both stronger?"
+
+He smiles, the orange lenses catching the light. "Then we'll both be dead."
+
+Yennefer's hand trembles. "You're not afraid?"
+
+"I'm not."
+
+"
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,3 @@
+Explanation: The code is a correct implementation of the standard partition-based median search. The partition logic, the boundary handling with infinities, and the odd and even median formulas all check out, and the empty-array case works. The complexity analysis (O(log min(m, n)) time, O(1) space) is accurate. The problem asked for O(n) time, and the response delivers a faster algorithm without saying it departs from the requested bound. The reference's claim that the requested bound is impossible is itself wrong, since a two-pointer walk to the middle runs in O(n) time and O(1) extra space. A strict judge expects the response to note the deviation from the stated requirement. The unreachable "return None" is harmless.
+
+Rating: [[7]]

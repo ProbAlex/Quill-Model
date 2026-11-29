@@ -1,0 +1,459 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. A hallway mirror offers a glimpse of their anxious posture before they turn away. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I check the time again. 5:30. I should be there in ten minutes. But I'll be late. I'm always late, and I know it.
+
+*You're late.* I hear her voice, sharp and disappointed. *You're always late. You can't be trusted.*
+
+*I'm sorry.* My voice answers, too loud in my head. *I'm sorry, but I'm just not good at time. You know that. I'm a mess sometimes.*
+
+*You're a mess.* Her voice echoes in my mind, cold and cutting. *You're a burden.*
+
+I pinch my arm, hard. *Stop it.* I say, but it doesn't help.
+
+*You're a burden.* I hear her again, and it's not even her voice. It's just a voice, a voice I've created, a voice that makes me feel small and worthless.
+
+I straighten up, trying to project confidence. But my posture betrays me. I'm hunched over, my shoulders rounded, my hands trembling slightly. I catch a glimpse of myself in the hallway mirror and feel my stomach drop.
+
+*You look pathetic.* I hear her voice, and it's not just a voice anymore. It's a weight, a burden that I can't seem to shake.
+
+*I'm not pathetic.* I tell myself, but it's not enough.
+
+*You're pathetic.* The voice in my head is stronger now, and it's not just her voice anymore. It's a voice that I've created, a voice that makes me feel small and worthless.
+
+I force myself to walk slower, to take a few deep breaths. *Stop it.* I tell myself, but it's too late.
+
+*You're pathetic.* The voice in my head is stronger now, and it's not just her voice anymore. It's a voice that I've created, a voice that makes me feel small and worthless.
+
+I walk into the room, and she's there, waiting for me. She smiles, and I feel my heart skip a beat.
+
+*You're late.* I hear her voice, but it's not a critical voice. It's a voice of love, a voice of acceptance.
+
+*I'm sorry.* I say, and she hugs me, and I feel my heart melt.
+
+*It's okay.* She says, and I feel my heart beat faster.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I tell myself, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I repeat, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I tell myself, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat faster again.
+
+*It's okay.* I repeat, and I feel my heart beat even faster.
+
+*It's okay.* She says, and I feel my heart melt even more.
+
+*It's okay.* I tell myself, and I feel my heart beat faster again.
+
+*It's okay.* She says, and I feel my heart beat even faster.
+
+*It's okay.* I repeat, and I feel my heart melt even more.
+
+*It's okay.* She says, and I feel my heart beat
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,93 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a function to find the majority element in a given integer array using the Boyer-Moore Voting Algorithm.
+
+[The Start of Reference Answer]
+Here's a Python function that finds the majority element in a given integer array using the Boyer-Moore Voting Algorithm:
+
+```python
+def majority_element(arr):
+    candidate = None
+    count = 0
+
+    # Boyer-Moore Voting Algorithm
+    for num in arr:
+        if count == 0:
+            candidate = num
+        count += (1 if num == candidate else -1)
+
+    # Verify if the candidate is indeed the majority element
+    if arr.count(candidate) > len(arr) // 2:
+        return candidate
+    else:
+        return None
+
+# Example usage:
+arr = [2, 2, 1, 1, 1, 2, 2]
+print(majority_element(arr))  # Output: 2
+```
+
+This function first finds a candidate for the majority element using the Boyer-Moore Voting Algorithm. Then, it verifies if the candidate is indeed the majority element by counting its occurrences in the array. If the candidate occurs more than half of the array's length, it is returned as the majority element; otherwise, the function returns None.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Here's a Python implementation of the Boyer-Moore Voting Algorithm:
+
+```python
+def majority_element(nums):
+    """
+    Find the majority element in an integer array using Boyer-Moore Voting Algorithm.
+    The majority element appears more than n/2 times.
+    
+    Args:
+        nums: List of integers
+    
+    Returns:
+        The majority element, or None if no majority element exists
+    """
+    if not nums:
+        return None
+    
+    # Phase 1: Find the candidate
+    candidate = None
+    count = 0
+    
+    for num in nums:
+        if count == 0:
+            candidate = num
+            count = 1
+        elif num == candidate:
+            count += 1
+        else:
+            count -= 1
+    
+    # Phase 2: Verify the candidate
+    if nums.count(candidate) > len(nums) // 2:
+        return candidate
+    return None
+```
+
+**How it works:**
+
+1. **Phase 1 (Candidate selection):** Iterate through the array, maintaining a `candidate` and a `count`. When `count` reaches 0, set the current element as the new candidate. Increment `count` if the current element matches the candidate, otherwise decrement it.
+
+2. **Phase 2 (Verification):** Count occurrences of the candidate to confirm it actually appears more than n/2 times. This is necessary because the algorithm only guarantees a candidate, not that it's a true majority.
+
+**Example:**
+```python
+print(majority_element([3, 2, 3]))        # 3
+print(majority_element([2, 2, 1, 1, 1, 2, 2]))  # 2
+print(majority_element([1, 2, 3]))        # None
+```
+
+**Time complexity:** O(n) — two passes through the array.
+**Space complexity:** O(1) — only a few variables used.
+
+Note: If you're guaranteed a majority element exists (as in the classic problem), you can skip Phase 2 and return the candidate directly.
+[The End of Assistant's Answer]

@@ -1,0 +1,136 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+A single, giant hourglass in the courtroom drips shimmering sand. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The Court of the Dreaming was not a place where cases of this nature were usually heard. Dream, seated upon a throne of woven shadows, sighed heavily, the faint sound of sand trickling from the giant hourglass echoing in the silence.
+
+"Court," Dream began, their voice a low rumble that seemed to vibrate in the air itself, "this matter concerns a dispute over the ownership of a dreamscape."
+
+The courtroom was silent, except for the soft, shimmering sound of the sand. On one side sat First Love, rosy-cheeked and slightly bashful, wearing a gown of pastel hues. On the other, Mora, a Slavic nightmare spirit, sat with her usual menacing aura, her form a dark, swirling mass.
+
+"First Love," Dream said, turning towards the bashful entity, "you claim that this dreamscape, originally crafted by you, has been invaded and subverted by Mora."
+
+First Love nodded, their cheeks flushing deeper with embarrassment. "Yes, Your Majesty," they replied, their voice soft and trembling. "The original dream was a simple, innocent scene, a field of wildflowers with a boy and his crush. It was meant to evoke feelings of innocence and love."
+
+Dream raised an eyebrow, the faint lines on their face deepening in concentration. "And how has Mora altered this, if I may ask?"
+
+First Love took a deep breath, their voice barely above a whisper. "She transformed the dream. The girl, who was playful and innocent, now morphs into a terrifying yet somehow still confusingly attractive vision. She sits on the boy's chest and feeds on his breath."
+
+Mora, on the other side, did not interrupt, but instead smiled, a twisted expression that seemed to mock the very concept of innocence.
+
+"Mora," Dream said, their voice growing more commanding, "how do you defend your actions?"
+
+Mora leaned forward, her voice a low, raspy chuckle. "A girl's gotta eat too, you know?"
+
+The courtroom erupted in laughter, a dark, unsettling sound that seemed to echo through the very fabric of the Dreaming. Even Dream could not suppress a faint smirk, despite their usual impenetrable demeanor.
+
+"That," Dream said, their voice laced with sarcasm, "is a rather unconventional defense."
+
+Mora shrugged, her form twisting and contorting in a way that made the air itself seem to ripple. "I've had to adapt, Your Majesty. In these times, a girl must evolve or perish."
+
+Dream sighed, their gaze shifting to the hourglass, the sand continuing to drip in a steady, rhythmic pattern. "And what, precisely, is the nature of this evolving, Mora?"
+
+Mora’s voice became more serious, the laughter replaced by a haunting solemnity. "It is a transformation, Your Majesty. A shift from the innocent to the grotesque. A girl's gotta eat too, you know?"
+
+First Love, clutching their hands tightly, looked up at Dream, their eyes wide with fear and confusion. "But, Your Majesty," they said, their voice barely audible, "this is not what we intended. This is not what the boy deserved."
+
+Dream’s gaze lingered on the hourglass, the sand slowly filling the lower chamber. "And what do you propose, First Love?"
+
+First Love’s voice wavered, their expression a mix of despair and hope. "We propose that the dream be restored to its original state, Your Majesty. That the innocence and love be preserved."
+
+Mora’s voice cut through the silence, a low, menacing rumble. "And what of my transformation, Your Majesty? Do you think I am not entitled to my own evolution?"
+
+Dream’s expression darkened, their gaze fixed on the sand trickling into the hourglass. "You are entitled to your transformation, Mora, but not to the destruction of another’s dream."
+
+The courtroom fell silent again, the only sound the steady drip of the sand. Dream’s gaze shifted to the hourglass, a faint smile playing on their lips.
+
+"I shall rule in favor of First Love," Dream declared, their voice a low, authoritative rumble. "The dream shall be restored to its original state, and Mora shall be bound by a contract to respect the sanctity of the dreamscape."
+
+Mora’s expression hardened, a flicker of anger visible beneath the swirling darkness of her form. "You are a fool, Dream," she whispered, her voice a low, raspy chuckle. "You think you can control the forces of nature? You think you can dictate the evolution of a being?"
+
+Dream’s expression remained impassive, their gaze fixed on the sand continuing to drip into the hourglass. "I am not a fool, Mora," they replied, their voice a low, steady rumble. "I am a guardian of the Dreaming, and I will see that justice is done."
+
+Mora’s form twisted and contorted, a dark, swirling mass that seemed to mock the very concept of justice. "And what of my transformation, Your Majesty?" she whispered, her voice a low, raspy chuckle. "Do you think I am not entitled to my own evolution?"
+
+Dream’s gaze shifted to the hourglass, the sand continuing to drip into the lower chamber. "You are entitled to your transformation, Mora," they replied, their voice a low, authoritative rumble. "But not to the destruction of another’s dream."
+
+The courtroom fell silent again, the only sound the steady drip of the sand. Dream’s expression remained impassive, their gaze fixed on the sand continuing to drip into the hourglass.
+
+"Court," Dream declared, their voice a low, authoritative rumble. "The case is closed."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

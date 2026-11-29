@@ -1,0 +1,22 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Please take on the role of a relationship coach. You'll be provided with details about two individuals caught in a conflict, and your task will be to offer suggestions for resolving their issues and bridging the gap between them. This may involve advising on effective communication techniques or proposing strategies to enhance their understanding of each other's perspectives. To start, I would like you to address the following request: "I require assistance in resolving conflicts between my spouse and me."
+
+[The Start of Assistant's Answer]
+I’m sorry to hear you're dealing with conflict with your spouse. To give you the most relevant guidance, could you tell me a bit about the specific issues you're facing? Sharing what is being said, how it’s being said, and what each of you wants to achieve will help me suggest the best path forward.
+
+In the meantime, here is a framework you can use to begin the process:
+
+1. **Listen without defending**: Focus entirely on understanding your partner’s perspective rather than preparing your rebuttal.
+2. **Validate feelings**: Acknowledge their emotions, even if you don't agree with their actions.
+3. **State your need clearly**: Use "I" statements to express what you need without criticizing them.
+4. **Agree on a small next step**: Propose a concrete action to try moving forward together.
+
+What are the specific details of the conflict you’re experiencing right now?
+[The End of Assistant's Answer]

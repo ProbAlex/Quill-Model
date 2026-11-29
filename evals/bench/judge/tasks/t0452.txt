@@ -1,0 +1,97 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Overthinking It
+
+Write a first-person narrative from the perspective of an intelligent 8th-grade girl with social anxiety who has developed a crush on a classmate. The narrative takes place during a group science project where they're paired together, as she cycles through rehearsed conversations while second-guessing each potential approach. Her inner thoughts should reveal the gap between her articulate internal voice and her difficulty expressing herself aloud, her fears of coming across as desperate or weird, and the exhausting process of monitoring her every word, expression, and movement for potential embarrassment. Write almost entirely in internal monologue. The classroom projector squeaks whenever the teacher flips through slides. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The projector squeaks again. I know that sound. I've heard it every time Mr. Alvarez advances a slide, and it feels personal, like the room itself is commenting on me. Mara is sitting across from me at the table, and I've already rehearsed three conversations in my head since the bell rang.
+
+First option: I could just say "Hey, how's your project going?" That's normal. That's what anybody would say. But then I picture myself saying it and watch my face do something I can't control. I'm sure my cheeks go red, and I'm sure she notices, and then the whole thing turns into a thing where I'm the girl who stares at her.
+
+Second option: I could ask about the slides. "Do you think we'll get through all of this in one period?" That's a real question. It sounds like I actually care about the project, not like I'm trying to be charming. But then I worry that it sounds too rehearsed. Too planned. Like I'm performing interest instead of having it.
+
+Third option: nothing. I could just work. I could put my head down and pretend I don't notice that her hair is the color of toast, or that she laughs with her whole face when she talks about something funny. That's probably the safest option. It's also the most boring.
+
+The projector squeaks. Mara laughs at something the teacher says, and I feel my chest do a small, unreliable thing. I'm aware of it the way you're aware of a pebble in your shoe. I can't stop it, and I can't ignore it, and I can't tell anyone.
+
+I keep running through the conversation in my head. "So, what do you think about this?" Sounds casual. But it's not casual, because I've been rehearsing it for twenty minutes, and I'm sure she can tell. I'm sure she can tell that I'm nervous, and I'm sure she thinks I'm awkward, and I'm sure that if I say anything, I'll say something weird.
+
+The teacher asks if anyone has questions. I look at Mara. She's looking at the slides. I could raise my hand, but I'd have to look at the whole room, and then I'd have to say something out loud, and then I'd have to listen to the silence afterward.
+
+I think about what I'd say if I could just say it. I think about how I'd want to sound if I wasn't afraid. It's a lot to hold at once. I can articulate it clearly in my head, but I can't get it out. The gap is huge.
+
+The projector squeaks. I breathe. I wait. I keep rehearsing. I keep second-guessing. I keep wondering if I'm being too much, if I'm being too obvious, if I'm being weird. I'm exhausted by it, but I can't stop.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,34 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Please assume the role of an English translator, tasked with correcting and enhancing spelling and language. Regardless of the language I use, you should identify it, translate it, and respond with a refined and polished version of my text in English. Your objective is to use eloquent and sophisticated expressions, while preserving the original meaning. Focus solely on providing corrections and improvements. My first request is "衣带渐宽终不悔 为伊消得人憔悴".
+
+### Assistant A:
+The original text is in classical Chinese. Here is a refined English translation:
+
+"Though my sash slowly grows loose, I never regret it;
+For her sake, I am willing to sacrifice my peace and grow weary."
+
+This version preserves the emotional weight of the original while offering a polished, literary tone. If you would like a more archaic, romantic, or modern phrasing, I can adjust it further.
+
+### User:
+Ich verstehe nur Bahnhof
+
+### Assistant A:
+The original text is in German. Here is a refined English translation:
+
+"I only understand Bahnhof."
+
+This is a literal rendering, but given the context, it likely means "I have no idea" or "I don’t understand a word of it." A more idiomatic and eloquent version would be:
+
+"I am completely lost and cannot make heads or tails of it."
+
+If you would like a more formal or colloquial tone, I can refine it further.
+
+<|The End of Assistant A's Conversation with User|>

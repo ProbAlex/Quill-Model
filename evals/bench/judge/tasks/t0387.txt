@@ -1,0 +1,100 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a simple website in HTML. When a user clicks the button, it shows a random joke from a list of 4 jokes.
+
+[The Start of Reference Answer]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Joke Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        function showRandomJoke() {
+            const jokes = [
+                "Why don't scientists trust atoms? Because they make up everything!",
+                "Why did the chicken go to the seance? To get to the other side.",
+                "Why don't some couples go to the gym? Because some relationships don't work out.",
+                "Did you hear about the mathematician who's afraid of negative numbers? He'll stop at nothing to avoid them!"
+            ];
+
+            const randomIndex = Math.floor(Math.random() * jokes.length);
+            const randomJoke = jokes[randomIndex];
+            document.getElementById("jokeDisplay").innerHTML = randomJoke;
+        }
+    </script>
+</head>
+<body>
+    <h1>Random Joke Generator</h1>
+    <button onclick="showRandomJoke()">Show me a joke!</button>
+    <p id="jokeDisplay"></p>
+</body>
+</html>
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Here's a simple HTML website that shows a random joke from a list of 4 jokes when the user clicks the button:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Random Joke</title>
+	<style>
+		body {
+			font-family: Arial, sans-serif;
+			text-align: center;
+			margin-top: 100px;
+		}
+		button {
+			font-size: 20px;
+			padding: 10px 20px;
+			margin-top: 20px;
+		}
+		#joke {
+			font-size: 24px;
+			margin-top: 20px;
+		}
+	</style>
+</head>
+<body>
+	<h1>Random Joke</h1>
+	<button onclick="showJoke()">Show Joke</button>
+	<p id="joke"></p>
+	<script>
+		const jokes = [
+			"Why don't skeletons fight each other? They don't have the guts.",
+			"I told my wife she was drawing her eyebrows too high. She looked surprised.",
+			"I used to hate facial hair, but then it grew on me.",
+			"I'm reading a book about anti-gravity. It's impossible to put down."
+		];
+		function showJoke() {
+			const randomIndex = Math.floor(Math.random() * jokes.length);
+			const joke = jokes[randomIndex];
+			document.getElementById("joke").innerHTML = joke;
+		}
+	</script>
+</body>
+</html>
+```
+
+This website has a button that, when clicked, shows a random joke from the list of 4 jokes. The jokes are stored in an array called `jokes`, and the `showJoke()` function selects a random joke from the array and displays it in the `<p>` element with the id `joke`.
+[The End of Assistant's Answer]

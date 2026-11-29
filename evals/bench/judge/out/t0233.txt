@@ -1,0 +1,11 @@
+Comparison with the reference answer (focus on the second answer, "Express z-x in y"):
+
+The reference derives x = y = 2z from the first two equations, so z = y/2 and x = y. It then gives z - x = -y/2.
+
+The assistant's algebra is correct as far as it goes. From x + y = 4z it gets z = (x + y)/4, and then z - x = (y - 3x)/4. The expression is valid, but it is written in terms of x and y. The user asked for z - x in y alone, and the assistant does not reach that form. It also does not use the fact that the first answer established, that x = y = 2z. Using that fact would have given -y/2 directly.
+
+The "alternative" route, z = ±√(xy)/2, is again in x and y, so it does not meet the request either. The assistant also misses that the second equation forces x = y, which makes the first part of its own answer ("x = y = 2z") relevant here. The answer is therefore technically correct but does not answer the question that was asked, and it does not reach the reference result.
+
+Correction: z - x = -y/2 (equivalently, with x = y = 2z, z - x = z - 2z = -z = -y/2).
+
+Rating: [[2]]

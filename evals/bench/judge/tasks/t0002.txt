@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Describe five key principles in evaluating an argument in analytical writing.
+
+[The Start of Assistant's Answer]
+1. Clarity: The argument should be presented in a clear and understandable manner, with well-defined terms and concepts.
+
+2. Logic: The argument should be logically sound, with a clear and coherent structure that follows a logical progression.
+
+3. Evidence: The argument should be supported by credible and relevant evidence, such as facts, statistics, and expert opinions.
+
+4. Relevance: The argument should be relevant to the topic at hand, and should not stray into unrelated areas.
+
+5. Objectivity: The argument should be presented in an objective manner, without bias or personal opinion.
+[The End of Assistant's Answer]

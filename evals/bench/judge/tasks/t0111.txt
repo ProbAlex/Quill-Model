@@ -1,0 +1,295 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. A distant foghorn sounds three times in the harbor beyond the guild walls. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The door to the underhold groaned open, revealing a corridor that stretched into the darkness ahead of them. Aya, Katra, and Simeon stood at the threshold, their heartbeats racing as they prepared to confront the guild leader.
+
+"We'll have to be careful," Katra whispered, her eyes scanning the dimly lit hallway for any signs of danger. "The last time we were here, the leader was already incarcerated. This time, she's armed and surrounded by bodyguards."
+
+"We have to be cautious," Simeon agreed, his eyes flicking to the brass and steel decorations lining the walls. "But we can't let fear hold us back. This is our chance to claim the artifact and take control of the guild."
+
+Aya took a deep breath, her mind racing with the possibilities. She had spent years climbing the ranks of the guild, and now the time had come to make her move.
+
+"Let's go," she said, her voice steady and confident. "We'll take this fight on our own terms."
+
+The threesome stepped into the corridor, their footsteps echoing off the stone walls. The air felt heavy and oppressive, as if the darkness itself was watching them.
+
+A moment later, they reached a chamber filled with shadows. In the center of the room stood the guild leader, her face obscured by a mask and her bodyguards forming a wall of steel around her.
+
+"Aya," the leader said, her voice icy and cold. "You're in luck. I was just about to send for you."
+
+Aya's heart sank. The leader had known about her all along.
+
+"I'm not sure that's fair," Aya said, her voice trembling. "I was only working with the guild because I needed the money. I didn't know I was going to be used as a pawn in this game."
+
+"You're not a pawn," the leader replied, her eyes narrowing. "You're a hostage. You have value."
+
+Aya's mind raced. She had to think fast.
+
+"I don't understand," she said. "What do you want from me?"
+
+"You're the only one who knows about the artifact," the leader said. "I need you to lead us to it."
+
+Aya's stomach churned. She knew where the artifact was, but she didn't want to go back there. She had seen the horrors that lay beneath the guild's headquarters, and she didn't want to face them again.
+
+"I don't know what you're talking about," she said. "I have no idea where the artifact is."
+
+"You lie," the leader said, her voice hardening. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt her mask slipping, her face exposed to the light. She knew what was coming.
+
+"You're going to hang," the leader said. "You're going to hang like your mother."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be in this room."
+
+Aya felt the cold metal of a noose around her neck. She knew what was coming. The guild leader had betrayed her, and there was no way out.
+
+"Wait!" Aya cried out, her voice cracking. "I'm not just a pawn! I have value! I have skills!"
+
+"Your skills are worthless," the leader said, her voice cold and unforgiving. "You're a liar and a traitor. You're not fit to be
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

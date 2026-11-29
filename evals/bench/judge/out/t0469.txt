@@ -1,0 +1,7 @@
+Comparison with the reference answer:
+
+The reference and the assistant both set up x for the number who boarded at the terminal and reach the same equation. The assistant's steps match the reference exactly: x/2 after the first stop, x/2 + 4 after boarding, x/2 - 2 after the second stop's exits, x/2 + 6 after its boardings, and x/2 + 6 = 25. Solving gives x = 38.
+
+Checking the answer forward confirms it: 38 people board, 19 remain after half leave, 23 after 4 board, 17 after 6 leave, and 25 after 8 board. The assistant's answer is correct, and its layout (the stops listed with the change at each one) is easier to follow than the reference's inline arithmetic. No mistakes to correct.
+
+Rating: [[9]]

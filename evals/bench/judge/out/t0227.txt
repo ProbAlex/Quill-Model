@@ -1,0 +1,3 @@
+The code is a correct lowest common ancestor routine. The reference answer uses the same recursive idea, so the core technical content matches. The surrounding explanation is muddled, however. It says the highest common ancestor "is simply the lowest common ancestor," then describes the LCA as "the deepest" node on the path, which contradicts itself. It then claims that the LCA is "the node closest to the root," which reverses the definition: the LCA is the deepest shared ancestor. The point that "highest common ancestor" is not a standard term is fair, and asking for a definition is reasonable. The answer would have been stronger with a clear statement of what the code returns and a short example.
+
+Rating: [[5]]

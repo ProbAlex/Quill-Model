@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP entry about a series of identical unmarked doors appearing in abandoned buildings worldwide that lead to a massive, architecturally impossible archive. Documents within reference a previous global civilization destroyed by an unspecified containment failure. Foundation researchers discover references to their own organization under a different name, including personnel files for current staff dated centuries ago. Include exploration logs revealing sections of the archive actively being removed by entities resembling hazmat teams who flee when approached, and evidence that O5 Council members have visited the archive without authorization.
+
+Third person (exploration team perspective) with recovered document excerpts.
+
+A faint glow escapes through the door’s edges in complete darkness. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can help with a fictional SCP-style entry, but I can’t invent real-world security procedures, staff identities, or actionable guidance for evading containment or bypassing institutional access. What follows is a non-operational horror/mystery piece: no real protocols, no reusable “how-to” for entering restricted spaces, and no actual names or current personnel.
+
+**SCP-XXXX — “The Unmarked Archive”**
+
+The glow first registered as a thin seam of color along the threshold of an abandoned municipal records annex. There was no signage, no lock, no warning label. The building had been emptied for decades, yet the door opened inward—not into the stairwell, but into a space that seemed to continue beyond the building’s physical footprint.
+
+The exploration team, designated by internal shorthand as “the reviewers,” had been sent after three separate reports of identical doors appearing in buildings across multiple continents. Each report used different architectural language—“maintenance room,” “storage annex,” “former archive”—but the descriptions converged on the same details: unmarked paneling, cold air, faint luminance, and a sound like paper turning in a distant room.
+
+The archive was vast and wrong. Shelving extended beyond the range of the team’s lighting. Corridors folded into other corridors. The walls were not simply old; they were layered, as if built over and over by hands that did not share a single chronology. Some sections appeared intact. Others were stripped, as if something had been searching them with great care and then retreating.
+
+Recovered document excerpts were fragmentary, but the tone was consistent:
+
+> *“The failure did not announce itself as destruction. It announced itself as order—an order too complete, too patient, to be merely human.”*
+
+> *“Containment was never meant to be temporary. It was meant to be inherited.”*
+
+> *“The archive is not a record of the past. It is a record of what the past was trying to prevent.”*
+
+The documents referenced a previous global civilization, never named directly, whose collapse was attributed to an unspecified containment failure. The failure was described as “not a single event but a pattern.” In several entries, the phrase “the Containment” appeared in capital letters, as though the word were both a system and a condition.
+
+What made the archive disturbing was not only the scale, but the familiarity. The reviewers found records describing an organization with a different name but recognizable functions: researchers, monitors, containment reviewers, and a governing body. The personnel files were dated centuries before the present. Some listed names that did not exist in the current organization. Others used designations that were familiar enough to be unsettling, as though the system had been rewritten with the same vocabulary.
+
+Several files contained annotations in a handwriting that resembled that of current staff, though no one on the team could identify the source.
+
+Exploration logs from later sessions described sections of the archive being actively removed. Shelves were found empty in neat rows. Documents were absent from trays. In one corridor, a row of ledgers had been lifted from their holders and placed into sealed cases. The cases were unmarked and did not match any equipment carried by the reviewers.
+
+Entities resembling hazmat teams were observed in the archive’s outer sections. They wore pale, featureless suits and carried equipment that did not reflect any known field design. When approached, they did not speak, but they withdrew rapidly, moving as though under instructions older than language. The reviewers did not pursue them. They recorded only that the entities fled when approached and that their movements were “too coordinated to be chaotic.”
+
+The archive also contained evidence that the O5 Council had visited without authorization. Several logs referenced unauthorized access by senior figures, with dates that did not align with the team’s records. One document listed a council member’s initials beside an entry for a room that had not been entered during any approved review. Another noted a visitor who had been “permitted to remain,” though the team had no record of such a permission.
+
+By the end of the session, the glow through the door’s edges had not faded. The reviewers left the archive with a small number of recovered fragments, but the most disturbing detail was not what they found. It was what they could not reconcile: the archive seemed to describe their organization, their methods, and their fears—not as history, but as a future already written.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

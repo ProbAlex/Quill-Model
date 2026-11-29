@@ -1,0 +1,97 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Breaking Formation"**
+
+Write a first-person narrative from the perspective of a street dancer from a rough neighborhood who's won a scholarship to an elite K-pop training academy in Seoul. Desperately out of place culturally and technically, they struggle with a militaristically precise choreography that contradicts everything about their improvisational background. The punishing rehearsal takes place under a famous instructor known for breaking students to remake them, who sees potential in the narrator's raw talent but not their attitude.
+
+This scene MUST maintain complete physical coherence—each dance move, position shift, and spatial relationship must be tracked with precision throughout the studio. Paint an exceptionally vivid kinetic picture through descriptions that capture not just movement but the contrast between the narrator's fluid, expressive style and the mechanical precision demanded. Their internal monologue should reveal culture shock, class anxiety, and the threatening realization that success here might mean losing their authentic movement voice.
+
+Include technical terminology that highlights the collision of street and commercial styles, moments when muscle memory betrays them, and a crucial decision point about whether to conform or rebel. Physical clarity is essential—readers must be able to visualize exactly how bodies move through space, how rhythms align or clash, and how the protagonist's body struggles against unfamiliar discipline. The instructor occasionally snaps a hand fan shut to signal a pause in routine. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The studio smelled of vinyl and cold sweat. I stood at the back of the line, shoes already pinching my arches, watching the other trainees snap their arms into synchronized angles as if they'd been born in this concrete box. My body remembered the rhythm of the alley—the way I’d twisted my hips to follow the beat of the bass, the way my weight shifted fluidly with the crowd. Here, the floor was marked with white tape, a grid that demanded stillness, not flow.
+
+"Again," the instructor barked. She snapped her hand fan shut with a sharp crack, a sound that cut through the hum of the air conditioning. "You’re drifting. Your feet are flat."
+
+I tried to match the rhythm. The choreography demanded a rigid, robotic precision—arms extended at strict 45-degree angles, knees locked, movements punctuated by sharp, staccato stops. It felt like wearing a suit that didn’t fit. My muscles rebelled, remembering the loose, improvisational flow of the street, where the music was a conversation rather than a command.
+
+I adjusted my stance, shifting my weight to the balls of my feet, but my ankles felt stiff. The instructor moved closer, her gaze scanning my posture like a hawk. She saw the potential in my raw energy but not the discipline. "You’re too loose," she whispered, her voice dropping to a hiss. "You need to be a machine."
+
+I felt the tension in my shoulders spike. The contrast was visceral: the fluid, expressive movement I’d honed in the streets versus the mechanical, repetitive drills demanded here. My muscle memory betrayed me; I found myself reaching for a sway that wasn't allowed, my hips trying to turn freely instead of locking into the required pose.
+
+The instructor snapped her fan again, signaling a pause. The silence was heavy. I looked at the white tape on the floor, a boundary that felt both restrictive and liberating. To conform meant losing the voice that made me who I was; to rebel meant being discarded. I stood there, frozen, feeling the weight of the choice. My body was a battlefield between two worlds, and I had to decide which one would win.
+
+I took a breath, centering myself. I didn’t know what would happen next, but I felt the urge to keep moving, to find a way to exist in both spaces without losing myself. The instructor watched me, waiting for my answer, while I tried to feel the rhythm of the room without letting it swallow me whole.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

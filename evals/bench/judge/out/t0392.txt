@@ -1,0 +1,38 @@
+[Analysis]
+
+The piece follows the outline. The envoy is sent to a colony with tensions among subspecies, slips away from official functions, sees markets and ordinary people that contradict the briefings, is reprimanded by Command, and then faces the Minister of Science in a conversation that tests her. The stone streets with carved glyphs are mentioned at the start and end. The length is in range.
+
+The most serious problem is the species. The story fills the colony with Vulcans and a "Taurian." Vulcan is a named species from a well-known franchise, not an invented subspecies created by natural adaptation and lineage separation as the prompt describes. Naming them this way makes the piece read as fan fiction and undercuts the worldbuilding the prompt asked for. The subspecies are never described in their own terms. We learn only that one has "amber" skin and another a "silver sheen," which is cosmetic rather than the diverged adaptation the prompt asked for. The Le Guin style the prompt named is also absent. Le Guin would render the colony through its customs, language, and social logic, with an anthropologist's close attention. This piece summarizes instead, with a generic narrator and nothing that sounds like her voice.
+
+The market scene is the strongest part, because the envoy sees a family bartering with a merchant whose trade is "about social connections as it was about goods." But the scene is brief and generic. The social structures that "crumble" are asserted rather than shown. Nothing particular is seen, heard, or learned.
+
+Dialogue is stiff and repetitive. The envoy says "I believe" or "I am ready" in almost every line, and the Commander and Minister deliver expository lines that explain the plot ("You were sent to observe, not to wander"). The Minister twice "softens," and the reader is told that the envoy is "wise" and "has a knack for diplomacy" rather than seeing her outwit him. The prompt asked for a test of wits and will by a seasoned operator. In the text the Minister is agreeable and easily satisfied, so the conflict is never sharp. His political role is never shown, and he does not present an opposing view with force.
+
+Tell-don't-show is common: "my heart beating rapidly," "my confidence swelling," "a mix of relief and apprehension," "a mixture of awe and disillusionment." These name feelings where a physical or dramatic detail would work better. The closing paragraph returns to the glyphs in a tidy, optimistic way, with "a chance" and "determined" and the hopeful tone that the piece has not earned through any real reversal.
+
+The prose is clean and readable with few errors. The sentences are plain and the paragraphs are short. The piece is coherent and holds its frame. But it is generic, the characters are thin, and the central confrontation lacks the edge the prompt called for.
+
+[Scores]
+
+Adherence to Instructions: 11
+Believable Character Actions: 8
+Nuanced Characters: 6
+Consistent Voice/Tone of Writing: 9
+Imagery and Descriptive Quality: 8
+Elegant Prose: 8
+Emotionally Engaging: 7
+Emotionally Complex: 5
+Coherent: 14
+Meandering: 6
+Weak Dialogue: 15
+Tell-Don't-Show: 15
+Unsurprising or Uncreative: 15
+Amateurish: 14
+Purple Prose: 7
+Overwrought: 7
+Incongruent Ending Positivity: 13
+Unearned Transformations: 10
+Well-earned Lightness or Darkness: 7
+Sentences Flow Naturally: 12
+Overall Reader Engagement: 7
+Overall Impression: 7

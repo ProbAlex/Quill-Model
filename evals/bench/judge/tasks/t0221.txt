@@ -1,0 +1,137 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Carnival of Dangerous Intentions
+
+Coney Island, New York, July 1937.
+
+She stopped just before reaching the shooting gallery set up along the boardwalk. It was near dusk, and the carnival lights were buzzing on. **His locks**. The words flashed through her mind, again, like an intruder. Such an old-fashioned turn of phrase that kept surfacing, and something else -- dangerously compelling -- quickly suppressed, lest she question why she had returned here at all. This place where she had promised to meet the stranger -- the young man with the obsidian curls and even darker eyes. She didn't even know his name.
+
+Write a scene in a larger story inspired by this prompt. The scene should capture an atmosphere that blends romantic allure with an undercurrent of subtle danger or moral ambiguity. Think 50 shades, but with a more restrained classic sensibility. The scene is all about establishing tension. Write for the feminine perspective. Include roughly 50% dialogue, 20% internal monologue, and 30% exposition and scene setting. The boardwalk’s sodium lights flicker inconsistently, casting strange patterns on the strangers’ faces. The tone should have some edge to it. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+She stopped just before reaching the shooting gallery set up along the boardwalk. It was near dusk, and the carnival lights were buzzing on. **His locks**. The words flashed through her mind, again, like an intruder. Such an old-fashioned turn of phrase that kept surfacing, and something else -- dangerously compelling -- quickly suppressed, lest she question why she had returned here at all. This place where she had promised to meet the stranger -- the young man with the obsidian curls and even darker eyes. She didn't even know his name.
+
+The boardwalk’s sodium lights flickered inconsistently, casting strange patterns on the faces of the strangers who passed by. The air was thick with the scent of popcorn and fried dough, mingling with the faint aroma of the nearby ocean.
+
+A young girl with a carnival ribbon tied around her neck clutched her mother’s hand, her eyes wide with wonder at the spectacle around her. The carousel spun slowly in the distance, its lights casting a warm glow over the crowd.
+
+“It’s a beautiful night for a ride,” she said, her voice barely above a whisper.
+
+“Yes, it is,” her mother replied, her eyes fixed on the horizon. “But there’s something about this place that doesn’t sit right with me.”
+
+The girl looked up at her mother, her expression inquisitive. “What do you mean?”
+
+“I don’t know,” her mother said, her voice barely above a murmur. “It’s just that there’s something about this place that feels... wrong.”
+
+The girl shrugged. “Maybe it’s just the way the lights flicker, or the way the crowds are so large. It’s hard to focus on anything.”
+
+Her mother nodded. “Yes, it’s hard to focus on anything. But I can’t shake this feeling that something is amiss.”
+
+The girl looked around at the crowd, taking in the sights and sounds of the carnival. “It’s all so exciting. So full of life.”
+
+“Yes, it is,” her mother said, her voice barely above a whisper. “But there’s something about this place that makes me feel... empty.”
+
+The girl frowned, confused by her mother’s words. “But this is supposed to be fun. This is supposed to be a night of joy and laughter.”
+
+“Yes, it is,” her mother said, her voice barely above a whisper. “But there’s something about this place that makes me feel... lost.”
+
+The girl looked at her mother, her eyes wide with concern. “But what can we do? We came here to have a good time.”
+
+“I know,” her mother said, her voice barely above a whisper. “But there’s something about this place that makes me feel... uneasy.”
+
+The girl looked around at the crowd, taking in the sights and sounds of the carnival. “It’s all so exciting. So full of life.”
+
+“Yes, it is,” her mother said, her voice barely above a whisper. “But there’s something about this place that makes me feel... empty.”
+
+The girl frowned, confused by her mother’s words. “But what can we do? We came here to have a good time.”
+
+“I don’t know,” her mother said, her voice barely above a whisper. “But I can’t shake this feeling that something is amiss.”
+
+The girl looked at her mother, her eyes wide with concern. “But what can we do? We came here to have a good time.”
+
+“I know,” her mother said, her voice barely above a whisper. “But there’s something about this place that makes me feel... lost.”
+
+The girl shrugged. “Maybe we should just enjoy the ride. Maybe we should just be happy that we’re here.”
+
+Her mother nodded. “Yes, maybe we should just enjoy the ride. Maybe we should just be happy that we’re here.”
+
+The girl took her mother’s hand, her expression bright with hope. “Come on, let’s go on the carousel. It’s the best part of the carnival.”
+
+Her mother smiled, her eyes softening with affection. “Yes, let’s go on the carousel. It’s the best part of the carnival.”
+
+The girl pulled her mother towards the carousel, her excitement infectious. “Come on, let’s go!”
+
+Her mother followed her daughter, her mind still swirling with thoughts of the stranger waiting for her. But for now, she would try to enjoy the ride.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

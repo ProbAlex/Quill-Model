@@ -1,0 +1,136 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+The bailiff mispronounces witnesses’ names with an ominous booming voice. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The courtroom of the Dreaming was a vast, hushed chamber where the air seemed to ripple like water. Dream, the impassive arbiter, sat upon a throne that hummed with latent slumber. Beside him, the bailiff cleared his throat with a booming, slightly muffled thud.
+
+"All rise," the bailiff boomed, his voice vibrating like a distant thunderclap. "The Honorable Judge Dream... and his majesty... Mister... Mor-ah?"
+
+"Mora," the defendant corrected, her voice a low, vibrating purr. She sat in the defendant's box, her silhouette flickering with shadows that seemed to crawl off her skin. "The Slavic nightmare spirit."
+
+"The Slavic nightmare spirit," the bailiff repeated, his booming voice echoing the words with a slightly ominous solemnity. "And... First Love?"
+
+"First Love," the rosy-cheeked entity murmured from the witness stand, her cheeks flushing with a bashful, unnatural pink. She fidgeted with her robes, a gesture that seemed to be both nervous and proud.
+
+The case was brought forth by Max, the schoolboy, whose recurring dream had been invaded and subverted. "The original dream," Max testified, his voice trembling slightly, "featured me lying in a field of wildflowers with my crush. It culminated in a muddled almost-kiss and a pleasant confusion of emotions."
+
+"And how did Mora alter this?" Dream asked, his eyes narrowing.
+
+"She transformed the scene," Max continued, his voice growing more urgent. "When the girl playfully mounts me, she morphs into a terrifying yet somehow still confusingly attractive vision. She proceeds to sit on my chest and feed on my breath."
+
+"A girl's gotta eat too, you know?" Mora interjected, her voice a low, vibrating purr. "I am a nightmare spirit, after all. It is my nature to feed on the breath of sleepers."
+
+"And what is your defense?" Dream asked, his expression unreadable.
+
+"The practical argument," Mora replied, her voice growing louder. "A girl's gotta eat too, you know?"
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+"The defense," Dream said, his voice a low, vibrating purr. "The defense," he repeated, his expression unreadable. "The defense is... weak."
+
+"And the prosecution?" Mora asked, her voice growing louder.
+
+"The prosecution," Dream replied, his voice a low, vibrating purr. "The prosecution is... strong."
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+"The verdict," Dream said, his voice a low, vibrating purr. "The verdict is... guilty."
+
+The bailiff, with his booming, ominous voice, repeated the words with a slight emphasis. "The verdict is... guilty."
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+"The sentence," Dream said, his voice a low, vibrating purr. "The sentence is... a return to the original dream."
+
+The bailiff, with his booming, ominous voice, repeated the words with a slight emphasis. "The sentence is... a return to the original dream."
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+"The verdict," Dream said, his voice a low, vibrating purr. "The verdict is... guilty."
+
+The bailiff, with his booming, ominous voice, repeated the words with a slight emphasis. "The verdict is... guilty."
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+"The sentence," Dream said, his voice a low, vibrating purr. "The sentence is... a return to the original dream."
+
+The bailiff, with his booming, ominous voice, repeated the words with a slight emphasis. "The sentence is... a return to the original dream."
+
+The courtroom fell silent, the air seeming to hold its breath. Dream, the impassive arbiter, felt a sudden twinge of irritation. He was tempted to some mischief in the resolution of the case.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

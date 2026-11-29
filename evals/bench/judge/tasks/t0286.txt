@@ -1,0 +1,319 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+My Apocalypse Buddy
+
+Write a wry, dry short story of survival and adventure loosely in the style of Terry Pratchett, set in the post-technological collapse world. The story begins with the pair deliberating their predicament and intent for the day's mission, details the ways in which the mission inevitably goes sideways, and returns them to home base in multiple ways, worse for wear.
+
+[characters]
+- the animo-tronic stuffed koala, Chewy, from some long forgotten before time
+- midas, our hapless protagonist, who has a knack for finding himself in the worst kinds of trouble. The duo stumbles upon a cryptic graffiti message that hints at a hidden refuge in the wilds.
+
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Midas clutched the crumpled map in his hands, his eyes scanning the faded lines of streets and buildings. The map was a relic from a time when the world still had names, and Midas was starting to feel like a lost soul in a forgotten land.
+
+"So, Chewy," Midas said, his voice barely above a whisper. "Another day, another mission."
+
+The animo-tronic stuffed koala, Chewy, shifted slightly on Midas's shoulder. The koala's eyes, once bright and hopeful, now held a dull, weary glint.
+
+"I'm not sure we're going to make it," Chewy said, its voice a faint, mechanical hum.
+
+"We're going to make it," Midas replied, his voice firm. "We've come too far to give up now."
+
+Midas's eyes fell on the cryptic graffiti message that had led them to this point. It was a warning, a hint, a challenge. Whatever it was, they were going to answer it.
+
+"Alright, Chewy," Midas said. "Let's go find this refuge and see if we can make it to the other side of the wasteland."
+
+The duo set off, their footsteps echoing in the deserted streets. The sun beat down on them, and the heat was oppressive. Midas's clothes were filthy and torn, and his skin was cracked and sunburned.
+
+"We're going to make it," he repeated, his voice a faint whisper.
+
+Chewy's eyes flickered, and the koala's voice crackled. "I don't know if we can, Midas."
+
+"We're going to make it," Midas insisted. "We have to."
+
+As they made their way through the wasteland, Midas's eyes fell on a figure in the distance. It was a man, dressed in tattered clothes and carrying a rifle. The man was walking towards them, and Midas's heart sank.
+
+"Oh, no," Midas whispered. "Not another one of those bandits."
+
+The bandit stopped in front of them, and Midas's stomach clenched. The man's eyes were dark and menacing, and his rifle was trained on Midas.
+
+"What do you want?" Midas asked, his voice shaky.
+
+"I want to know where the refuge is," the bandit said. "I want to know where the survivors are."
+
+Midas's heart sank further. "You can't have that information."
+
+"I can," the bandit replied. "And you're going to tell me."
+
+Midas's hands shook as he tried to answer the bandit's question. Chewy's eyes flickered, and the koala's voice crackled.
+
+"We're going to make it," Chewy said.
+
+"We're going to make it," Midas repeated, his voice firm.
+
+The bandit's eyes narrowed, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Midas. "You're not going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We're going to make it," he repeated, his voice firm.
+
+The bandit's eyes narrowed further, and his rifle swung towards Chewy. "You're going to make it," the bandit said. "I'm going to shoot you."
+
+Midas's heart sank further. "No," he whispered. "No, not again."
+
+Chewy's eyes flickered, and the koala's voice crackled. "Midas," Chewy said. "We're going to make it."
+
+Midas's eyes widened, and his voice cracked. "We'
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

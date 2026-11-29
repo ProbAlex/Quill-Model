@@ -1,0 +1,30 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Each problem consists of three statements. Based on the first two statements, the third statement may be true, false, or uncertain.
+1. Oranges cost more than apples.
+2. Oranges cost less than bananas.
+3. Bananas cost more than apples and bananas cost more than orange.
+If the first two statements are true, then the third statement is
+
+[The Start of Reference Answer]
+true.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The third statement is **true**.
+
+From the first two statements:
+- Oranges > Apples
+- Bananas > Oranges
+
+Combining these gives:
+- Bananas > Oranges > Apples
+
+So bananas cost more than apples and more than oranges, which matches the third statement.
+[The End of Assistant's Answer]

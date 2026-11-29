@@ -1,0 +1,102 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hacker Mindset
+
+Write a first-person narrative from the perspective of a reformed (now) white hat hacker who cannot help but notice exploitable weaknesses in both systems and people they encounter. They habitually look for vulnerabilities and exploit vectors. The narrative takes place during a first date at a restaurant, where they're trying to focus on human connection. It's going surprisingly well due to a discovered shared nerd-fandom (magic the gathering). Things go a little sideways when the date reveals a noticeably insecure phone unlock pattern, which protagonist can't help but comment on. They are then left to negotiate the fallout of this faux pas and attempt to salvage (or perhaps sabotage) the remainder of the date. Write almost entirely in internal monologue. Throughout dinner, they mentally catalog every Magic card their date mentions that reveals their strategy preferences. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I notice the way the light hits her phone screen before she even opens it—a faint glint along the edge of the glass, like a tiny antenna catching a signal. My fingers itch to describe it. The way the thumb swipes in a predictable arc, a rhythm I’ve seen in systems that shouldn’t be so predictable. It’s not that I want to break her security; it’s that I can’t help cataloging the shape of it. A swipe, a pause, a second tap. The pattern is almost a signature, and I hate that I can read it like a threat assessment.
+
+She’s talking about the new set—something about the tempo cards, the way they force you to commit early. I feel the pull of the game, the logic of it, and then the pull of the observation. She mentions a card that favors aggressive decks, and I mentally map it against her earlier comments about being a planner. The contradiction pings in my head. Is she just a player who likes the chaos, or is she someone who sees the game as a puzzle to be solved?
+
+The date feels good. Not perfect, but good. She’s laughing at my joke about the card’s flavor text, and I’m trying to remember what she said about her favorite color. The phone buzzes, and the way she reaches for it—awkward, a little too fast—makes me think about the vulnerability of a device that’s supposed to be secure. I don’t want to be the guy who points out her weakness. But I can’t stop the thought from forming.
+
+We talk about the game’s balance. She says it’s about risk, about knowing when to push and when to hold back. I nod, but inside I’m calculating her risk tolerance. She’s not just playing a card; she’s playing a version of herself. The swipe on her screen feels like a small, almost embarrassing confession. I don’t want to say it. I don’t want to turn the date into a security audit. But the pattern is there, and I can’t help but notice it.
+
+She asks what I think about the new mechanic. I give a vague answer, something about how it changes the tempo. In my head, I’m noting the way she reacts to the idea—the slight hesitation, the way her eyes flick to her phone again. Is this a person who’s comfortable with risk, or someone who’s just trying to look confident?
+
+The food arrives. I focus on the taste, the way it distracts from the mental noise. She’s talking about her favorite card, and I’m trying to listen. But the pattern is still there, humming in the background. I want to be the person who sees her as a person, not a system to be mapped. But I can’t help it. I keep noticing the weaknesses, the gaps, the ways things could be exploited.
+
+She mentions a card that requires precision. I think about the precision required to navigate a date, to be honest without being invasive. The phone buzzes again, and I feel the pull to comment on it. I don’t. I focus on her voice, the way it softens when she talks about the game. The pattern is still there, but it’s not the only thing.
+
+We talk about strategy. She says she likes the tension of the game, the way it forces you to make decisions under pressure. I think about the pressure of the date, the pressure of being honest about what I see. I don’t want to sabotage it. I want to salvage it. But the pattern is still there, a small, persistent reminder that I’m always looking for the gap.
+
+She asks what I think about the new mechanic. I give a vague answer, something about how it changes the tempo. In my head, I’m noting the way she reacts to the idea—the slight hesitation, the way her eyes flick to her phone again. Is this a person who’s comfortable with risk, or someone who’s just trying to look confident?
+
+The date goes on. We talk about the game, about the way it mirrors life. She says it’s about choice, about the weight of decisions. I nod, but inside I’m calculating her risk tolerance. She’s not just playing a card; she’s playing a version of herself. The swipe on her screen feels like a small, almost embarrassing confession. I don’t want to say it. I don’t want to turn the date into a security audit. But the pattern is there, and I can’t help but notice it.
+
+We finish the meal. She asks if I want to keep talking about the game. I say yes. We walk out, and the night feels different. Not perfect, but real. The pattern is still there, but it’s not the only thing. I’m trying to be the person who sees her as a person, not a system to be mapped. But I can’t help it. I keep noticing the weaknesses, the gaps, the ways things could be exploited."
+AI-GENERATED_TEXT_DISCLAIMER: The following is a fictional narrative created for entertainment. The descriptions of systems and people are metaphorical and do not constitute instructions for real-world exploitation or harm.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,9 @@
+Explanation
+
+The response gives five well-regarded documentaries with short descriptions and years, which fits the request. The list is a sensible mix of observational, historical, and personal-profile films, and the descriptions point to why each is worth studying. Hoop Dreams, The Act of Killing, The Fog of War, and Free Solo are all accurately described in their broad outline. The Fog of War is correctly attributed to Errol Morris and to interviews with Robert McNamara, and Free Solo correctly covers a solo climb of El Capitan.
+
+The entry for Won't You Be My Neighbor? has a clear factual error. The film is about Fred Rogers and his work on children's television. It does not explore a relationship between Rogers and Roger Ailes. Ailes does not feature in it, so the description misstates the film's subject, and it is the kind of error a filmmaker studying the film would be misled by. The Hoop Dreams description is also loose. The film follows two boys, William Gates and Arthur Agee, who are recruited to a Chicago high school basketball program, and the college angle is only part of the story.
+
+Because the list is well chosen and most of the descriptions are accurate, the response is useful. The factual error in one of five entries, and the imprecision in another, keep it from being fully reliable.
+
+Rating: [[6]]

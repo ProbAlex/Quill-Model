@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Historical Fiction: Write a scene from a story set during the height of the Roman Empire, focusing on a slice of a day in the life of a gladiator. Do not write a combat scene. Use sensory details to capture the sights, sounds, and smells of ancient Rome. Explore the gladiator's thoughts and emotions. The story should also touch on the larger political and social issues of the time period. The piece should feel like a slice of a larger story. Include references to the gladiator's favorite Roman deity or mythological figure. First person, past tense, 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can write this, but I’ll keep the gladiator’s emotions and thoughts grounded without graphic violence or glorifying combat.
+
+The morning began before the sun cleared the smoke of the city. I woke in a narrow room above the training yard, where the floorboards creaked like old bones. Outside, Rome was already murmuring—street vendors calling prices, shutters slamming, the distant rattle of carts on cobblestone. I lay still and listened. Somewhere beyond the walls, the Senate was debating grain, taxes, and the emperor’s latest decree, but none of that reached me except as a faint tremor in the air.
+
+I was not a senator. I was not a wealthy patron. I was a man who had learned to read the city by its smells and sounds. Today it smelled of dust, olive oil, sweat, and roasting bread. In the distance, I heard the faint scent of incense from a temple, and the sound of bells—or maybe only the rhythm of the crowd outside the amphitheater gates. I thought of Jupiter, the sky-father, the god whose thunder could shake the world without warning. He did not care about my knees, my pride, or the way my shoulders ached after a long training session. But he gave me a kind of consolation: even the most powerful forces in Rome were not beyond change.
+
+I dressed slowly. The fabric of my tunic was rough against my skin, and the leather straps chafed where they crossed my shoulder. I remembered the first time I had seen the arena—the roar, the perfumed air, the way the crowd seemed to hold its breath as if every life there might decide the future of the city. That first day had made me feel small, but not defeated. Rome was a machine of spectacle and power, and gladiators were one of its most visible parts.
+
+Outside, the streets were crowded with people who moved with the urgency of those who believed they were important. Some carried baskets of fruit and grain. Others wore cloaks dyed in colors that announced wealth. I passed a group of freedmen arguing over a loan, and a woman balancing a child on her hip while hurrying toward the market. I wondered what they would remember of me. Probably nothing. I wondered whether the emperors and magistrates thought of us as entertainers, or as symbols of discipline, obedience, and spectacle.
+
+My thoughts returned to Juno, the queen of the gods, the figure I associated with order and protection. She was not the goddess of war in the way the crowds sometimes imagined, but she represented the force that held family, marriage, and community together. In a city where fortune could shift overnight, I needed something to anchor me. I thought of her when I imagined the life I might have had if I had never entered the arena. Maybe I could have become a craftsman. Maybe I could have kept a small workshop, or trained as a scribe, or lived quietly in a town outside the capital. Instead, I had become a public figure, a symbol of endurance, and a reminder that Rome’s power rested partly on the willingness of ordinary people to endure hardship in the name of spectacle and glory.
+
+By midday, the heat pressed down on the city. The air shimmered above the pavement, and the smell of dust rose with the heat. I sat near the edge of the training yard and watched the other men stretching, laughing, arguing, and muttering to themselves. Some looked proud. Others looked frightened. I recognized both. Pride was useful, because it helped me stand upright. Fear was useful, because it kept me honest.
+
+I thought about the political world beyond the arena. The empire was expanding, but it was also strained. Grain prices rose and fell. Soldiers returned from campaigns with stories that seemed impossible. Emperors needed the people to believe that the empire was stable, even when it was not. Gladiators helped that illusion. They were not just athletes; they were part of a larger theater of power. Their survival was tied to the appetite of the crowd, the whims of the rulers, and the constant need to entertain the city.
+
+I thought about the emperor’s name, the way it appeared on coins and in public speeches, and how that name could make ordinary people feel both protected and watched. I imagined a life in which I had never been reduced to a performance. I imagined a family, a home, a quiet trade, a future that was not defined by the crowd’s roar. Then I remembered that I had already survived too many versions of that future.
+
+At sunset, the light turned gold and the city softened. I heard music from a nearby street, and the sound of children laughing. I thought of the gods again—not as distant figures, but as reflections of what we needed to survive: hope, dignity, and a sense that our lives still meant something. I was not certain the empire would last, but I was certain that some people inside it were still trying to make their lives matter.
+
+As I walked back toward my room, I felt both exhausted and strangely clear. The day had not been simple, but it had been honest. Rome was loud, crowded, and cruel in its spectacle, yet it was also alive with ordinary people trying to find meaning in a world that often offered only illusion. I thought of the crowds, the gods, and the long chain of history that carried us forward, and I carried with me the quiet belief that survival, even in a hard life, could still be a form of resistance.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

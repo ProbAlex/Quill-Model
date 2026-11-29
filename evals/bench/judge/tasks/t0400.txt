@@ -1,0 +1,129 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Contemporary Romance / Drama: Stolen Moments in Roma. Write a series of interconnected short scenes and dialogues that span a single day in modern-day Rome, in narrative form. This will form the beginning of a larger story. Alessandra, a fiery, independent Roman woman who works as a motorcycle courier, nearly collides with Ben, a somewhat clumsy, overly polite British academic on sabbatical, who is engrossed in a guidebook near the Trevi Fountain. The initial encounter is a clash of cultures and personalities – Alessandra is all sharp wit and rapid-fire Italian, while Ben is flustered apologies and awkward attempts at speaking the language. However, as they sort out the near-miss, a spark of unexpected humor and connection emerges.
+
+Alessandra, it quickly becomes clear, is a whirlwind of energy and mischief. She's a self-admitted troublemaker with a secret penchant for kleptomania, a detail she doesn't explicitly reveal, but which manifests in subtle, daring acts throughout the day. She impulsively decides to take Ben on a wild, unsanctioned tour of Rome, dragging him in some specific instances far outside his comfort zone. Ben, despite his initial apprehension and inherent politeness, finds himself utterly captivated by Alessandra's unapologetic spirit and zest for life. He is drawn into her orbit, a willing participant in increasingly outlandish situations, a quiet rebellion brewing beneath his scholarly exterior.
+
+The narrative should primarily consist of short, vivid scenes and dialogue exchanges, revealing their contrasting personalities and backgrounds, and the growing, ambiguous tension between them. Ben is captivated by Alessandra's energy and the thrill of breaking free from his routine. There's a clear sense that Alessandra is toying with Ben, pushing his boundaries and enjoying his reactions, but her own feelings remain somewhat enigmatic. The day should be a rollercoaster of exhilarating, slightly dangerous, and humorous moments, leaving Ben completely disoriented but utterly smitten. Explore the underlying tension & chemistry between them, culminating in some payoff as they part ways (or not -- your choice). Include this detail: A sudden downpour forces them to take shelter under the awning of a gelato shop. Write in narrative prose, using immersive storytelling. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The morning sun filtered through the cobblestone streets of Rome, casting long shadows that danced like dancers on the marble avenues. Alessandra, a whirlwind of energy in a black leather jacket, navigated the bustling streets on her motorcycle, a courier's satchel strapped across her chest. Her sights were sharp, and her Italian tongue was sharper still, a whirlwind of rapid-fire words that flitted between laughter and defiance.
+
+Near the Trevi Fountain, Ben, a British academic on sabbatical, stood engrossed in a guidebook, his oxford shoes slightly out of place amid the cobblestone maze. His awkward attempts at Italian were met with a flurry of apologies and flustered laughter as Alessandra deftly avoided a collision, her motorcycle humming with a quiet confidence.
+
+"Mi scusi," Ben stammered, his face flushing. "I didn't see you."
+
+"No problem," Alessandra replied, a playful smirk playing on her lips. "But you could have looked up, you know."
+
+As they sorted out the near-miss, a spark of humor and unexpected connection emerged, a flicker of something that defied the initial clash of cultures.
+
+"You're lost, aren't you?" Alessandra asked, her eyes twinkling with curiosity.
+
+"A bit," Ben admitted, glancing at the guidebook in his hand. "I'm trying to find the..."
+
+"The Vatican?" Alessandra guessed, her tone light and teasing. "You're in the wrong neighborhood, my friend. But I can show you a better way."
+
+With a grin, she gestured towards her motorcycle, a challenge in her eyes. Ben, caught off guard but intrigued by the unexpected invitation, found himself drawn into her orbit, a willing participant in the wild tour that was about to begin.
+
+"You're a bit of a troublemaker, aren't you?" Ben said, a hint of amusement in his voice.
+
+"A bit," Alessandra admitted, her eyes sparkling with mischief. "But you're going to like it."
+
+They set off, Alessandra's motorcycle weaving through the streets, her confidence and charisma infecting every turn. Ben, initially apprehensive, found himself utterly captivated by her unapologetic spirit and zest for life.
+
+They stopped at a charming cafe, where Alessandra impulsively decided to take a detour. "Let's try something different," she said, her eyes twinkling with excitement.
+
+Ben, caught off guard but amused by her whimsy, followed her lead. Inside, Alessandra ordered a cappuccino, her cheeky grin as she did so. "You're going to love this," she said, a mischievous glint in her eyes.
+
+They chatted, Alessandra's rapid-fire Italian and Ben's awkward attempts at joining the conversation creating a delightful rhythm. As they talked, Ben couldn't help but notice the subtle, daring acts that Alessandra exhibited, a hint of her secret penchant for kleptomania that manifested in unexpected moments.
+
+A sudden downpour forced them to take shelter under the awning of a gelato shop. Alessandra, quick to adapt, pulled Ben under the shelter, her motorcycle providing a makeshift roof. They giggled as they watched the rain, their laughter echoing through the streets.
+
+"You're quite the adventure, aren't you?" Ben said, a hint of admiration in his voice.
+
+"A bit," Alessandra admitted, her eyes twinkling with mischief. "But you're going to love it."
+
+They continued their unsanctioned tour, Alessandra's energy and charisma infecting every moment. Ben, initially apprehensive, found himself utterly captivated by her unapologetic spirit and zest for life.
+
+As the day wore on, the tension and chemistry between them grew, a quiet rebellion brewing beneath Ben's scholarly exterior. Alessandra, toying with him, pushed his boundaries and enjoyed his reactions, her own feelings remaining somewhat enigmatic.
+
+They reached the Colosseum, Alessandra's motorcycle parked nearby. As they stood amidst the ancient ruins, Alessandra's eyes sparkled with mischief, a hint of something deeper beneath her playful facade.
+
+"You're quite the adventure, aren't you?" Ben said, a hint of admiration in his voice.
+
+"A bit," Alessandra admitted, her eyes twinkling with mischief. "But you're going to love it."
+
+As the day drew to a close, Alessandra and Ben parted ways, a quiet understanding between them. The day had been a rollercoaster of exhilarating, slightly dangerous, and humorous moments, leaving Ben completely disoriented but utterly smitten.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

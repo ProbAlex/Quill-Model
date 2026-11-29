@@ -1,0 +1,105 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Biopunk -- Polymerase Chain Reaction
+
+Write a chapter set in a near-future post-apocalyptic world where corporate genetic engineering was designed with built-in obsolescence—engineered DNA lasting only one generation to maximize profits before societal collapse. Follow a  biohacker working with salvaged equipment to splice viable food crops for their settlement using rapidly degrading genetic material. As world building / window dressing, include details about jury-rigged lab equipment, and the physical toll (and unexpected upsides) of using untested genetic modifications as medicine. The plot of this chapter is centred around a black market contract.
+
+A rudimentary solar panel rig flickers with unstable voltage in the lab. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The solar panel rig flickered with unstable voltage, casting long shadows across the cramped laboratory. In the dim light, I could make out the silhouettes of salvaged equipment, jury-rigged from whatever scraps we could find. The air was thick with the scent of chemicals and old metal, a reminder of the world we had lost and the one we were rebuilding.
+
+I wiped my hands on a rag and turned my attention to the task at hand. The salvaged DNA samples sat in a row of small vials, their contents a ticking time bomb. Engineered to last only one generation, they were the last remnants of a corporate genetic engineering program gone terribly wrong. But for our settlement, they were a lifeline.
+
+"Alright, let's get started," I said, my voice echoing off the metal walls. I pulled a pair of gloves from a box and donned them, my fingers deftly maneuvering the splicing tools. The equipment was rudimentary, a patchwork of repurposed components and improvised solutions. But it was all we had, and it had to be good enough.
+
+The first sample was a bit of a gamble. I had to hope that the rapid degradation of the genetic material wouldn't affect the viability of the food crops. I carefully transferred the DNA into the splicing machine, its needle-like probes piercing the sample with precision. The machine hummed to life, its lights casting an eerie glow over the workspace.
+
+"Come on," I whispered, my heart pounding in my chest. I had seen the results of similar experiments before, and they were not always promising. But I had to believe that this time would be different.
+
+The machine whirred and clunked, the process taking longer than it should have. I checked the voltage gauge again, my fingers itching to adjust it. The solar panel rig was unreliable, and a power surge could ruin the entire experiment. I held my breath, waiting for the machine to finish.
+
+Finally, the process was complete. I carefully extracted the spliced DNA sample, its vial filled with a pale, translucent liquid. I held it up to the light, my heart sinking as I saw that the material had indeed degraded. But I couldn't give up now. I had to try, even if it was just a shot in the dark.
+
+"Come on, come on," I whispered, my fingers trembling as I transferred the DNA into the test tubes. I had to hope that the rapid degradation wouldn't affect the viability of the food crops.
+
+The test tubes sat in a rack, their contents a mystery. I had to wait, to see if the crops would sprout and grow. The wait was agonizing, and I spent most of my time in the laboratory, checking the test tubes for any signs of life.
+
+Finally, a week later, I saw the first signs of life. The test tubes were filled with small green shoots, a testament to the resilience of the engineered DNA. It was a small victory, but it was a victory nonetheless.
+
+"Yes," I whispered, my voice breaking with emotion. "It's alive."
+
+But as I celebrated this small victory, I knew that there was still a long way to go. The black market contract that had brought us to this point was still unfulfilled, and the consequences of our actions were still unknown. But for now, I could rest easy, knowing that we had succeeded in splicing viable food crops for our settlement. It was a small victory, but it was a victory nonetheless.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

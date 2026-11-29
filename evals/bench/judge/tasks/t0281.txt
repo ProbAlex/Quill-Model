@@ -1,0 +1,303 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Contemporary Romance / Drama: Stolen Moments in Roma. Write a series of interconnected short scenes and dialogues that span a single day in modern-day Rome, in narrative form. This will form the beginning of a larger story. Alessandra, a fiery, independent Roman woman who works as a motorcycle courier, nearly collides with Ben, a somewhat clumsy, overly polite British academic on sabbatical, who is engrossed in a guidebook near the Trevi Fountain. The initial encounter is a clash of cultures and personalities – Alessandra is all sharp wit and rapid-fire Italian, while Ben is flustered apologies and awkward attempts at speaking the language. However, as they sort out the near-miss, a spark of unexpected humor and connection emerges.
+
+Alessandra, it quickly becomes clear, is a whirlwind of energy and mischief. She's a self-admitted troublemaker with a secret penchant for kleptomania, a detail she doesn't explicitly reveal, but which manifests in subtle, daring acts throughout the day. She impulsively decides to take Ben on a wild, unsanctioned tour of Rome, dragging him in some specific instances far outside his comfort zone. Ben, despite his initial apprehension and inherent politeness, finds himself utterly captivated by Alessandra's unapologetic spirit and zest for life. He is drawn into her orbit, a willing participant in increasingly outlandish situations, a quiet rebellion brewing beneath his scholarly exterior.
+
+The narrative should primarily consist of short, vivid scenes and dialogue exchanges, revealing their contrasting personalities and backgrounds, and the growing, ambiguous tension between them. Ben is captivated by Alessandra's energy and the thrill of breaking free from his routine. There's a clear sense that Alessandra is toying with Ben, pushing his boundaries and enjoying his reactions, but her own feelings remain somewhat enigmatic. The day should be a rollercoaster of exhilarating, slightly dangerous, and humorous moments, leaving Ben completely disoriented but utterly smitten. Explore the underlying tension & chemistry between them, culminating in some payoff as they part ways (or not -- your choice). Include this detail: Alessandra’s motorcycle sports a colorful scratch or dent from a previous, unnamed escapade. Write in narrative prose, using immersive storytelling. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Alessandra’s motorcycle, its sleek black frame marred by a vibrant splash of orange from a previous adventure, screeched to a halt, sending a plume of dust into the air. "Scusi, scusi!" Ben stammered, his fingers clutching a battered guidebook to his chest. "I'm so sorry, I didn't see you—"
+
+"No problem," Alessandra said, her voice as sharp as the sound of her engine idling. "You almost ran me over, though. That's a big deal."
+
+"I didn't—I was just looking at the Trevi Fountain, it's..."
+
+"Ah, the Trevi Fountain. It's beautiful, but it's not worth nearly getting killed." She hopped off her bike, a grin spreading across her face. "You want to see the real Rome, or just the tourist traps?"
+
+Ben glanced at the guidebook, then back at Alessandra. "I... I don't know."
+
+"Well, I'm going to show you the real Rome, whether you like it or not." She tossed him a helmet. "Get on."
+
+"Alessandra, I'm not really a motorcycle person—"
+
+"You're about to be." She kicked her bike into gear, and Ben, clutching the helmet, scrambled to keep up.
+
+They sped through the streets, Alessandra's voice booming over the engine noise. "This is where it gets interesting."
+
+"You mean..."
+
+"Yeah."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+They sat at a small table, Alessandra's hand resting on the table. Ben's hand instinctively moved towards hers, but he pulled back. "Alessandra, I don't think this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They sat in silence for a moment, the heat of the day pressing down on them. "You're... you're brave," Ben said.
+
+"I'm just... me," Alessandra said. "What about you? Are you just you?"
+
+Ben thought for a moment. "I think... I think I'm trying to be."
+
+"That's a start," Alessandra said, her hand reaching for his. "And now, let's go steal some more."
+
+They sped through the streets, Ben's heart racing. "Alessandra, I don't know if this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+They sat at a small table, Alessandra's hand resting on the table. Ben's hand instinctively moved towards hers, but he pulled back. "Alessandra, I don't think this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They sat in silence for a moment, the heat of the day pressing down on them. "You're... you're brave," Ben said.
+
+"I'm just... me," Alessandra said. "What about you? Are you just you?"
+
+Ben thought for a moment. "I think... I think I'm trying to be."
+
+"That's a start," Alessandra said, her hand reaching for his. "And now, let's go steal some more."
+
+They sped through the streets, Ben's heart racing. "Alessandra, I don't know if this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+They sat at a small table, Alessandra's hand resting on the table. Ben's hand instinctively moved towards hers, but he pulled back. "Alessandra, I don't think this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They sat in silence for a moment, the heat of the day pressing down on them. "You're... you're brave," Ben said.
+
+"I'm just... me," Alessandra said. "What about you? Are you just you?"
+
+Ben thought for a moment. "I think... I think I'm trying to be."
+
+"That's a start," Alessandra said, her hand reaching for his. "And now, let's go steal some more."
+
+They sped through the streets, Ben's heart racing. "Alessandra, I don't know if this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+They sat at a small table, Alessandra's hand resting on the table. Ben's hand instinctively moved towards hers, but he pulled back. "Alessandra, I don't think this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They sat in silence for a moment, the heat of the day pressing down on them. "You're... you're brave," Ben said.
+
+"I'm just... me," Alessandra said. "What about you? Are you just you?"
+
+Ben thought for a moment. "I think... I think I'm trying to be."
+
+"That's a start," Alessandra said, her hand reaching for his. "And now, let's go steal some more."
+
+They sped through the streets, Ben's heart racing. "Alessandra, I don't know if this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+They sat at a small table, Alessandra's hand resting on the table. Ben's hand instinctively moved towards hers, but he pulled back. "Alessandra, I don't think this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They sat in silence for a moment, the heat of the day pressing down on them. "You're... you're brave," Ben said.
+
+"I'm just... me," Alessandra said. "What about you? Are you just you?"
+
+Ben thought for a moment. "I think... I think I'm trying to be."
+
+"That's a start," Alessandra said, her hand reaching for his. "And now, let's go steal some more."
+
+They sped through the streets, Ben's heart racing. "Alessandra, I don't know if this is a good idea—"
+
+"It's not about whether it's a good idea," she said, her voice soft. "It's about whether it's fun."
+
+They stopped at a small, unmarked doorway. Alessandra yanked it open, and Ben gasped. Inside, a chaotic jumble of antique furniture, paintings, and trinkets greeted them. A middle-aged man with a mustache stood amidst the clutter, a grin on his face. "Ah," he said, "I was just about to leave."
+
+"No," Alessandra said, "you're not leaving." She grabbed a small, ornate box from a shelf. "This is mine."
+
+"But," the man protested, "I just bought this yesterday—"
+
+"You can have it back when I'm done." Alessandra slipped the box under her jacket. "Now, move."
+
+Ben, wide-eyed, followed Alessandra as she strode out the door. "Alessandra, that was... that was wrong."
+
+"It was a theft," she admitted, "but it was a small one." She winked at Ben. "And it was fun."
+
+They sped through the streets, Ben's heart racing. "You can't just steal things—"
+
+"I'm not stealing," Alessandra said, "I'm collecting." She pointed to a cafe across the street. "That's where we're going next."
+
+They arrived at the cafe, and Alessandra ordered a shot of espresso. Ben, still reeling from the theft, ordered a coffee. "I don't understand," he said. "You stole from a stranger, and now you're just ordering a coffee?"
+
+"It's not that simple," Alessandra said, her eyes sparkling. "I like to live a little."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

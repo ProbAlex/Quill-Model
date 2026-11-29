@@ -1,0 +1,3 @@
+The program is correct. The recursive fibonacci function uses the standard base cases (n <= 1 returns n) and the sum of the two prior calls, and main reads n, calls the function, and prints the result. It matches the reference's logic and output. The explanation accurately describes what the code does. Compared with the reference, it omits the compile-and-run instructions and the note that the recursion is exponential in time and that memoization or dynamic programming would be faster. Those are useful additions but not required by the question. The response is concise and complete for the task.
+
+Rating: [[8]]

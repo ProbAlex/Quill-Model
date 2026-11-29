@@ -1,0 +1,103 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Breaking Formation"**
+
+Write a first-person narrative from the perspective of a street dancer from a rough neighborhood who's won a scholarship to an elite K-pop training academy in Seoul. Desperately out of place culturally and technically, they struggle with a militaristically precise choreography that contradicts everything about their improvisational background. The punishing rehearsal takes place under a famous instructor known for breaking students to remake them, who sees potential in the narrator's raw talent but not their attitude.
+
+This scene MUST maintain complete physical coherence—each dance move, position shift, and spatial relationship must be tracked with precision throughout the studio. Paint an exceptionally vivid kinetic picture through descriptions that capture not just movement but the contrast between the narrator's fluid, expressive style and the mechanical precision demanded. Their internal monologue should reveal culture shock, class anxiety, and the threatening realization that success here might mean losing their authentic movement voice.
+
+Include technical terminology that highlights the collision of street and commercial styles, moments when muscle memory betrays them, and a crucial decision point about whether to conform or rebel. Physical clarity is essential—readers must be able to visualize exactly how bodies move through space, how rhythms align or clash, and how the protagonist's body struggles against unfamiliar discipline. Speakers in each corner blast synchronized music that's just a hair too loud. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The first thing that hits me is the sound. Not the music—the music is fine, a polished beat that loops with mechanical precision—but the bass. It's too loud, thumping in my skull like a drum I didn't ask to join. I stand in the corner of a studio that smells like industrial carpet cleaner and expensive air freshener, trying to breathe through my mouth. My shoes are wrong. They're white, leather-soled, designed to grip a clean floor, not the sticky, uneven concrete of my block. I adjust my stance, weight slightly forward, the way I've always done it when I'm ready to move, and immediately feel like I'm tripping over my own feet.
+
+"Again," says the instructor. He's not even looking at me. He's staring at a monitor mounted on the wall, watching a looped video of himself performing the exact same choreography I'm trying to replicate. His voice is flat, almost bored, but there's a tightness in his shoulders that tells me he's already decided I'm a problem. I step onto the marked rectangle of tape on the floor. The tape is bright yellow, and it outlines a grid of squares, each one a foot by foot. I'm supposed to move from one square to the next without hesitation, without swaying, without the kind of fluid, improvisational movement that comes naturally to me.
+
+The music starts. It's a four-count rhythm, sharp and staccato, and I follow it. My feet shuffle into the next square, my arms snap into a sharp angle, and my head tilts slightly to the left. It's not bad. It's not good. It's mechanical, and I know it. The instructor doesn't look up. He just taps a finger against his chin, and I know that's a bad sign.
+
+"Again," he says. I reset my feet. The tape under my shoes is slightly frayed at the edges, and I notice it for the first time. It's a small detail, but it matters. It means this studio isn't as new as it looks. It means the choreography isn't as perfect as it seems. I adjust my stance, weight slightly back, and try to find a rhythm that feels natural. The music starts again, and I follow the squares, my movements stiff and forced. I'm not dancing. I'm following a diagram.
+
+"Again," says the instructor. I step forward, trying to find a way to move that feels like me. I shift my weight to my left foot, and my right knee bends slightly. I push off, my arms swinging loosely, and for a moment, I'm back on my block, dancing in the middle of the street, the wind in my hair, the crowd watching. But the instructor's eyes are on me now, and I know that movement is wrong. I snap back into the grid, my arms locked in their sharp angle, my feet shuffling into the next square.
+
+"Again," he says. I step back, and the tape under my shoes feels suddenly like a prison. I look around the studio. The other students are already moving, their bodies moving in perfect sync, their movements fluid and effortless. They look like they belong here. I don't. I adjust my stance, weight slightly forward, and try to find a way to move that feels like me. The music starts again, and I follow the squares, my movements stiff and forced. I'm not dancing. I'm following a diagram.
+
+"Again," says the instructor. I step forward, trying to find a way to move that feels like me. I shift my weight to my left foot, and my right knee bends slightly. I push off, my arms swinging loosely, and for a moment, I'm back on my block, dancing in the middle of the street, the wind in my hair, the crowd watching. But the instructor's eyes are on me now, and I know that movement is wrong. I snap back into the grid, my arms locked in their sharp angle, my feet shuffling into the next square.
+
+"Again," he says. I step back, and the tape under my shoes feels suddenly like a prison. I look around the studio. The other students are already moving, their bodies moving in perfect sync, their movements fluid and effortless. They look like they belong here. I don't. I adjust my stance, weight slightly forward, and try to find a way to move that feels like me. The music starts again, and I follow the squares, my movements stiff and forced. I'm not dancing. I'm following a diagram.
+
+"Again," says the instructor. I step forward, trying to find a way to move that feels like me. I shift my weight to my left foot, and my right knee bends slightly. I push off, my arms swinging loosely, and for a moment, I'm back on my block, dancing in the middle of the street, the wind in my hair, the crowd watching. But the instructor's eyes are on me now, and I know that movement is wrong. I snap back into the grid, my arms locked in their sharp angle, my feet shuffling into the next square.
+
+"Again," he says. I step back, and the tape under my shoes feels suddenly like a prison. I look around the studio. The other students are already moving, their bodies moving in perfect sync, their movements fluid and effortless. They look like they belong here. I don't. I adjust my stance, weight slightly forward, and try to find a way to move that feels like me. The music starts again, and I follow the squares, my movements stiff and forced. I'm not dancing. I'm following a diagram.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

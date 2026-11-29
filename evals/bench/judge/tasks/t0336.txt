@@ -1,0 +1,24 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a persuasive email to convince your introverted friend, who dislikes public speaking, to volunteer as a guest speaker at a local event. Use compelling arguments and address potential objections. Please be concise.
+
+[The Start of Assistant's Answer]
+Subject: Join Us — Your Voice Matters
+
+Hi [Friend’s Name],
+
+I know speaking publicly feels intimidating, but your perspective could help the audience in a way only you can. Volunteering lets you share something personal, build confidence, and contribute to a cause you care about.
+
+If you worry about nerves, start small: practice once or twice, share your experience in your own words, and focus on the message, not the spotlight. You don’t need to be the loudest voice—just the most honest one.
+
+I’d love your help. Would you consider it?
+
+Best,  
+[Your Name]
+[The End of Assistant's Answer]

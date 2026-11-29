@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Explain what's base rate fallacy and list five specific examples of how politicians use it for campaigns.
+
+[The Start of Assistant's Answer]
+The base rate fallacy occurs when people ignore the overall statistical frequency of an event or outcome in favor of more vivid, specific details. In political campaigns, this often leads to misleading conclusions about risks, crime, or economic trends.
+
+Here are five specific examples of how politicians use this fallacy:
+
+1. **Crime statistics:** Highlighting a single, dramatic violent crime in a specific neighborhood to suggest that crime is rising, while ignoring the broader, declining national crime rate.
+2. **Economic recovery:** Focusing on a single local job loss or a specific industry downturn to argue that the economy is failing, rather than citing the overall national employment growth.
+3. **Immigration:** Emphasizing a few high-profile incidents involving undocumented immigrants to suggest that immigration is a major threat, while ignoring the broader statistical reality of immigration's impact on the economy and public safety.
+4. **Healthcare costs:** Pointing to one expensive medical procedure or a single insurance denial to argue that healthcare is unaffordable, rather than presenting the average cost of care across the population.
+5. **Environmental impact:** Citing a single local environmental disaster to argue that climate change is an immediate, localized crisis, while ignoring the broader, long-term global data trends.
+[The End of Assistant's Answer]

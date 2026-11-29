@@ -1,0 +1,50 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. You evaluation should focus on the assistant's answer to the second question. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Reference Answer|>
+
+### User:
+Each problem consists of three statements. Based on the first two statements, the third statement may be true, false, or uncertain.
+1. Oranges cost more than apples.
+2. Oranges cost less than bananas.
+3. Bananas cost more than apples and bananas cost more than orange.
+If the first two statements are true, then the third statement is
+
+### Reference answer:
+true.
+
+### User:
+If the third statement is true. Is the first statement true, false, or uncertain? Please explain.
+
+### Reference answer:
+If the third statement is true, then bananas cost more than apples and bananas cost more than oranges. This means that oranges could still cost more than apples, making the first statement true. However, it's also possible that oranges and apples have the same cost, which would make the first statement false. Therefore, based on the third statement alone, the first statement is uncertain.
+
+<|The End of Reference Answer|>
+
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Each problem consists of three statements. Based on the first two statements, the third statement may be true, false, or uncertain.
+1. Oranges cost more than apples.
+2. Oranges cost less than bananas.
+3. Bananas cost more than apples and bananas cost more than orange.
+If the first two statements are true, then the third statement is
+
+### Assistant A:
+The third statement is **true**.
+
+From the first two statements, we know that oranges cost more than apples and less than bananas. This means that bananas must cost more than oranges, and since oranges cost more than apples, bananas must also cost more than apples. Therefore, the third statement, which says that bananas cost more than both apples and oranges, is true.
+
+### User:
+If the third statement is true. Is the first statement true, false, or uncertain? Please explain.
+
+### Assistant A:
+If the third statement is true, then the first statement is **true**.
+
+The third statement says that bananas cost more than both apples and oranges. This means that bananas are the most expensive fruit of the three. Since the first statement says that oranges cost more than apples, and we know that bananas cost more than oranges, it follows that oranges must cost more than apples. Therefore, the first statement is true.
+
+<|The End of Assistant A's Conversation with User|>

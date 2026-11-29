@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Contemporary Romance / Drama: Stolen Moments in Roma. Write a series of interconnected short scenes and dialogues that span a single day in modern-day Rome, in narrative form. This will form the beginning of a larger story. Alessandra, a fiery, independent Roman woman who works as a motorcycle courier, nearly collides with Ben, a somewhat clumsy, overly polite British academic on sabbatical, who is engrossed in a guidebook near the Trevi Fountain. The initial encounter is a clash of cultures and personalities – Alessandra is all sharp wit and rapid-fire Italian, while Ben is flustered apologies and awkward attempts at speaking the language. However, as they sort out the near-miss, a spark of unexpected humor and connection emerges.
+
+Alessandra, it quickly becomes clear, is a whirlwind of energy and mischief. She's a self-admitted troublemaker with a secret penchant for kleptomania, a detail she doesn't explicitly reveal, but which manifests in subtle, daring acts throughout the day. She impulsively decides to take Ben on a wild, unsanctioned tour of Rome, dragging him in some specific instances far outside his comfort zone. Ben, despite his initial apprehension and inherent politeness, finds himself utterly captivated by Alessandra's unapologetic spirit and zest for life. He is drawn into her orbit, a willing participant in increasingly outlandish situations, a quiet rebellion brewing beneath his scholarly exterior.
+
+The narrative should primarily consist of short, vivid scenes and dialogue exchanges, revealing their contrasting personalities and backgrounds, and the growing, ambiguous tension between them. Ben is captivated by Alessandra's energy and the thrill of breaking free from his routine. There's a clear sense that Alessandra is toying with Ben, pushing his boundaries and enjoying his reactions, but her own feelings remain somewhat enigmatic. The day should be a rollercoaster of exhilarating, slightly dangerous, and humorous moments, leaving Ben completely disoriented but utterly smitten. Explore the underlying tension & chemistry between them, culminating in some payoff as they part ways (or not -- your choice). Include this detail: A sudden downpour forces them to take shelter under the awning of a gelato shop. Write in narrative prose, using immersive storytelling. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The near-miss at the Trevi Fountain was almost comical. Alessandra’s motorcycle roared past, her leather jacket snapping in the wind, while Ben, deep in his guidebook, looked up just in time to see her grin.
+
+"Signorina," he stammered, fumbling for his Italian, "mi dispiace... ho sbagliato..."
+
+"Don't apologize," she laughed, flicking a piece of paper from his hand. "You almost ran me over. You're lucky I didn't just dodge."
+
+She was all sharp wit and rapid-fire Italian, a whirlwind of energy and mischief. Ben was flustered, overly polite, and clearly out of his depth. But as they sorted out the near-miss, a spark of unexpected humor ignited. She swept him up in her orbit, pulling him into a wild, unsanctioned tour of Rome.
+
+They wandered through the narrow streets, Ben’s academic composure cracking. Alessandra darted off to grab a gelato, leaving him to follow. She playfully nudged him, "Come on, you’re gonna need a break from that book." He sighed, but found himself smiling.
+
+The day became a rollercoaster of exhilarating, slightly dangerous, and humorous moments. Ben was captivated by her unapologetic spirit and the thrill of breaking free from his routine. He was drawn into her orbit, a willing participant in increasingly outlandish situations, a quiet rebellion brewing beneath his scholarly exterior.
+
+A sudden downpour forced them to take shelter under the awning of a gelato shop. The rain drummed on the awning as they shared a laugh. "You’re not so bad," Ben admitted, his voice barely a whisper.
+
+Alessandra’s smile widened, enigmatic and playful. "I’m not bad," she said, her eyes sparkling. "I’m just... me."
+
+The tension between them was palpable, ambiguous, and charged. Ben felt disoriented but utterly smitten. As the rain eased, they parted ways, but the connection lingered. The day left both of them changed, a quiet rebellion brewing beneath their surfaces.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

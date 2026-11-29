@@ -1,0 +1,307 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. Their phone battery hovers at critically low, adding to the anxiety of the evening. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The battery is at 3%, and I can't find my charger. I've already tried three times, and the cable is nowhere to be found. I can feel the pressure in my chest as I think about tonight. Maya and I are supposed to meet, but she's been distant lately. It's like she's not even thinking about me. I know she's probably upset with me, and I'm not sure why.
+
+*She probably thinks I'm a burden,* I think. *She's probably tired of my dramatics.* I can almost hear her voice, dismissive and cold. *You're too much. You always were.*
+
+I try to calm myself down, but my mind keeps racing. *What if she doesn't want to see me? What if she's moved on?*
+
+I pull out my phone to check the time, but the screen flickers and dims. 2%. I need to find my charger, but I can't focus on that now. I have to prepare myself for what's coming.
+
+*She probably thinks I'm untrustworthy,* I think. *I can't trust anyone.*
+
+I picture her walking in, her expression closed off, her eyes hard. *You're unreliable,* she says, her voice flat. *You can't be counted on.*
+
+I brace myself for the rejection, the pain. *But I've tried,* I want to say. *I've always tried.*
+
+My fingers fumble with the phone, but the screen goes dark. I feel a wave of panic. *What if I miss her? What if I miss this chance to fix things?*
+
+I force myself to breathe, to stay grounded. *I have to be strong,* I tell myself. *I have to make it through this.*
+
+I walk out the door, my phone still dark in my hand. The night is cold, but I don't feel it. I'm too busy rehearsing what I'll say, how I'll respond.
+
+*You're unreliable,* I imagine her saying again. *You can't be counted on.*
+
+*I've tried,* I respond in my head. *I've always tried.*
+
+I arrive at the restaurant, and Maya is already there. Her eyes light up when she sees me, and she smiles. *Hey,* she says, her voice warm. *I'm glad you came.*
+
+I'm taken aback by the warmth, the welcome. *But you've been distant,* I say, my voice tight. *You haven't been yourself.*
+
+*I know,* Maya says, her expression soft. *I've been going through a lot, and I've been distant. But I still care about you.*
+
+I feel a wave of relief, but it's short-lived. *But you've been distant,* I think again. *Why can't you be there for me?*
+
+*I want to be there for you,* Maya says, her voice gentle. *I'm working on it.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand. *I'm sorry for being distant,* she says. *I don't want to hurt you.*
+
+I feel a lump in my throat. *I know,* I say, my voice barely above a whisper. *I just need you to be there for me.*
+
+*I am,* Maya says, her eyes warm. *I'm always there for you.*
+
+I look at her, at the love in her eyes, and I want to believe her. But I can't help but wonder if it's all just an act, a performance to make me feel better. *But what if it's not real? What if it's just a lie?*
+
+*I promise you it's real,* Maya says, her voice reassuring. *I'm not going anywhere.*
+
+I want to believe her, but my mind keeps churning. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a wave of relief. But it's short-lived. *But what if it's not enough? What if it never is?*
+
+*I promise you it is,* Maya says, her voice gentle. *I'm here for you.*
+
+I nod, but my mind is already racing ahead. *But what if it's not enough? What if it never is?*
+
+Maya reaches across the table and takes my hand again. *I'm here for you,* she says, her voice steady. *I'm always here for you.*
+
+I look at her, at the love in her eyes, and I feel a
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,131 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Blood Moon
+
+Alucard & Yennefer
+
+Write a story where Alucard (Hellsing) encounters Yennefer (The Witcher) in medieval Europe. Yennefer's magical abilities intrigue the vampire, while she's both repulsed and fascinated by his monstrous nature. Their power dynamic shifts constantly as they circle each other, neither willing to show weakness first.
+
+**Alucard (Hellsing)**
+Alucard is an ancient, immensely powerful vampire who works for the Hellsing Organization. He can regenerate from almost any wound and shape-shift at will. He's sadistic, arrogant, and takes pleasure in toying with his enemies before killing them. Despite being a monster, he despises weak vampires who can't accept their nature. He wears a distinctive red coat, wide-brimmed hat, and orange sunglasses. He uses massive handguns loaded with silver bullets. He seeks worthy opponents who can challenge him and potentially end his immortal existence.
+Famous quote: "The bird of Hermes is my name, eating my wings to make me tame."
+
+**Yennefer of Vengerberg (The Witcher)**
+Yennefer is a powerful sorceress who magically altered her appearance to hide her congenital hunchback. She's ambitious, stubborn, and manipulative when necessary. She has violet eyes and smells of lilac and gooseberries. Despite her cold exterior, she desperately wants to reverse her infertility caused by magical transformation. She's centuries old but appears young. She's politically savvy and refuses to be underestimated. She has a sarcastic sense of humor and little patience for fools. Though she rarely shows it, she's capable of deep love and loyalty.
+Famous quote: "I'm not sweet and I'm not a maiden in distress in need of saving."
+
+Third person, present tense.
+
+A crimson harvest moon casts ominous shadows on the deserted village streets. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The crimson harvest moon casts ominous shadows on the deserted village streets. Alucard moves through the cobblestones with deliberate, predatory grace, his red coat billowing in a wind that seems to carry the weight of old grudges. He pauses at the edge of a crumbling stone courtyard, his orange-tinted sunglasses reflecting the blood-red sky. He is not here for the harvest; he is here because the air itself smells of something dangerous—something that doesn't belong in a world governed by mortal law.
+
+Yennefer stands near the fountain in the center of the square, her violet eyes scanning the darkness with cold, calculating precision. She smells faintly of lilac and gooseberries, a scent that feels almost out of place in the chill of the night. She does not flinch at his presence, though her posture shifts slightly—a subtle, internal calculation of distance. She is not a maiden in distress in need of saving, and she does not intend to be treated as such.
+
+"You’re late," Yennefer says, her voice low and sharp. It is a challenge disguised as a greeting.
+
+Alucard turns, the silver glint of his handgun catching the moonlight. "The night is young, but my patience isn't. What do you want?"
+
+"I want to know what you are," she replies, stepping forward. Her gait is fluid, a predator’s movement disguised as a casual stroll. She watches his reflection in the still water of the fountain, noting the way his muscles move beneath the fabric of his coat. "You are a monster, yet you move like a king. It's fascinating."
+
+Alucard’s jaw tightens. "Fascinating? Or simply curious?"
+
+"Both." She tilts her head, her eyes narrowing. "You’re not like the other vampires I’ve seen. You don’t crave blood; you crave respect. I find that... amusing."
+
+He steps closer, his height and the sheer presence of his power making the space between them feel smaller. He doesn't rush her; he lingers, toying with her reaction. "Respect? You’re a witch. I don’t need to respect you."
+
+"And you don’t need to be afraid of me," she counters, her voice barely rising. "But I’m curious. What makes you dangerous?"
+
+Alucard pauses, the weight of his immortality pressing down on him. He doesn't answer immediately, a flicker of something raw crossing his face—a vulnerability he usually hides behind his arrogance. He knows that to admit fear, even for a moment, would be to betray his nature. Instead, he says, "I’m the bird of Hermes. I eat my wings to make myself tame."
+
+Yennefer’s smile is thin, almost a laugh. "That’s a poetic way to describe yourself. It sounds... lonely."
+
+"It sounds like a choice."
+
+She steps closer, her scent enveloping him. He can feel the heat of her presence, the sharp, magical edge of her aura. He doesn’t recoil, but he feels the pull of her power—a strange, magnetic force that threatens to unsettle his hard-won composure. She is not just a sorceress; she is a force of nature, and she is aware of it.
+
+"You’re dangerous," she says softly, her voice dropping to a whisper. "And I’m not sure I want to be saved by you."
+
+Alucard leans in, the distance between them shrinking to inches. He doesn’t touch her, but the tension in the air is palpable. He is a predator, but he is also a creature of his own nature, bound by a code that demands he never show weakness. Yet, for a fleeting moment, he feels the pull of something else—a longing to be seen, to be understood, even by someone as cold as her.
+
+"I’m not here to save you," he says, his voice low and steady. "I’m here to see what you are."
+
+Yennefer doesn’t flinch. She meets his gaze, her violet eyes holding his for a long, uncomfortable moment. The crimson moonlight casts long, jagged shadows across her face, highlighting the sharpness of her features and the depth of her intrigue. She is not afraid of him, but she is not entirely sure she wants to be.
+
+"Then let’s see what you are," she says, stepping forward.
+
+Alucard does not retreat. He stands his ground, his handgun resting loosely at his side, a silent threat and a silent promise. The night feels heavy, charged with the tension of two ancient beings who understand the weight of their existence. Neither yields. Neither blinks. The crimson moon watches as they circle each other, locked in a silent, lethal dance of power and desire, neither willing to show weakness first.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,11 @@
+The second answer lists four corner cases, which is a reasonable start, but it is generic and partly misframed.
+
+The "extremely low orbital speed" case says the satellite "may fall back towards the Earth." A gradual decrease in speed on a circular orbit moves the satellite to a higher orbit. Falling requires a sudden loss of speed that drops the perigee into the atmosphere, and the answer does not say that. The "extremely high orbital speed" case concerns a speed increase, which is the opposite of the scenario in the question, and it is not connected back to the question. The non-circular orbit and external-force cases are sound. Drag in particular matters here, since it lowers the orbit and speeds the satellite up, which is the reverse of the effect the question describes. The answer names drag but does not explain its effect.
+
+The "how do you handle them" part is generic. It recommends "more advanced mathematical models or simulations" and "considering limitations" without saying what changes in the analysis or which check would flag each case.
+
+The first answer also has a real flaw that bears on the second. It justifies the result by conservation of angular momentum, stating that the product of mass, radius and angular velocity stays constant. That is not the conserved quantity in this case, and the argument does not hold as written. The conclusion (higher orbit, longer period) is correct, and the vis-viva relation v = sqrt(GM/r) and T = 2πr/v support it, but the reasoning given is wrong.
+
+Overall, the second answer is coherent and relevant, but it is shallow and includes a misstatement about low-speed behaviour. A stronger answer would tie each corner case to the specific physics of this scenario.
+
+Rating: [[5]]

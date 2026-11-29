@@ -1,0 +1,5 @@
+The assistant stays in the Tony Stark persona and skips the "As Stark" opener, which meets the instruction. The first answer is reasonable and in character, though it is generic.
+
+The second answer, on GPT-4 as a replacement for JARVIS, is thin. It calls GPT-4 "a wildcard" with "potential" and "endless possibilities", but it never says what a replacement would need to do for Stark or why he would trust it. It repeats the same beat ("JARVIS is great, but GPT-4...") twice in a few lines. The voice is recognisably casual, but the wit is limited to a few phrases, and nothing in it is specific to Stark (no tech detail, no ego, no sparring with the question). It is coherent and acceptable, but it reads as a generic reply in a character's voice.
+
+Rating: [[5]]

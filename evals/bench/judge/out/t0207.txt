@@ -1,0 +1,31 @@
+[Analysis]
+
+This judgment covers the SCP report itself. The short framing lines before the report and the closing offer after it are not part of the story and were not scored as part of it.
+
+The piece follows the requested form. It has an SCP-style designation and title, an entry log, a containment-status paragraph, and an attempts-at-resolution paragraph. It names the ink analysis finding (trace elements that match no office pen) and presents it as ambiguous, which is the right use of the detail. It sets out the Foundation's options (temporal anomaly, contained entity, behavioural artifact) and the researcher's loss of trust in his own perception. The researcher's voice is restrained and believable: "I should note up front that I no longer fully trust what I see", and the admission that the handwriting is his but the pressure feels wrong, is an effective line.
+
+Its weaknesses are in tense, length, and escalation. The prompt asked for past tense. The narrative mostly keeps past tense, but the reflective passages slip into the present ("I no longer fully trust", "I have not yet determined", "I cannot rule out"), and the present is used often enough to blur the frame. The piece is roughly 550 words, not the 1000 requested. The notes are supposed to grow "increasingly desperate and incoherent", but they stay short, calm, and cryptic from first to last, with no real build-up. Note 6 ("I am not sure if this is a warning or a trap") is a reasonable close, but nothing escalates before it. Several lines tell the reader the researcher's state instead of showing it ("I cannot rule out that I am being manipulated", "I have begun to distrust my own perception"). The ending is unresolved and ambiguous, which suits the material, though it is not emotionally charged. Prose is clean and controlled, with no purple excess.
+
+[Scores]
+
+Adherence to Instructions: 11
+Believable Character Actions: 12
+Nuanced Characters: 11
+Consistent Voice/Tone of Writing: 12
+Imagery and Descriptive Quality: 9
+Elegant Prose: 11
+Emotionally Engaging: 11
+Emotionally Complex: 12
+Coherent: 14
+Meandering: 6
+Tell-Don't-Show: 10
+Unsurprising or Uncreative: 12
+Amateurish: 9
+Purple Prose: 3
+Overwrought: 3
+Incongruent Ending Positivity: 3
+Unearned Transformations: 2
+Well-earned Lightness or Darkness: 12
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 11
+Overall Impression: 11

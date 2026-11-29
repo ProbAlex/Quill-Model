@@ -1,0 +1,153 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Caribou Season at the Lodge
+Genre: Surreal Horror
+
+JT knew something wasn't right from the moment they'd pulled up to the lodge. It looked exactly as it had every autumn of his life—the cedar shingles silvered with age, the porch sagging gently under weight of winters past—but the air felt thicker, somehow, as if the woods had leaned in closer, waiting. He thought maybe he was just tired. Maybe it was nothing more than the long drive north, cramped in the back of the truck beside his older brother Mike -- and a stack of rifles wrapped in oily canvas. Still, the feeling lingered.
+
+The first caribou they found that season hadn't bolted. It had just watched, ears flicking lazily, waiting for the shot. JT had felt a crawling in his gut watching it die, noticing how it fell with a quiet dignity—as though it had wanted nothing more. Nobody else seemed to find it odd, or at least they didn't say so. JT kept his mouth shut. Always safer that way.
+
+Then there was the moment in the clearing. JT had fallen behind, fumbling with bootlaces stiff from the cold, and by the time he'd caught up with his father and brother, they'd already stopped. JT slowed instinctively, ducking behind a tangle of brush, staring out into the open space where a massive buck stood utterly still, chest rising and falling in slow, deep breaths. The animal looked…wrong, somehow. Maybe it was the eyes—dark and flat, calm in a way that made JT's neck prickle. Or maybe it was something deeper, something in the way the buck stood close enough for his father to reach out and touch it.
+
+JT watched as his father raised a trembling hand toward the animal's muzzle. His father's face had a strange expression, eyes too bright, lips parted slightly, like he was on the verge of whispering something—a secret, maybe. The rifle hung uselessly at his side, forgotten. Mike had the same dazed look in his eyes.  JT's breath stopped short, his mind suddenly shouting at him to look away, turn around, just run—but he couldn't move.
+
+And then, as suddenly as it had begun, it was over. The buck shivered, startled by something unseen, and disappeared into the brush without so much as a sound. The two of them looked around, confused, seemingly surprised to find themselves where they stood. JT stayed hidden, breathing shallowly, fear mingling with a confused sense of shame. His father had failed to take the shot. To even think about mentioning what he'd seen would have felt like betrayal—or something worse.
+
+JT waited until the others moved on before stepping out from cover. He stared into the empty clearing for a long, uneasy moment, wondering if anything had really happened at all, or if he was losing his grip. Maybe the woods were finally getting into his head.
+
+Writing Instructions:
+Continue with the next chapter of the story, maintaining a style reminiscent of Stephen King—grounded realism blended seamlessly with unsettling surrealism. The atmosphere should convey subtle dread, isolation, and psychological ambiguity. JT's perspective is crucial, yet he is an unreliable narrator, caught in uncertainty about what he's perceiving. Include a mention of an abandoned hunting cabin, rumored to be inhabited by an unknown presence. Establish an undertone of creeping dread, establishing the isolation of JT's perspective, which he largely keeps to himself. Incorporate some dialogue. Build tension towards a payoff. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The next morning, the lodge felt wrong in a way JT couldn't quite name. The air smelled of woodsmoke and something older beneath it—damp earth, perhaps, or a coldness that wasn't quite weather. He lay in his bunk, listening to the tick of the radiator, and tried to recall the clearing. The buck's eyes, flat and dark. The way his father had reached out, not with a rifle but with his hand.
+
+Downstairs, the men were already at the table, rifles laid out like surgical instruments. JT poured coffee and sat across from Mike without speaking.
+
+"You're quiet," Mike said.
+
+"Just tired."
+
+"You look like you're about to be sick."
+
+JT didn't answer. He watched his brother's hands—steady, calloused, familiar—and thought about how easily they could be used for violence. Or something else.
+
+"Did you hear what Dad said last night?" Mike asked.
+
+"What did he say?"
+
+"Something about the cabin." Mike glanced up. "He said it's not really a cabin anymore."
+
+JT froze. "What do you mean?"
+
+"I don't know. He said the place has been there forever, and nobody's ever been able to stay there. Not really."
+
+JT looked at his brother. "What does that mean?"
+
+"I don't know." Mike shrugged. "He said the woods have been getting closer."
+
+The word hung in the air between them, thick and unsettling. JT felt a chill run through him, not from the cold but from something deeper—a sense of dread that had been building for days.
+
+"Do you think we should go see it?" Mike asked.
+
+"What?"
+
+"The cabin. Dad mentioned it."
+
+JT shook his head. "I don't want to go there."
+
+"You don't have to."
+
+"I know."
+
+But the thought wouldn't leave him. He remembered the buck in the clearing, the way it had watched them with that flat, calm gaze. He remembered his father's strange expression, the way he'd reached out with his hand. Something had happened, and JT wasn't sure what it was—or if it had really happened at all.
+
+Later that afternoon, JT found himself alone in the woods, walking deeper into the trees. The path was narrow, overgrown, and the silence was heavy. He thought about the cabin, about what it might be, and about what his father had seen.
+
+He stopped, listening.
+
+Something rustled in the underbrush. Not a deer. Not a bird. Something heavier, slower, almost deliberate.
+
+JT froze, his breath catching in his throat. He looked around, but there was nothing to see—just trees, dark and dense, pressing in on all sides.
+
+"Hello?" he called softly.
+
+The rustling stopped.
+
+JT stood there, listening to the silence, and wondered if he'd imagined it. Or if the woods were getting into his head.
+
+He walked on, deeper into the trees, following the path that led toward the cabin. The air grew colder, the silence grew louder, and JT felt a growing sense of dread—not just for himself, but for everyone who was still back at the lodge.
+
+He didn't know what was waiting for him. But he knew he couldn't turn back now.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

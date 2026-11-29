@@ -1,0 +1,353 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Prison Strings
+
+Jolyne Cujoh & Makima
+
+Write a story where Jolyne Cujoh (JoJo's Bizarre Adventure) and Makima (Chainsaw Man) cross paths at a supernatural prison facility. Jolyne is immediately suspicious of Makima's falsely sweet demeanor, while Makima is intrigued by Jolyne's Stand ability. Their battle of wits escalates dangerously as Jolyne realizes how manipulative Makima truly is.
+
+**Jolyne Cujoh (JoJo's Bizarre Adventure)**
+Jolyne is the daughter of Jotaro Kujo and the first female JoJo protagonist. Her Stand, Stone Free, allows her to unravel her body into string that she can control. She's hot-headed, foul-mouthed, and doesn't take disrespect from anyone. She was framed for murder and sent to prison. She has a distinctive butterfly tattoo on her arm and wears her hair in two buns. Despite her tough exterior, she's deeply loyal to her friends and family. She can be impulsive but is highly adaptable in battle. She inherited her father's ability to stay cool under pressure but is more emotionally expressive.
+Famous quote: "If there's no Mickey, this shit ain't Disney!"
+
+**Makima (Chainsaw Man)**
+Makima appears as a young woman with auburn hair and ringed yellow eyes. She's the Control Devil who can dominate anyone she considers beneath her (nearly everyone). She maintains a pleasant, soft-spoken demeanor that masks her manipulative, cold nature. She can create contracts with humans and devils, often exploiting their desires. She's obsessed with Chainsaw Man and wants to control him. She keeps numerous people and devils as pets on leashes. She's practically immortal due to a contract with the Prime Minister. She views humans as lesser beings but mimics human emotions perfectly.
+Famous quote: "It's okay. Dogs are supposed to die for their owners."
+
+Third person, present tense.
+
+A dim overhead light flickers in the prison corridor at irregular intervals. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+A dim overhead light flickers in the prison corridor at irregular intervals. The air is thick with the scent of damp concrete and the faint, sickly sweet aroma of flowers, a subtle contrast that feels both out of place and oddly familiar. Jolyne Cujoh, with her distinctive two buns and butterfly tattoo, walks briskly, her step determined and unyielding. The heavy chains at her wrists clink with each step, a stark reminder of her imprisonment.
+
+"Watch your step, Jolyne," a voice calls from the shadows. The words are soft, almost caressing, but there's an undercurrent of danger.
+
+She turns, her eyes narrowing. "Who's there?"
+
+"No one," the voice replies, and then, "But I see you."
+
+Jolyne bristles. "Who are you?"
+
+"Just someone passing through," the voice continues, and then, with a hint of a smile, "You remind me of someone."
+
+The shadows shift, and a figure steps forward, clad in a simple, elegant dress. She has auburn hair that falls to her shoulders, and her eyes, ringed in yellow, hold a captivating, almost predatory gaze.
+
+"Makima," the woman says, her voice melodic yet piercing.
+
+Jolyne's fists clench. "You're the one who framed me, aren't you?"
+
+"Framed you?" Makima's smile widens, her lips curving into a thin, knowing line. "I merely set you on a path, Jolyne. You chose to walk it."
+
+"That's a lie," Jolyne insists. "You betrayed me."
+
+"Betrayal is a choice, too." Makima steps closer, her hand extended. "Let's not be so quick to judge. I'm not here to harm you, Jolyne. I'm here to help."
+
+Jolyne's fists tighten further. "Help? You're in this hellhole too, aren't you?"
+
+"Yes," Makima admits, her voice still soft and gentle. "But I'm not alone."
+
+Jolyne stares at her, her mind racing. "Who's with you?"
+
+"A few friends," Makima says, her gaze lingering on Jolyne's arm. "And a few devils."
+
+Jolyne's eyes widen. "Devils?"
+
+"Yes," Makima confirms, her smile never faltering. "Devils that are bound to me by contracts."
+
+Jolyne's hand trembles slightly. "You're a control devil."
+
+"A devil who enjoys a good challenge," Makima corrects, her eyes glinting with amusement. "I'm intrigued by your ability, Jolyne. Stone Free is a unique and powerful Stand."
+
+"Stone Free is my salvation," Jolyne declares, her voice hardening. "You won't mess with me."
+
+"Oh, I have no intention of messing with you," Makima assures her. "I'm merely curious."
+
+Jolyne's fists clench again. "Curious? You're a monster."
+
+"I'm a creature of my nature," Makima counters. "Just as you are of yours."
+
+Jolyne's hand trembles, and she feels the familiar sensation of her body beginning to unravel. The strings of her flesh shimmer and flicker, ready to obey her every command.
+
+"Careful," Makima warns, her voice dropping to a whisper. "I can see what you're doing, Jolyne."
+
+Jolyne's eyes widen. "You see? You're no better than the rest of them."
+
+"I see everything," Makima says, her gaze never wavering. "And I'm not here to judge, Jolyne. I'm here to understand."
+
+Jolyne's hand trembles, and she feels the strings of her body begin to move, weaving and twisting into a myriad of shapes and forms.
+
+"You're a devil," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+Jolyne's hand trembles, and she feels the strings of her body begin to tighten, forming a formidable barrier around her.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's hand trembles, and she feels the strings of her body begin to move, weaving and twisting into a myriad of shapes and forms.
+
+"You're a monster," Jolyne hisses. "You're a liar."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+Jolyne's hand trembles, and she feels the strings of her body begin to tighten, forming a formidable barrier around her.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+Jolyne's hand trembles, and she feels the strings of her body begin to tighten, forming a formidable barrier around her.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And sometimes, the truth is a tale better left untold."
+
+Jolyne's eyes narrow, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne hisses. "You're a monster."
+
+"I'm a creature of my contracts," Makima replies. "And I'm very good at my job."
+
+The dim overhead light flickers once more, casting long shadows across the corridor. Jolyne stands firm, her hand trembling, her body ready to unravel and weave at her command.
+
+"You're not my friend," Jolyne insists. "You're a liar."
+
+"I'm not a liar," Makima corrects her. "I'm a storyteller. And
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

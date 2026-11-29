@@ -1,0 +1,195 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Fok Horror: Útiseta
+
+Write a chapter set in rural northern Sweden in the mid-1990s. Linnea, a teenage girl from Stockholm, has reluctantly moved to a small village with her parents after her father's job transfer. She's befriended Astrid, a local girl who claims her grandmother taught her ancient practices passed down through generations. Astrid has been introducing Linnea to "midnight games" that involve old rituals, convincing her they can use them to learn classmates' secrets or influence their behavior. Tonight, Astrid has convinced Linnea to participate in Útiseta—sitting out on an ancient burial mound at midnight to "receive knowledge from beyond." The chapter focuses on this single midnight excursion, the ritualistic preparations, Astrid's matter-of-fact instructions that mix teenage rebellion with eerily specific traditional elements, and the mounting tension as Linnea becomes increasingly uncertain whether they're simply scaring themselves or if something is actually responding to their presence. The narrative should maintain ambiguity about whether the strange occurrences are supernatural or psychological, while establishing the dangerous line they're crossing by treating ancient practices as entertainment.
+
+First person, past tense, told as Linnea's recollection of events in the present day (though this device should be largely transparent). 1000 words.
+
+Wind occasionally rustles the pine trees, sounding almost like faint whispers. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The cold bit through my jacket, but I didn't complain. Astrid had already dressed me in layers, wrapped my hands in wool gloves, and tied a scarf around my neck so tight it felt like a noose. She'd done it all with a seriousness that made my stomach churn.
+
+"You're ready," she whispered. "The mound waits."
+
+We'd left the village behind an hour ago. The path through the forest was narrow and uneven, flanked by towering pines that seemed to lean in closer as we walked. Astrid moved ahead of me, her footsteps echoing softly on the gravel. Every so often, she'd stop and whisper something to me, her voice barely above a whisper.
+
+"The mound is old, Linnea. Older than anyone remembers. Our ancestors buried their dead here, and they left us their ways."
+
+I nodded, trying to keep my fear at bay. Astrid had convinced me that these rituals were harmless, just a way to connect with our heritage. But as we neared the mound, the weight of her words began to settle in my bones.
+
+"Are you sure this is a good idea?" I asked, my voice barely audible over the wind.
+
+"Of course it's a good idea. It's a tradition," Astrid replied, her voice steady. "We're just honoring our ancestors."
+
+The path opened up into a clearing, and there it was—the mound, a dark hump in the moonlight. It looked imposing, almost menacing, as if it had been waiting for us.
+
+"We need to be quiet," Astrid whispered. "The mound respects silence."
+
+I nodded, my heart beating faster. I didn't want to break Astrid's rules, but I couldn't help but feel uneasy. The air around the mound was thick, as if it held secrets we weren't meant to know.
+
+"Linnea, listen," Astrid said, her voice low and urgent. "We must approach with respect. This is not just a game."
+
+I swallowed hard, my throat dry. I didn't want to admit how much I was afraid.
+
+"I'm ready," I whispered back.
+
+"Good. Now, we sit." Astrid pointed to a flat stone at the base of the mound. "We sit in silence and let the knowledge come to us."
+
+I hesitated, not sure how to proceed. Astrid was right—this wasn't just a game. But I didn't want to admit that I was scared.
+
+"We have to be quiet," Astrid repeated, her voice barely above a whisper. "Let the mound speak."
+
+I nodded, my knees weak. I sat down on the stone, my hands trembling. The cold seeped through my clothes, but I didn't care. I was focused on what was happening around me.
+
+The wind rustled the pine trees, sounding almost like faint whispers. I couldn't tell if it was just the wind or if it was something else. I closed my eyes, trying to focus on the mound, on the knowledge I was supposed to receive.
+
+But nothing happened. The night was silent, except for the wind. I opened my eyes, my heart pounding. Astrid was sitting beside me, her eyes closed, her face serene.
+
+"It's not working," I whispered.
+
+Astrid didn't answer. She just sat there, her hands clasped in her lap. I felt a sudden panic, a fear that I couldn't shake.
+
+"Astrid," I said, my voice barely above a whisper. "Something's wrong."
+
+Astrid opened her eyes, her expression calm. "No, Linnea. It's working."
+
+I shook my head, my voice cracking. "But nothing's happening."
+
+"It's happening inside you," Astrid said. "You're just not ready yet."
+
+I couldn't argue with her. She was right. The mound was speaking to me, but I couldn't hear it. I felt a sudden chill, as if the cold had seeped into my bones.
+
+"Astrid," I whispered again. "I don't want to be here anymore."
+
+Astrid's hand reached out, her fingers brushing mine. "You're ready, Linnea. You just have to let it happen."
+
+I pulled my hand back, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+"Astrid," I whispered again, my voice barely above a whisper. "I don't want to be here anymore."
+
+Astrid's hand tightened around mine. "You're ready, Linnea. You just have to let it happen."
+
+I shook my head, my heart pounding. I didn't want to let it happen. I didn't want to hear the whispers, to receive the knowledge. I wanted to run, to escape, but I couldn't move.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

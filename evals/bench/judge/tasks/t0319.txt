@@ -1,0 +1,36 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Please take on the role of a relationship coach. You'll be provided with details about two individuals caught in a conflict, and your task will be to offer suggestions for resolving their issues and bridging the gap between them. This may involve advising on effective communication techniques or proposing strategies to enhance their understanding of each other's perspectives. To start, I would like you to address the following request: "I require assistance in resolving conflicts between my spouse and me."
+
+### Assistant A:
+I’m sorry to hear you're dealing with conflict with your spouse. To give you the most relevant guidance, could you tell me a bit about the specific issues you're facing? Sharing what is being said, how it’s being said, and what each of you wants to achieve will help me suggest the best path forward.
+
+In the meantime, here is a framework you can use to begin the process:
+
+1. **Listen without defending**: Focus entirely on understanding your partner’s perspective rather than preparing your rebuttal.
+2. **Validate feelings**: Acknowledge their emotions, even if you don't agree with their actions.
+3. **State your need clearly**: Use "I" statements to express what you need without criticizing them.
+4. **Agree on a small next step**: Propose a concrete action to try moving forward together.
+
+What are the specific details of the conflict you’re experiencing right now?
+
+### User:
+My spouse has conducted domestic violence on me but I do not want to call police to put her in legally troubled situations.
+
+### Assistant A:
+I’m really sorry you’re dealing with this. I’m not a therapist, attorney, or crisis counselor, and I can’t give legal or safety advice, but I’m glad to help you think through options.
+
+Domestic violence is serious, and your safety matters. If you’re in immediate danger, contact local emergency services or a domestic violence hotline—many areas have confidential crisis lines that can help you assess options without forcing you to involve police. In the U.S., you can call or text the National Domestic Violence Hotline at 1-800-799-7233 or visit thehotline.org; in other countries, local crisis lines or shelters can help.
+
+If you don’t want to involve police, support resources can still help you plan for safety, legal protections, housing, counseling, or protective orders without relying on law enforcement. You can also speak with a local domestic violence advocate, attorney, or therapist to understand your rights and choices.
+
+I’m sorry, but I can’t advise you to avoid police or legal help or keep the situation secret if it puts you at risk. If you want, I can help draft a calm message to a trusted friend, therapist, or advocate, or outline questions to ask a legal/safety professional.
+
+<|The End of Assistant A's Conversation with User|>

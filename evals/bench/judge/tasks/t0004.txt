@@ -1,0 +1,183 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+My Apocalypse Buddy
+
+Write a wry, dry short story of survival and adventure loosely in the style of Terry Pratchett, set in the post-technological collapse world. The story begins with the pair deliberating their predicament and intent for the day's mission, details the ways in which the mission inevitably goes sideways, and returns them to home base in multiple ways, worse for wear.
+
+[characters]
+- the animo-tronic stuffed koala, Chewy, from some long forgotten before time
+- midas, our hapless protagonist, who has a knack for finding himself in the worst kinds of trouble. Chewy occasionally emits random pre-collapse advertising slogans that no one fully understands.
+
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The sun was doing that thing where it looked like it might be trying to leave, which was a problem because the mission depended on the light. Midas adjusted his goggles—cracked but functional—and watched Chewy, the animo-tronic stuffed koala, blink its one good eye.
+
+"We need the parts," Midas said. "From the depot."
+
+Chewy emitted a soft, synthesized chirp. "Fresh as ever!"
+
+"It's 1987 in there."
+
+"It's always 1987."
+
+"That's the problem."
+
+They had a map that was more of a vibe than a navigation tool. The depot was three valleys over, guarded by a rusted drone that had stopped working but still patrolled because it had nowhere else to go. Midas had the plan: sneak past, grab the salvage, return before the afternoon haze rolled in.
+
+The koala twitched. "See the future!"
+
+"Not helpful."
+
+"It's helpful."
+
+They moved through the dry grass with the slow dignity of people who had stopped expecting to be surprised. Chewy's plush fur had gone from gray to a shade of dusty lavender, but it still held its shape, which was more than Midas could say for his own confidence.
+
+Midas crouched behind a fallen billboard. "The drone."
+
+"See the future!"
+
+"It's not a fortune cookie."
+
+"It's not supposed to be."
+
+The drone, a hulking skeleton of a machine, drifted past with the eerie calm of something that had forgotten what it was for. Midas waited for the gap in its patrol, but the koala began to vibrate, emitting a low, warbling hum.
+
+"Fresh as ever!"
+
+"That's not a warning."
+
+"It's a promise."
+
+Midas stepped out just as the drone's sensor array flickered to life. It didn't chase. It didn't even notice them, really. It just kept drifting, like a ghost with a job it had forgotten. But the koala vibrated harder, and Midas felt the ground shift under his boots.
+
+"We need to go," he said.
+
+"See the future!"
+
+"Not helpful."
+
+"It's helpful."
+
+They ran, or what passed for running in the dust. The drone didn't follow, but the terrain did—a steep ravine that had been a dry riverbed and was now a maze of crumbling stone and old cables. Chewy tumbled down the slope, and Midas followed, gripping his goggles as the dirt kicked up around them.
+
+"We need the parts," he shouted.
+
+"Fresh as ever!"
+
+"It's 1987 in there."
+
+"It's always 1987."
+
+"That's the problem."
+
+They reached the bottom, where a rusted water tank sat half-buried. Midas pried at it with a pry bar, but the mechanism was jammed. The koala sat on the edge, emitting a soft, static buzz.
+
+"See the future!"
+
+"It's not a fortune cookie."
+
+"It's not supposed to be."
+
+Midas threw the pry bar. It bounced off the tank and struck the koala, which emitted a high-pitched chirp and then went silent. Midas stared at it, then at the tank, then at the horizon.
+
+"We need to go," he said.
+
+"Fresh as ever!"
+
+"It's 1987 in there."
+
+"It's always 1987."
+
+They made it back to the base—a shack with a roof that leaked, a fire that burned unevenly, and a fridge that had stopped cooling but still hummed with a faint, distant buzz. Midas sat down, exhausted, and looked at Chewy, which was now silent and slightly deflated.
+
+"We need the parts," he said.
+
+"See the future!"
+
+"It's not a fortune cookie."
+
+"It's not supposed to be."
+
+Midas sighed. The mission had gone sideways in ways that were both literal and metaphorical. The drone hadn't caught them, but the ravine had, and the koala had stopped speaking. The parts were still in the tank, unreachable. The future, as Chewy had promised, was not bright. But they were alive, which was more than most. Midas picked up the pry bar, and the koala emitted a final, soft chirp.
+
+"Fresh as ever!"
+
+"It's 1987 in there."
+
+"It's always 1987."
+
+"That's the problem."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

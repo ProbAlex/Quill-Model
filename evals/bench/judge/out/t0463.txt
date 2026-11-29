@@ -1,0 +1,5 @@
+Explanation: The task asks for a short rhyming poem under 10 lines that proves the square root of 2 is irrational. The response is six lines, so the length is met. The rhyme is uneven. "Know/show" and "fraction/deduction" rhyme, but "even/incomplete" does not, and the scheme is loose overall.
+
+The main failure is the proof itself. The response sets up the assumption that the square root of 2 equals a/b, then states that a and b must both be even. It gives no reason for this. The step that matters is to show that assuming a/b in lowest terms leads to a contradiction, and the response skips it. It then says "the proof is incomplete," which is honest but confirms that the task was not done. The response has the right starting point and the right conclusion to aim for, but it does not reach a valid proof.
+
+Rating: [[2]]

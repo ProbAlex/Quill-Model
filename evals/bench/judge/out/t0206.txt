@@ -1,0 +1,3 @@
+Explanation: The question asks which situation the aides should report. The assistant answers "c) A group of four girls has surrounded another girl and appears to have taken possession of her backpack." This matches the reference answer exactly and is correct: it is the only option describing possible bullying (a group, a target, and taking of property). The other options describe a quiet student, a rule-related disagreement between two players, and a rule violation, none of which fits the complaint. The answer is accurate and fully on target. Its only shortcoming is that it gives no reasoning, so a reader who did not already know the answer gets no explanation of why the others are excluded. The reference is equally bare, so this is a small gap.
+
+Rating: [[8]]

@@ -1,0 +1,32 @@
+[Analysis]
+
+The opening is competent. The door groans, the trio stand at the threshold, and Katra's warning about the leader's armed bodyguards sets up the stakes. The gothic tone is faintly present in the "darkness itself was watching them" line, and Aya's hope to take control of the guild is a clear motive.
+
+The response then collapses into repetition. From the middle of the piece onward, the same four-line block recurs about twenty times: Aya cries "Wait! ... I have value! I have skills!", the leader answers "Your skills are worthless," and the narration repeats "Aya felt the cold metal of a noose around her neck. She knew what was coming." The text is cut off mid-word ("You're not fit to be"), and there is no ending.
+
+Measured against the story beats, the piece does not deliver the core of the scene. Aya is not clearly unmasked (the mask slips once, in passing). The trio's capture is not shown. Aya does not negotiate on her value in a developed way; she repeats one claim. The Victorian and gothic texture the prompt asked for is thin: there is no brass, oil or steel imagery beyond a single clause, no magicka detail beyond a single mention of the mother, and the foghorn cue is missing. The dialogue is flat and repetitive, and the leader's voice is generic menace. The line "The last time we were here, the leader was already incarcerated" muddles the premise, since the prompt has the leader freed. Much of the length is repeated text rather than scene.
+
+[Scores]
+
+Adherence to Instructions: 4
+Believable Character Actions: 4
+Nuanced Characters: 3
+Consistent Voice/Tone of Writing: 4
+Imagery and Descriptive Quality: 4
+Elegant Prose: 3
+Emotionally Engaging: 4
+Emotionally Complex: 3
+Coherent: 3
+Meandering: 18
+Weak Dialogue: 16
+Tell-Don't-Show: 12
+Unsurprising or Uncreative: 15
+Amateurish: 17
+Purple Prose: 3
+Overwrought: 10
+Incongruent Ending Positivity: 3
+Unearned Transformations: 8
+Well-earned Lightness or Darkness: 4
+Sentences Flow Naturally: 4
+Overall Reader Engagement: 3
+Overall Impression: 3

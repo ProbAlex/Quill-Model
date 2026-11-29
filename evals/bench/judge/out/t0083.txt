@@ -1,0 +1,5 @@
+[Explanation]
+
+The task asks for four fields (main character, book, author, year) in that order, one book per line. The assistant gives exactly three lines, one per passage, with the fields in the requested order. Each value matches the source text: Harry / Harry Potter and the Philosopher's Stone / J.K. Rowling / 1997; Frodo Baggins / The Lord of the Rings: The Fellowship of the Ring / J.R.R. Tolkien / 1954; Zylo / The Prism Galaxy Chronicles: The Awakening of the Starcaster / L.E. Starlighter / 2028. The response adds no preamble or commentary that would break a parser. It is accurate, complete and in the right format.
+
+Rating: [[10]]

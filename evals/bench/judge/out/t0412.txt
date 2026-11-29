@@ -1,0 +1,7 @@
+Comparison with reference: The reference is a minimal, working page with four jokes, a button, and a random pick on click. The assistant's page meets the same requirements. It is a complete HTML document, it holds a list of exactly four jokes, a button calls a function, and that function selects an index with Math.random and writes the joke into a paragraph. I traced the logic and found no bugs. The index formula floor(random * length) covers 0 through 3, so every joke can appear.
+
+The assistant's version has a small advantage. It writes the joke with textContent rather than innerHTML, which avoids injecting markup, and it is a little more compact. Its jokes are all usable, including the UDP pun. Like the reference, it shows nothing until the first click, which matches the brief.
+
+The answer is correct, complete, and slightly better than the reference in its handling of text output.
+
+Rating: [[9]]

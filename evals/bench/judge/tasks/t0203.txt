@@ -1,0 +1,131 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+My Apocalypse Buddy
+
+Write a wry, dry short story of survival and adventure loosely in the style of Terry Pratchett, set in the post-technological collapse world. The story begins with the pair deliberating their predicament and intent for the day's mission, details the ways in which the mission inevitably goes sideways, and returns them to home base in multiple ways, worse for wear.
+
+[characters]
+- the animo-tronic stuffed koala, Chewy, from some long forgotten before time
+- midas, our hapless protagonist, who has a knack for finding himself in the worst kinds of trouble. The duo stumbles upon a cryptic graffiti message that hints at a hidden refuge in the wilds.
+
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The two of them sat on the porch of a shack that had once been a pharmacy, staring at a map that looked more like a bad joke.
+
+"We're going after the cache," Midas said, tapping a finger on a smudge of ink that might have been a river. "The graffiti said there's a refuge past the rust-flats."
+
+"It said *follow the crooked line*," Chewy corrected, its stuffed ear twitching in a way that made it sound like it was thinking. "That's not a direction. That's a dare."
+
+Midas sighed. "It's a mission, Chewy. We're not supposed to be afraid of dares."
+
+"You're not supposed to be alive, either," Chewy said, which was the closest the koala ever came to being brave.
+
+They set off into the grey sprawl of the ruins, the air tasting of dust and old metal. Midas carried a battered satchel that probably held more hope than supplies. Chewy rode on his shoulder like a small, furry general.
+
+Halfway through the first mile, they found the graffiti. It was scrawled across a rusted billboard in a hand that looked like it had been trying to be clever. *Follow the crooked line,* it said. *The refuge is not where you think.*
+
+"That's helpful," Midas muttered.
+
+"It's cryptic," Chewy said. "Those are different things."
+
+They followed the line anyway, because the alternative was admitting they'd been wrong about the whole thing. The path zigzagged through a canyon of collapsed highways and abandoned parking lots, past signs for places that had died years ago. Midas kept tripping over things that should have been flat. Chewy kept squeaking, which was either a warning or a complaint.
+
+Then the mission went sideways.
+
+First, they found a flock of mechanical birds that had lost their way and were now just loud, angry, and very interested in the satchel. Then they crossed a bridge that was mostly a suggestion. Then they ran into a scavenger crew that treated the refuge as a rumor to be exploited rather than a place to be found.
+
+"This is the part where we should have listened to our guts," Midas said.
+
+"Your guts are wrong," Chewy said. "Your guts are always wrong."
+
+But the graffiti was right, in its way. The refuge was hidden, yes, but it was also a mess. A hollowed-out bunker, choked with vines and broken glass, full of the debris of people who had once expected to matter. Midas and Chewy squeezed inside and found a small shelf of supplies, a flickering lantern, and a note that said only: *Don't come back.*
+
+"That's a strange instruction," Midas said.
+
+"It's a good one," Chewy said.
+
+Getting out was worse than getting in. The scavenger crew found them near the exit, and the mechanical birds found them again, and the path back was not the path they had come in on. Midas stumbled, Chewy squeaked, and the satchel ended up somewhere it probably shouldn't have been.
+
+They made it back to the shack at dusk, filthy and battered. The map was crumpled, the porch was wrecked, and Chewy's ear was bent in a way that would not be fixed by anything except time.
+
+"We did it," Midas said.
+
+"You did it," Chewy said. "I was along for the ride."
+
+Midas looked at the graffiti note, the ruined map, and the faint scratch on his shoulder. "Next time, we follow the crooked line faster."
+
+"Next time," Chewy said, "we don't."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

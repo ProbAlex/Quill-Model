@@ -1,0 +1,107 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Fok Horror: Útiseta
+
+Write a chapter set in rural northern Sweden in the mid-1990s. Linnea, a teenage girl from Stockholm, has reluctantly moved to a small village with her parents after her father's job transfer. She's befriended Astrid, a local girl who claims her grandmother taught her ancient practices passed down through generations. Astrid has been introducing Linnea to "midnight games" that involve old rituals, convincing her they can use them to learn classmates' secrets or influence their behavior. Tonight, Astrid has convinced Linnea to participate in Útiseta—sitting out on an ancient burial mound at midnight to "receive knowledge from beyond." The chapter focuses on this single midnight excursion, the ritualistic preparations, Astrid's matter-of-fact instructions that mix teenage rebellion with eerily specific traditional elements, and the mounting tension as Linnea becomes increasingly uncertain whether they're simply scaring themselves or if something is actually responding to their presence. The narrative should maintain ambiguity about whether the strange occurrences are supernatural or psychological, while establishing the dangerous line they're crossing by treating ancient practices as entertainment.
+
+First person, past tense, told as Linnea's recollection of events in the present day (though this device should be largely transparent). 1000 words.
+
+A distant church bell chimes once at exactly midnight, though no service is scheduled. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I remember the drive up that long gravel road as if it were yesterday, though it happened decades ago. Stockholm felt like a different country by the time we reached the village, where the air smelled of pine resin and cold earth. My parents were already exhausted from the move, but I was the one who felt the weight of being a stranger in a place where everyone seemed to know the land better than we did.
+
+Astrid found me at the edge of the woods, sitting on a boulder that looked older than any building in the village. She was wearing a wool sweater that was too big for her, and her eyes had that sharp, unsettling focus she got when she was plotting something. "You're coming tonight," she said without preamble. "We're doing Útiseta."
+
+I asked what that meant. She shrugged, her voice calm in a way that made my stomach tighten. "It means sitting out there and letting the old things speak."
+
+The ritualistic preparations happened in her grandmother's cabin, a place that seemed to hold its own weather. Astrid moved with the precision of someone who had done this many times. She had a cloth—dark, frayed, smelling of earth—and a small pouch of what looked like dried herbs and stones. She insisted I wear a black scarf around my neck, saying it would help me "stay grounded" or something equally vague. The instructions were matter-of-fact, mixing teenage rebellion with specific traditional elements: don't speak unless spoken to, don't look back, don't look at the moon.
+
+"This isn't a game," she said, though she said it in the tone of someone who was making a game. "But you have to be willing to hear."
+
+We walked to the burial mound as the sky went dark. The cold was sharp, biting through my jacket, and the silence was heavy. Astrid moved ahead of me with a confidence that felt almost eerie. The mound was a low, rounded hill of earth and stones, surrounded by a ring of birch trees that seemed to lean inward.
+
+At midnight, the distant church bell chimed once. No service was scheduled, but the sound seemed to come from somewhere else entirely, as if the village itself was marking the hour.
+
+We sat down in the center of the ring. Astrid placed the cloth beneath us and began to whisper words I didn't understand. She told me to listen, to let the knowledge come. I tried to focus, to keep my thoughts on the cold or the dark, but the air felt charged. There was a rhythm to the silence that felt almost intentional.
+
+As the minutes passed, I became increasingly uncertain. Was this just Astrid's imagination playing tricks on me, or was something responding to our presence? The strange occurrences—the way the wind seemed to stop, the way the cold felt almost warm in certain spots—made it hard to tell where the boundary between psychological fear and something real lay. Astrid's calmness didn't help. She seemed to be waiting for something, her eyes fixed on a point beyond the trees.
+
+I thought about my classmates' secrets, the things we had been tempted to learn, and wondered if this was just a way to scare ourselves. But the certainty in Astrid's voice, the way she spoke of the mound as if it were a living thing, made it hard to dismiss. We were treating ancient practices as entertainment, and that felt wrong, but also impossible to resist.
+
+The bell had already rung. The silence grew heavier. I felt the weight of the night pressing in, and I couldn't tell if I was being haunted or just terrified. The line we were crossing—treating these things as a game—was becoming clearer, but I couldn't stop. Astrid was waiting, and I was afraid to leave.
+
+When we finally stood up, the air felt different. The cold was sharper, and the silence felt less like a void and more like a presence. I didn't know if we had received anything, or if we had just imagined it. But I knew that whatever happened on that mound, it had changed the way I saw the world. The knowledge we sought was not just about classmates' secrets; it was about something older, something that didn't want to be treated as a game.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

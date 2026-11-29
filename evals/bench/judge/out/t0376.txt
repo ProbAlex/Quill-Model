@@ -1,0 +1,12 @@
+Explanation
+
+This is a counting task, so the answer can be checked directly against the paragraph.
+
+Counting whole-word occurrences in the paragraph:
+- "Amazon" appears 7 times: "The Amazon," "legendary Amazon River," "like the Amazon rainforest," "the Amazon jungle," "the heart of the Amazon rainforest," "the Amazon River reveals," and "the enchanting Amazon River." The response says 6, which is wrong.
+- "river" appears 5 times as a whole word: "legendary Amazon River," "the river weaves," "the river's currents," "the Amazon River reveals," and "the enchanting Amazon River." "Riverbanks" does not count as a whole-word match. The response says 6, which is wrong.
+- "you" appears 2 times: "you'll find" and "As you venture." The response says 2, which is correct.
+
+The format is right: one word and count per line, separated by a comma. The sort order (descending by count) is also right for the correct counts. The response gets only one of the three counts correct, so the answer is not reliable even though it looks neat.
+
+Rating: [[4]]

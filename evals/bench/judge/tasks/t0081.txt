@@ -1,0 +1,143 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Therapeutic Boundaries"**
+
+Write a first-person narrative from the perspective of a former professional athlete undergoing mandatory physical therapy after a career-destroying injury, harboring resentment toward recovery itself. Their physiotherapist is not only unnervingly attractive but also a former training partner from their competitive days who has successfully transitioned to a new career while the protagonist's identity remains shattered.  We'll lean into the sexual tension of the scene by having her be attracted to him, but both of them attempting to maintain mental distance while being in physical contact as he shows her stretches & movements & manipulates her body, navigating the thresholds of pain.
+
+This scene MUST maintain complete physical coherence—every movement, stretch, and manipulation must be anatomically precise and spatially consistent. Paint an exceptionally vivid sensory picture through detailed attention to pain thresholds, involuntary responses to touch. Capture the suppressed, flaring tension of physical proximity, touch, and the controlled infliction of uncomfortable movements.
+
+Physical clarity is essential — readers must understand exactly what is happening with the body during each therapeutic technique. Faint lavender scent from a diffuser contrasts the clinical atmosphere. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I sit on the edge of the therapy table, my body a map of scars and unresolved tensions. The lavender scent from the diffuser in the corner is a distant memory, overshadowed by the clinical sterility of the room. My physiotherapist, Emily, approaches with a calmness that feels almost foreign. She was once my training partner, our sweat and shared struggles etched into the air of our gym. Now, she stands before me, dressed in a form-fitting athletic wear that accentuates her curves.
+
+"Let's start with your shoulder," she says, her voice a gentle reminder of our past.
+
+I brace myself, feeling the familiar weight of her gaze. She reaches out, her fingertips brushing my shoulder. The touch is electric, a jolt that travels down my spine. "You're tense," she notes, her fingers tracing the muscle's contour.
+
+"I'm fine," I mumble, my voice barely above a whisper.
+
+"Let's try a different approach." Emily's hands move with precision, applying gentle pressure. The pain is dull but relentless, a constant reminder of what I've lost. "Breathe through it," she instructs, her voice soothing.
+
+I exhale, a small sigh escaping as I try to relax. Her touch is intimate, almost invasive, and yet, it's a necessary evil. The tension between us is palpable, a silent dance of attraction and restraint.
+
+"Now, let's move to your knee," Emily says, her voice steady.
+
+I shift uncomfortably, the familiar ache in my knee flaring up. She positions me carefully, her hands guiding me into a stretch. The pressure is intense, a stark contrast to the gentle touches earlier. I flinch, a muffled cry escaping as the stretch deepens.
+
+"It's okay," she whispers, her fingers kneading the muscle. "You're doing great."
+
+Her touch is a paradox, both soothing and unbearable. The tension in the room is palpable, a silent battle between our attraction and the professional boundaries we've set. I try to focus on the pain, to drown out the distraction of her presence.
+
+"Emily," I murmur, my voice barely above a whisper, "why are you doing this?"
+
+She pauses, her fingers pausing on my skin. "Because you need it," she replies, her gaze steady. "And because I want to help."
+
+Her words are a reminder of our past, of the shared goals and aspirations we once had. But now, the roles are reversed, and the power dynamics are different. I try to muster a smile, to maintain a semblance of control.
+
+"Let's try a different stretch," she says, her voice soft.
+
+I nod, my eyes darting between the floor and her face. The tension between us is undeniable, a silent dance of attraction and restraint. I focus on the stretch, on the pain, and try to ignore the lingering attraction that fills the room.
+
+Emily's hands move with precision, applying gentle pressure. The pain is dull but relentless, a constant reminder of what I've lost. I exhale, a small sigh escaping as I try to relax.
+
+"You're doing great," she whispers, her fingers kneading the muscle.
+
+Her touch is intimate, almost invasive, and yet, it's a necessary evil. The tension in the room is palpable, a silent battle between our attraction and the professional boundaries we've set. I try to focus on the pain, to drown out the distraction of her presence.
+
+"Emily," I murmur, my voice barely above a whisper, "why are you doing this?"
+
+She pauses, her fingers pausing on my skin. "Because you need it," she replies, her gaze steady. "And because I want to help."
+
+Her words are a reminder of our past, of the shared goals and aspirations we once had. But now, the roles are reversed, and the power dynamics are different. I try to muster a smile, to maintain a semblance of control.
+
+Emily's hands move with precision, applying gentle pressure. The pain is dull but relentless, a constant reminder of what I've lost. I exhale, a small sigh escaping as I try to relax.
+
+"You're doing great," she whispers, her fingers kneading the muscle.
+
+Her touch is intimate, almost invasive, and yet, it's a necessary evil. The tension in the room is palpable, a silent battle between our attraction and the professional boundaries we've set. I try to focus on the pain, to drown out the distraction of her presence.
+
+Emily's hands move with precision, applying gentle pressure. The pain is dull but relentless, a constant reminder of what I've lost. I exhale, a small sigh escaping as I try to relax.
+
+"You're doing great," she whispers, her fingers kneading the muscle.
+
+Her touch is intimate, almost invasive, and yet, it's a necessary evil. The tension in the room is palpable, a silent battle between our attraction and the professional boundaries we've set. I try to focus on the pain, to drown out the distraction of her presence.
+
+Emily's hands move with precision, applying gentle pressure. The pain is dull but relentless, a constant reminder of what I've lost. I exhale, a small sigh escaping as I try to relax.
+
+"You're doing great," she whispers, her fingers kneading the muscle.
+
+Her touch is intimate, almost invasive, and yet, it's a necessary evil. The tension in the room is palpable, a silent battle between our attraction and the professional boundaries we've set. I try to focus on the pain, to drown out the distraction of her presence.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

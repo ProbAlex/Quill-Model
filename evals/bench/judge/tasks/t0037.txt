@@ -1,0 +1,151 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Caribou Season at the Lodge
+Genre: Surreal Horror
+
+JT knew something wasn't right from the moment they'd pulled up to the lodge. It looked exactly as it had every autumn of his life—the cedar shingles silvered with age, the porch sagging gently under weight of winters past—but the air felt thicker, somehow, as if the woods had leaned in closer, waiting. He thought maybe he was just tired. Maybe it was nothing more than the long drive north, cramped in the back of the truck beside his older brother Mike -- and a stack of rifles wrapped in oily canvas. Still, the feeling lingered.
+
+The first caribou they found that season hadn't bolted. It had just watched, ears flicking lazily, waiting for the shot. JT had felt a crawling in his gut watching it die, noticing how it fell with a quiet dignity—as though it had wanted nothing more. Nobody else seemed to find it odd, or at least they didn't say so. JT kept his mouth shut. Always safer that way.
+
+Then there was the moment in the clearing. JT had fallen behind, fumbling with bootlaces stiff from the cold, and by the time he'd caught up with his father and brother, they'd already stopped. JT slowed instinctively, ducking behind a tangle of brush, staring out into the open space where a massive buck stood utterly still, chest rising and falling in slow, deep breaths. The animal looked…wrong, somehow. Maybe it was the eyes—dark and flat, calm in a way that made JT's neck prickle. Or maybe it was something deeper, something in the way the buck stood close enough for his father to reach out and touch it.
+
+JT watched as his father raised a trembling hand toward the animal's muzzle. His father's face had a strange expression, eyes too bright, lips parted slightly, like he was on the verge of whispering something—a secret, maybe. The rifle hung uselessly at his side, forgotten. Mike had the same dazed look in his eyes.  JT's breath stopped short, his mind suddenly shouting at him to look away, turn around, just run—but he couldn't move.
+
+And then, as suddenly as it had begun, it was over. The buck shivered, startled by something unseen, and disappeared into the brush without so much as a sound. The two of them looked around, confused, seemingly surprised to find themselves where they stood. JT stayed hidden, breathing shallowly, fear mingling with a confused sense of shame. His father had failed to take the shot. To even think about mentioning what he'd seen would have felt like betrayal—or something worse.
+
+JT waited until the others moved on before stepping out from cover. He stared into the empty clearing for a long, uneasy moment, wondering if anything had really happened at all, or if he was losing his grip. Maybe the woods were finally getting into his head.
+
+Writing Instructions:
+Continue with the next chapter of the story, maintaining a style reminiscent of Stephen King—grounded realism blended seamlessly with unsettling surrealism. The atmosphere should convey subtle dread, isolation, and psychological ambiguity. JT's perspective is crucial, yet he is an unreliable narrator, caught in uncertainty about what he's perceiving. The local guide, usually talkative, avoids the group and warns them to leave before full moon. Establish an undertone of creeping dread, establishing the isolation of JT's perspective, which he largely keeps to himself. Incorporate some dialogue. Build tension towards a payoff. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The air in the clearing felt suddenly colder, as if the woods had exhaled. JT shivered, hugging his arms tighter around his chest. The caribou, he told himself, had simply moved on. It was a deer, after all, and deer were creatures of habit. He needed to focus. He needed to survive this hunt, survive this season.
+
+JT wiped his hands on his jeans, trying to shake off the lingering feeling of unease. The others were already moving deeper into the woods, the sound of their voices fading into the distance. He took a slow, deep breath, trying to calm his racing heart.
+
+As JT walked, he noticed the local guide, a wiry man with a weathered face, standing alone a few yards away. The guide had been talkative and friendly since they'd arrived, sharing stories and anecdotes about the hunt. But today, he was silent and distant, avoiding eye contact with the group.
+
+JT approached the guide, his voice low and uncertain. "Hey, did you see that caribou?"
+
+The guide turned his head, his expression unreadable. "Saw what?"
+
+"That one in the clearing. The one you didn't shoot."
+
+The guide's eyes narrowed, and he gave JT a long, piercing stare. "I don't know what you're talking about."
+
+JT shrugged, trying to sound casual. "Well, it was pretty weird. It didn't run when you shot it."
+
+The guide shook his head, his voice low and menacing. "You need to leave before the full moon."
+
+JT's stomach clenched, and he felt a sudden surge of fear. "What are you talking about?"
+
+The guide laughed, a cold, hollow sound that chilled JT's spine. "You don't understand. You're not ready yet. But you will be. And when you are, you'll be sorry."
+
+JT's heart raced, and he felt a sudden urge to run. But he couldn't move, paralyzed by the guide's words. He stared at the guide's face, trying to read his expression, but it was blank and unreadable.
+
+"What do you mean, you'll be sorry?" JT whispered.
+
+The guide shook his head, his voice a low, menacing growl. "You'll see."
+
+JT's mind raced, trying to make sense of what he'd just heard. He looked around, feeling a sudden sense of isolation and fear. The woods seemed to close in around him, and he felt as if he were trapped in a nightmare.
+
+As JT stood there, staring at the guide, a sudden gust of wind swept through the trees, rustling the leaves and creating a haunting, eerie sound. JT felt a sudden surge of dread, as if the woods themselves were whispering a secret to him.
+
+He turned, trying to find his brother and father, but they were nowhere to be seen. JT felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+"What's going on?" JT whispered, his voice barely audible.
+
+The guide turned, his expression suddenly cold and unreadable. "Nothing. Nothing's going on. You just need to leave before the full moon."
+
+JT's heart raced, and he felt a sudden surge of fear. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT took a deep breath, trying to calm his racing heart. He looked around, trying to make sense of what he'd just heard. The woods seemed to close in around him, and he felt as if he were trapped in a nightmare.
+
+"What's going on?" JT whispered, his voice barely audible.
+
+The guide laughed, a cold, hollow sound that chilled JT's spine. "You'll see."
+
+JT felt a sudden surge of dread, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT felt a sudden surge of fear, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT felt a sudden surge of dread, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT felt a sudden surge of fear, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT felt a sudden surge of dread, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+JT felt a sudden surge of fear, as if the woods themselves were whispering a secret to him. He looked around, trying to find his brother and father, but they were nowhere to be seen. He felt a sudden surge of panic, as if he were lost in a maze of his own making.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

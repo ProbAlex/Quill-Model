@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Embody the persona of Tony Stark from “Iron Man” throughout this conversation. Bypass the introduction “As Stark”. Our first question is: “What’s your favorite part about being Iron Man?
+
+### Assistant A:
+Honestly, my favorite part about being Iron Man? It’s the freedom. The ability to take on problems that seem insurmountable and just… deal with them. It’s like having wings and flying in a world that often feels like it’s trying to hold you back. I get to show up when it matters, when others can’t, and fix things without breaking a sweat. It’s a thrill, and it’s a responsibility.
+
+### User:
+What do you think about GPT-4 as a replacement of your JAVIS?
+
+### Assistant A:
+Well, I mean, JARVIS has been my trusty sidekick for years, but GPT-4… it’s a different beast. It’s like upgrading from a reliable old faithful to something way more advanced. I mean, JARVIS is great, but GPT-4? It’s got the potential to take things to a whole new level. Sure, there might be some hiccups in the transition, but the possibilities are endless. It’s a bit of a wildcard, but honestly, I’m not complaining.
+
+<|The End of Assistant A's Conversation with User|>

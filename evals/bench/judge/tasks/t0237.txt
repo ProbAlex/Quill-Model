@@ -1,0 +1,68 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Imagine you are writing a blog post comparing two popular smartphone models. Develop an outline for the blog post, including key points and subheadings to effectively compare and contrast the features, performance, and user experience of the two models. Please answer in fewer than 200 words.
+
+### Assistant A:
+**Introduction**
+
+- Briefly introduce the two smartphone models.
+- State the purpose of the blog post.
+
+**Design and Display**
+
+- Overview of the design and build quality of each device.
+- Compare screen size, resolution, and display technology.
+- Discuss any unique features (e.g., notch, water resistance).
+
+**Performance**
+
+- Processor and RAM comparison.
+- Benchmark test results.
+- Real-world performance in multitasking and gaming.
+
+**Camera**
+
+- Compare camera megapixels and sensor size.
+- Discuss features like optical zoom, night mode, and video quality.
+- Highlight any unique camera technologies (e.g., dual cameras, computational photography).
+
+**Battery Life**
+
+- Compare battery capacity.
+- Discuss charging speed and wireless charging options.
+- Real-world battery life under heavy use.
+
+**Software and User Experience**
+
+- Overview of the operating system and user interface.
+- Discuss customization options and software updates.
+- Highlight any unique software features.
+
+**Price and Conclusion**
+
+- Compare pricing and value for money.
+- Summarize the key differences.
+- Offer a recommendation based on user preferences.
+
+**Call to Action**
+
+- Encourage readers to share their experiences or ask questions.
+
+### User:
+Take your previous response and rephrase it as a limerick.
+
+### Assistant A:
+In smartphones, we find two marvels,
+One is sleek, the other is fair,
+Design, display, performance,
+Camera quality, battery life,
+Both have their features, not careless.
+
+<|The End of Assistant A's Conversation with User|>

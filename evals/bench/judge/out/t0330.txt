@@ -1,0 +1,5 @@
+The assistant writes a short professional email with a clear subject line, a greeting, and a sign-off. It asks about the three things the user named: the data analysis, the presentation style, and the clarity of the conclusions. Each is covered in one clause, and the closing line invites a reply at the supervisor's convenience. The tone is appropriately deferential without being servile, and the length matches "short and to the point."
+
+The phrasing is slightly generic. "Is the data analysis accurate and thorough" and "are the conclusions well-supported" are reasonable questions but could ask more pointedly what kind of feedback the writer wants. The sign-off has stray double spaces, which is cosmetic. Overall the email is complete, concise, and usable as written.
+
+Rating: [[8]]

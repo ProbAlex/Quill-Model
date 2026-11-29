@@ -1,0 +1,3 @@
+Explanation: The reference answer counts the integers in -15 < x < 5, which are -14 through 4, giving 19. The assistant reaches the same range by a shorter route. It rewrites the absolute value as two inequalities, solves each one, and combines them to get -15 < x < 5. It then counts -14 through 4 inclusive and gets 19. The final answer is correct and the reasoning holds. The response is terse, though. It does not list the integers or show the counting, and it does not explain why -15 is excluded. Those are small gaps in depth, not errors.
+
+Rating: [[8]]

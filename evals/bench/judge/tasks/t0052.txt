@@ -1,0 +1,29 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Suggest five award-winning documentary films with brief background descriptions for aspiring filmmakers to study.
+
+### Assistant A:
+1. **"Hoop Dreams" (1994)**: This documentary follows two young African American men, Arthur Agee and William Gates, as they pursue their dreams of playing college basketball. It explores themes of race, opportunity, and the American dream.
+
+2. **"The Act of Killing" (2012)**: Directed by Joshua Oppenheimer, this film examines the Indonesian genocide of 1965-66, where millions of people were killed. It uses a unique approach, having the perpetrators recreate their own killings.
+
+3. **"Won't You Be My Neighbor?" (2018)**: This documentary explores the life and legacy of Fred Rogers, the beloved host of "Mister Rogers' Neighborhood." It highlights his impact on children and the importance of kindness and empathy.
+
+4. **"13th" (2016)**: Directed by Ava DuVernay, this film examines the history of mass incarceration in the United States and its roots in slavery and Jim Crow laws. It sheds light on the systemic issues within the criminal justice system.
+
+5. **"Free Solo" (2018)**: This documentary follows climber Alex Honnold as he attempts to climb El Capitan in Yosemite National Park without any ropes or safety gear. It explores themes of risk, courage, and the human spirit.
+
+### User:
+With the spirit in the first film, craft a succinct and persuasive pitch for a film about overcoming adversity.
+
+### Assistant A:
+"Hoop Dreams" captures the raw determination and resilience of two young men pursuing their dreams against all odds. Our film, "Unbreakable," tells the story of a young athlete who faces numerous challenges, from financial struggles to personal setbacks, yet remains undeterred in their pursuit of greatness. Through their journey, we explore the themes of perseverance, hope, and the power of belief in oneself. "Unbreakable" is a testament to the human spirit's ability to overcome adversity and achieve the seemingly impossible.
+
+<|The End of Assistant A's Conversation with User|>

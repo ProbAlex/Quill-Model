@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+Market stalls sell handwoven fabrics dyed in pigments not found on Earth. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The offworlder did not arrive on the colony as a stranger, but as a rumor of someone who had not yet been fully formed. In the briefings, the station was described as a rigid architecture of glass and chrome, a hive of efficiency where the natives moved in synchronized, utilitarian patterns. The reality was a labyrinth of bioluminescent corridors where the air smelled of fermented spice and damp earth.
+
+Walking the streets, the envoy passed stalls where handwoven fabrics were displayed. The dyes were vibrant, unnatural in their saturation—pigments not found on Earth but synthesized from the colony’s own unique atmospheric chemistry. A merchant, a woman with iridescent skin, offered a length of cloth that shifted from deep indigo to a shimmering teal when the light hit it just so. The envoy did not ask about the trade; they simply looked, feeling the texture of the weave under their fingertips. It was a tactile reminder that this world was not a copy of home, but a living, evolving entity.
+
+The social structures were less about hierarchy and more about mutual dependence. People shared meals, traded stories, and negotiated alliances in the open air. The tensions mentioned in the briefings seemed to be a thin veil over a complex, evolving society. The envoy felt a pull to understand, to step beyond the role of observer and into the life of the colony.
+
+Returning to their quarters, the envoy was reprimanded by Command. The tone was sharp, the words clipped. They had broken protocol by wandering the streets, by engaging with the people rather than the official structures. The reprimand was a test of character, a reminder of the boundaries between observer and participant.
+
+Then, the task was given: to approach the stationed Minister of Science. This was not a scientist in the traditional sense, but a political operator. The envoy was to test their mettle, to see if they could navigate the complex web of power and influence.
+
+The conversation was challenging. The Minister of Science was seasoned, his eyes sharp and calculating. He did not ask for credentials or titles; he asked what the envoy had seen, what they had felt. The envoy spoke of the markets, the dyes, the way the people lived. The Minister listened, his expression unreadable. He was not interested in the official reports, but in the lived experience of the offworld.
+
+The envoy’s wits were tested. They had to navigate the political landscape, to offer insights that were not just factual but emotional, human. The Minister of Science was looking for someone who could see beyond the briefings, who could understand the nuances of a world that had diverged from its origins.
+
+As the conversation continued, the envoy realized that the real tension was not just between factions, but between the official narrative and the lived reality. The Minister of Science was testing them, not just for their knowledge, but for their ability to adapt, to see the world as it was, and to speak truth in a system that valued order over honesty.
+
+The envoy left the meeting with a new perspective, a sense of the colony’s complexity and the challenges of diplomacy in a world that had changed in ways that the briefings could not capture. They were not just an observer, but a participant in a story that was still being written.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,5 @@
+The answer is accurate. It defines superposition, gives concrete examples, and separates the single-system idea from the multi-system correlation of entanglement. The structure is clear and the length is suitable.
+
+One phrase is loose. Saying that measuring one particle "instantly influences" the other is a common shorthand, but entanglement produces correlations that cannot be used to send a signal, and the answer does not make that clear. It also does not mention Bell test experiments or the no-communication point, which would deepen the explanation.
+
+Rating: [[7]]

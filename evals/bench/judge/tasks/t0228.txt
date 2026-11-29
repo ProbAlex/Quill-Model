@@ -1,0 +1,15 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Which methods did Socrates employ to challenge the prevailing thoughts of his time?
+
+[The Start of Assistant's Answer]
+Socrates challenged prevailing thoughts primarily through the Socratic method, a form of cooperative dialogue designed to expose contradictions in common beliefs. He used questioning to force interlocutors to examine their own assumptions and reveal inconsistencies in their reasoning. By doing so, he dismantled dogma and encouraged critical thinking rather than accepting traditional authority at face value.
+
+He also employed irony, often appearing ignorant to draw others into a discussion where they would eventually realize their own lack of knowledge. This approach, combined with his focus on ethics and self-examination, shifted the focus from external facts to internal moral understanding. Ultimately, his methods aimed to move people away from inherited traditions and toward a more rigorous, self-reflective inquiry.
+[The End of Assistant's Answer]

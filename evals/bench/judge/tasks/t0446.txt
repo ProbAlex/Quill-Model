@@ -1,0 +1,147 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP entry about a series of identical unmarked doors appearing in abandoned buildings worldwide that lead to a massive, architecturally impossible archive. Documents within reference a previous global civilization destroyed by an unspecified containment failure. Foundation researchers discover references to their own organization under a different name, including personnel files for current staff dated centuries ago. Include exploration logs revealing sections of the archive actively being removed by entities resembling hazmat teams who flee when approached, and evidence that O5 Council members have visited the archive without authorization.
+
+Third person (exploration team perspective) with recovered document excerpts.
+
+Some doors appear more weathered than the building they’re in, as though older. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+**Item #: SCP-XXXX**
+
+**Object Class:** Euclid
+
+**Special Containment Procedures:** All known instances of SCP-XXXX are to be secured with 2mm steel plates and marked with standard Euclid-class warning signage. Personnel are not permitted to enter SCP-XXXX without authorization from Level 4 personnel and the O5 Council. Any incidents involving SCP-XXXX are to be reported to the Foundation immediately, and any personnel attempting to enter SCP-XXXX without authorization are to be detained and investigated.
+
+**Description:** SCP-XXXX consists of a series of identical unmarked doors that have appeared in various abandoned buildings worldwide. These doors lead to a massive, architecturally impossible archive that contains documents referencing a previous global civilization destroyed by an unspecified containment failure. The documents within the archive reference the Foundation under a different name, including personnel files for current staff dated centuries ago.
+
+**Exploration Log Entry #1:**
+
+*Date: 19██.██.██*
+
+*Location: ███, ███*
+
+*Personnel: Agent ████████, Agent ████████*
+
+*Objective: To document and secure SCP-XXXX-███.*
+
+*Entry:* Upon arrival at the site, Agent ████████ and Agent ████████ observed the door leading to SCP-XXXX-███. The door was identical to other known instances of SCP-XXXX and appeared more weathered than the building it was located in, as though older. The agents proceeded to secure the door with steel plates and mark it with warning signage.
+
+*Entry:* During the securing process, Agent ████████ noticed a small, unmarked symbol on the door. This symbol was identical to the Foundation logo but slightly altered. Further investigation revealed that the symbol was a known code for a previous Foundation classification. Agent ████████ and Agent ████████ were unable to determine the meaning of this symbol and decided to report it to the Foundation.
+
+**Exploration Log Entry #2:**
+
+*Date: 19██.██.██*
+
+*Location: ███, ███*
+
+*Personnel: Agent ████████, Agent ████████, Agent ████████*
+
+*Objective: To investigate SCP-XXXX-███.*
+
+*Entry:* Agent ████████, Agent ████████, and Agent ████████ entered SCP-XXXX-███ with the intention of investigating the documents within. Upon entering, the agents observed a vast, architecturally impossible archive with countless shelves and pillars. The documents within the archive were in a language that was unrecognizable to the agents, but they were able to identify references to the Foundation and personnel files for current staff dated centuries ago.
+
+*Entry:* During their investigation, the agents observed several sections of the archive being actively removed by entities resembling hazmat teams. These entities were wearing full-body protective suits and appeared to be working quickly and efficiently. When approached by the agents, the entities fled, leaving behind their equipment and documents.
+
+*Entry:* Agent ████████ noticed that the entities were wearing a symbol identical to the Foundation logo but slightly altered. This symbol was the same as the one found on the door leading to SCP-XXXX-███. The agents decided to continue their investigation and document their findings.
+
+**Recovered Document Excerpt:**
+
+*Source: SCP-XXXX-███*
+
+*Excerpt:* "...the Foundation, also known as █████████, was established in 19██ to investigate and contain anomalous phenomena. The Foundation's primary objective is to prevent the spread of anomalous phenomena and ensure the safety of humanity."
+
+**Exploration Log Entry #3:**
+
+*Date: 19██.██.██*
+
+*Location: ███, ███*
+
+*Personnel: Agent ████████, Agent ████████, Agent ████████, Dr. ████████*
+
+*Objective: To investigate SCP-XXXX-███.*
+
+*Entry:* Agent ████████, Agent ████████, Agent ████████, and Dr. ████████ entered SCP-XXXX-███ with the intention of investigating the documents within. Upon entering, the agents observed a vast, architecturally impossible archive with countless shelves and pillars. The documents within the archive were in a language that was unrecognizable to the agents, but they were able to identify references to the Foundation and personnel files for current staff dated centuries ago.
+
+*Entry:* During their investigation, the agents observed several sections of the archive being actively removed by entities resembling hazmat teams. These entities were wearing full-body protective suits and appeared to be working quickly and efficiently. When approached by the agents, the entities fled, leaving behind their equipment and documents.
+
+*Entry:* Dr. ████████ noticed that the entities were wearing a symbol identical to the Foundation logo but slightly altered. This symbol was the same as the one found on the door leading to SCP-XXXX-███. The agents decided to continue their investigation and document their findings.
+
+*Entry:* Upon closer examination of the documents, the agents discovered evidence that O5 Council members have visited the archive without authorization. The documents contained references to O5 Council meetings and personnel files for current O5 Council members dated centuries ago.
+
+*Entry:* The agents reported their findings to the Foundation and requested further authorization to investigate SCP-XXXX-███. The O5 Council approved the investigation and assigned Agent ████████ and Agent ████████ to lead the team.
+
+**End Log.**
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

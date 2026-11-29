@@ -1,0 +1,5 @@
+The response gives a five-step workflow with a short introduction and a closing note on key considerations. The steps are logical and in a sensible order: site assessment and load analysis, component selection, system integration, safety and compliance, and testing and commissioning. Each step names the relevant items, such as flat-plate or evacuated-tube collectors, a heat exchanger, a storage tank, a pump, pressure relief valves and expansion tanks. The response also ties the design to the building's roof pitch, shading and daily hot water demand.
+
+The content is generic in places and omits several points that matter for a residential system. It does not mention freeze protection, which is essential in cold climates, or backup heating for cloudy periods. It does not address water quality or legionella control for stored hot water, and it does not give any sizing rule or example. The commissioning step is also thin, since it does not mention pressure testing or the commissioning checklist. The answer is accurate and well organized, but it reads as a checklist rather than a worked design method.
+
+Rating: [[7]]

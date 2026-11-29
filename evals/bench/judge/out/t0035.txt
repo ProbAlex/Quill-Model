@@ -1,0 +1,3 @@
+The response correctly identifies the input as classical Chinese and gives a fluent, polished English rendering with a literary tone. The two lines capture the sense of the original: the sash loosening (the speaker wasting away) and the willingness to suffer for the beloved. "Grow weary" is a weak rendering of 憔悴, which connotes being haggard or wasted away, and "sacrifice my peace" adds a meaning not in the source. The closing offer to adjust the phrasing goes slightly beyond the user's request to "focus solely on providing corrections and improvements." Overall a helpful and accurate answer with minor lexical imprecision.
+
+Rating: [[7]]

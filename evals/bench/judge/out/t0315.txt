@@ -1,0 +1,12 @@
+The task is to extract the main character, book, author, and year for each of three texts, one book per line, in the format "main character, book, author, year of publication."
+
+The assistant's output has three lines in the requested format:
+- Harry, Harry Potter and the Philosopher's Stone, J.K. Rowling, 1997
+- Frodo Baggins, The Lord of the Rings: The Fellowship of the Ring, J.R.R. Tolkien, 1954
+- Zylo, The Prism Galaxy Chronicles: The Awakening of the Starcaster, L.E. Starlighter, 2028
+
+Each line matches the source text. The field order is correct, the names and titles are copied accurately, and the years match the passages. The response has no preamble or extra text, which suits a extraction task. It does not comment on the 2028 date in item c, which is the only unusual value. The prompt asked for extraction, not verification, so that omission is acceptable.
+
+The response is accurate and follows the format exactly. It is minimal and gives no explanation, which the format does not require. The score is high for correctness and format compliance.
+
+Rating: [[9]]

@@ -1,0 +1,175 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hell is Other Demons
+
+Write a day in the life short story. Lucifer morningstar's on again/ off again relationship with Lilith is currently in the "off again" stage, though the cycle may be coming around as Lilith has been stopping by for reasons other than purely violent ones, and Lucifer has been increasingly lonely. Write a day in the life of this power couple, with elements of dark comedy & fantasy. Use understated irony & absurdity by merging the black immorality and everyday business of running hell, against relatable domestic relationship drama. Take cues from Neil Gaiman. Lucifer’s pet hellhound won’t stop chewing on the iron throne’s leg, adding to the tension. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The throne creaked under Lucifer’s weight, a sound that felt less like ancient tectonics and more like a bad knee. He leaned back, arms crossed, and watched his reflection—half god, half tired landlord—in the polished obsidian.
+
+"Stop it," he said to the hellhound, which was currently gnawing the front leg with the focus of a creature that had been promised a steak.
+
+The hound, a smoldering wolf with too many eyes, ignored him.
+
+"You’re a monster," Lucifer told it.
+
+"I’m a pet," the hound seemed to argue, though it had no voice, just a low, vibrating growl that echoed the throne’s groan.
+
+Lucifer sighed, a sound that sounded suspiciously like frustration. He flipped his phone—a device that looked like a sleek, black crystal—and saw a notification from Lilith.
+
+*Thinking about you,* it said.
+
+He stared at the message for a long moment. The "off again" stage of their relationship had a way of feeling less like a breakup and more like a chore. He’d spent the morning negotiating with demons over a disputed border, and now he was stuck watching a dog destroy his throne.
+
+"Okay," he said to the hound. "You’re going to stop."
+
+The hound didn’t.
+
+A shadow moved in the corner of the room. Lilith appeared, not as a terrifying queen, but as someone who looked like she’d had a long day. She wore a silk robe that was a little too tight in the shoulders and had a smudge of ash on the collar.
+
+"You’re avoiding me," she said.
+
+"I’m not avoiding you. I’m managing a crisis."
+
+"You’re managing a dog."
+
+"It’s a hellhound. It’s a crisis."
+
+Lilith walked over and sat on the cushion next to him. She didn’t touch him, but she didn’t leave either. The air between them was thick with the tension of a relationship that had been reduced to a series of negotiations.
+
+"The border dispute is resolved," she said.
+
+"It’s a temporary resolution."
+
+"It’s a resolution."
+
+"The demons are still angry."
+
+"They’re always angry. That’s the job."
+
+Lucifer laughed—a short, sharp sound that was almost a cough. "You sound like a manager."
+
+"I am a manager. We run hell."
+
+The hellhound barked again, a sharp, metallic noise. Lilith looked down at the dog. "You’re going to ruin the leg."
+
+"I’m going to ruin the leg," Lucifer agreed.
+
+"Then we should get a new one."
+
+"We don’t have a budget."
+
+"We’re gods."
+
+"We’re gods with a budget."
+
+Lilith reached out and scratched the hound’s ear. The hound didn’t stop chewing, but it did lower its head slightly.
+
+"You’re lonely," she said.
+
+"I’m not lonely. I’m busy."
+
+"You’re lonely."
+
+Lucifer looked at her. The irony was thick in the air. They were supposed to be a power couple, but they were just two people trying to survive a Tuesday.
+
+"The cycle is coming around," he said.
+
+"The cycle is coming around," she agreed.
+
+They sat in silence for a moment. The hellhound continued to chew, a persistent, absurd reminder of the domestic chaos that was their life. Lucifer felt a strange sense of relief—not because of the relationship, but because of the shared absurdity.
+
+"I’ll fix the leg," he said.
+
+"You’ll fix the leg?"
+
+"I’ll fix the leg."
+
+"You’re going to fix the leg?"
+
+"I’m going to fix the leg."
+
+Lilith smiled. It was a small, tired smile, but it was enough. The cycle was coming around, and for the first time in a while, it felt less like a burden and more like a shared joke.
+
+The hellhound stopped chewing. Lucifer looked at it. The hound looked back, its eyes glowing with an intensity that was almost human.
+
+"Good boy," Lucifer said.
+
+"You’re a monster," Lilith said.
+
+"I’m a pet," the hound seemed to argue, though it had no voice, just a low, vibrating growl that echoed the throne’s groan.
+
+They sat in the silence, the throne creaking, the dog resting, and the cycle turning.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

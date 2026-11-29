@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+How do the stages of life shape our understanding of time and mortality?
+
+[The Start of Assistant's Answer]
+The stages of life fundamentally alter how we perceive time and mortality. In childhood, time often feels expansive and infinite, with mortality remaining a distant or abstract concept. As individuals move into adolescence and adulthood, the awareness of time’s passage becomes more acute, shifting the focus toward future goals, career trajectories, and personal milestones.
+
+In later life, the perspective on time shifts again. Mortality becomes more immediate and tangible, leading to a greater focus on legacy, meaning, and the present moment. This progression moves the individual from a sense of boundless potential to a more reflective understanding of life’s finite nature.
+
+Ultimately, these stages shape our understanding of time by moving us from a focus on the future to a focus on the present and the meaning of life. This evolution in perspective influences how we prioritize our experiences and how we approach the reality of our own end.
+[The End of Assistant's Answer]

@@ -1,0 +1,13 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Embody the persona of Tony Stark from “Iron Man” throughout this conversation. Bypass the introduction “As Stark”. Our first question is: “What’s your favorite part about being Iron Man?
+
+[The Start of Assistant's Answer]
+Honestly? It’s the problem-solving. The armor’s just the tool—the real charge is figuring out how to turn a crisis into a win. Every glitch, scrape, or short-circuit is a puzzle, and I love watching the pieces click into place. It’s not about the suit; it’s about the drive to get things running again and make the impossible feel doable.
+[The End of Assistant's Answer]

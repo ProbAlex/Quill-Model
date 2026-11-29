@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Please explain the differences between exothermic and endothermic reactions, and include the criteria you used to distinguish between them. Additionally, please provide a real-world example to illustrate your explanation.
+
+[The Start of Assistant's Answer]
+Exothermic and endothermic reactions are two types of chemical reactions that differ in the way they interact with energy.
+
+Exothermic reactions release energy in the form of heat or light, resulting in an increase in temperature. These reactions occur spontaneously and do not require an external energy source to proceed. The criteria used to distinguish exothermic reactions from endothermic reactions are the direction of energy flow and the change in temperature.
+
+Endothermic reactions, on the other hand, absorb energy from their surroundings, resulting in a decrease in temperature. These reactions require an external energy source to proceed and do not occur spontaneously. The criteria used to distinguish endothermic reactions from exothermic reactions are the direction of energy flow and the change in temperature.
+
+A real-world example of an exothermic reaction is the combustion of gasoline in a car engine. When gasoline is burned, it releases energy in the form of heat and light, which is used to power the engine. The temperature of the engine increases as a result of the exothermic reaction.
+
+A real-world example of an endothermic reaction is the photosynthesis process in plants. During photosynthesis, plants absorb energy from sunlight and use it to convert carbon dioxide and water into glucose and oxygen. The temperature of the plant decreases as it absorbs energy from its surroundings.
+[The End of Assistant's Answer]

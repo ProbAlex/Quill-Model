@@ -1,0 +1,118 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Lost & Found in Osaka
+
+Slice of Life / Coming-of-Age: First Connection. Write one scene within a larger story set in Osaka, Japan. A shy, introverted teenager & synthesizer nerd, is browsing the electronics district of Den Den Town. She is drawn to the sound of an electric guitar. A girl, slightly older and radiating confidence, is busking near the entrance to a crowded arcade, playing a blistering rendition of a classic anime theme. The scene takes us through their initial awkward interaction, transitioning into a surprisingly easy conversation. The busker, intrigued by the teenager's quiet intensity and knowledge of music, suggests they grab some sushi at a nearby kaitenzushi (conveyor belt sushi) restaurant. The teenager wears oversized headphones that keep slipping whenever she nods nervously. Write primarily in dialogue, capturing the distinct voices of the two characters: the teenager's hesitant and -- initially -- awkward speech, and the busker's more outgoing and playful tone. 
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The neon of Den Den Town hummed around her, a chaotic chorus of buzzing speakers and flickering signs. Hana adjusted the oversized headphones on her head, pushing them higher so they wouldn't slip down her ears. She was here to find a vintage synthesizer pedal, but the sound of an electric guitar—sharp, distorted, and desperate—cut through the noise.
+
+"You're playing that like it owes you money," a voice called out from behind the arcade entrance.
+
+Hana froze, staring at the girl—maybe seventeen, maybe eighteen, leather jacket worn loose over a graphic tee, a guitar slung across her shoulders like it was an old friend. "Sorry?"
+
+"The theme. You're doing it with feeling." The busker didn't stop playing; her fingers flew across the fretboard, a blur of motion. "It's not just notes. It's a mood."
+
+Hana shifted her weight, the headphones sliding down. "I mean... I like it."
+
+"Good. You're not just admiring the equipment." The girl glanced up, her eyes bright and curious. "What do you think about the distortion? Too much?"
+
+"It's..." Hana fumbled, searching for the right words. "It feels frantic. Like the music is trying to escape."
+
+The busker laughed, a low, warm sound that made Hana's shoulders drop. "Exactly. That's why I keep coming back to it. You want to feel the chaos?"
+
+Hana nodded, the headphones slipping again. "I... I'm kind of a nerd for this stuff."
+
+"I noticed." The busker leaned against a pillar, watching her. "You've got that look—like you're listening to something inside your head."
+
+"It's just... I like the texture of sound. The way it builds." Hana's voice was quieter than she intended. "I'm not really good at talking."
+
+"Then I'm lucky." The busker grinned, her confidence radiating even in the crowd. "You're quiet, but you're not boring. Want to grab some sushi? There's a kaitenzushi place two blocks down. I hear the tuna rolls are insane."
+
+Hana hesitated, the awkwardness of the moment pressing in. "I don't usually do... hangouts."
+
+"But you're here." The busker's tone was playful, not pushy. "And you're listening to the music like it matters. That counts for something."
+
+Hana looked down at her feet, then back up. "Okay, maybe."
+
+"Okay?"
+
+"Yeah." She pulled the headphones back up, though they still slid. "But only if I can keep my phone in my hand."
+
+The busker laughed again, and Hana felt the tension in her chest ease just a little. "Fair. Let's go."
+
+They walked together, the crowd swirling around them, the guitar's energy still echoing in the air. Hana didn't feel like a stranger anymore—just someone who'd found a moment of connection in a loud, noisy place.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

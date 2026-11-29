@@ -1,0 +1,5 @@
+The answer gives a correct recursive Fibonacci program. The base case returns n for n of 0 or 1, the recursive case sums the two preceding values, and the program reads n, prints the result, and compiles as written. It adds a check for negative input, which the reference lacks, and states the exponential cost of the naive recursion and points to iterative or memoised alternatives. The explanation of how the function works is accurate and short.
+
+Compared with the reference, the answer omits the compile-and-run commands. It also does not handle a failed read from std::cin (non-numeric input), and it does not mention integer overflow for large n, which the reference does not mention either. None of these omissions is a correctness error, and the answer's extra input validation is a small improvement.
+
+Rating: [[9]]

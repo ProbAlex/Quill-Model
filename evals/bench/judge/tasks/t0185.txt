@@ -1,0 +1,153 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Prison Strings
+
+Jolyne Cujoh & Makima
+
+Write a story where Jolyne Cujoh (JoJo's Bizarre Adventure) and Makima (Chainsaw Man) cross paths at a supernatural prison facility. Jolyne is immediately suspicious of Makima's falsely sweet demeanor, while Makima is intrigued by Jolyne's Stand ability. Their battle of wits escalates dangerously as Jolyne realizes how manipulative Makima truly is.
+
+**Jolyne Cujoh (JoJo's Bizarre Adventure)**
+Jolyne is the daughter of Jotaro Kujo and the first female JoJo protagonist. Her Stand, Stone Free, allows her to unravel her body into string that she can control. She's hot-headed, foul-mouthed, and doesn't take disrespect from anyone. She was framed for murder and sent to prison. She has a distinctive butterfly tattoo on her arm and wears her hair in two buns. Despite her tough exterior, she's deeply loyal to her friends and family. She can be impulsive but is highly adaptable in battle. She inherited her father's ability to stay cool under pressure but is more emotionally expressive.
+Famous quote: "If there's no Mickey, this shit ain't Disney!"
+
+**Makima (Chainsaw Man)**
+Makima appears as a young woman with auburn hair and ringed yellow eyes. She's the Control Devil who can dominate anyone she considers beneath her (nearly everyone). She maintains a pleasant, soft-spoken demeanor that masks her manipulative, cold nature. She can create contracts with humans and devils, often exploiting their desires. She's obsessed with Chainsaw Man and wants to control him. She keeps numerous people and devils as pets on leashes. She's practically immortal due to a contract with the Prime Minister. She views humans as lesser beings but mimics human emotions perfectly.
+Famous quote: "It's okay. Dogs are supposed to die for their owners."
+
+Third person, present tense.
+
+Chain-link fences within the yard rattle whenever an inmate passes by. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The chain-link fences within the yard rattle whenever an inmate passes by, a sound that has worn grooves into Jolyne Cujoh's bones. She stares at the swaying wires, her two buns bouncing as she shifts her weight. Behind her, a woman in a soft, pale dress—auburn hair, yellow eyes that hold too much amusement—leans against a pillar.
+
+"You look like you're waiting for a verdict," Makima says, her voice smooth as silk.
+
+"You look like you're waiting for something else," Jolyne snaps. "What are you doing here?"
+
+"Just visiting." Makima smiles, and the smile is unsettlingly warm. "I hear you're the one who got away."
+
+Jolyne doesn't answer. Instead, she runs her fingers along her arm, where the butterfly tattoo shimmers. Stone Free hums beneath her skin, a low vibration she can't quite ignore.
+
+"You're not the first to notice," Makima says softly. "They say you unravel. Physically. Into threads."
+
+"So?"
+
+"So I've never seen anyone do that." Makima's gaze drifts to Jolyne's hands, then back to her face. "I'm curious."
+
+"Curiosity is a luxury," Jolyne says. "I'm not in the mood for games."
+
+"Then let's not play." Makima adjusts her collar, and Jolyne notices the way her eyes flicker—not with fear, but with calculation. "I'm not here to hurt you. I'm here to observe. And perhaps, if the situation allows, to make a contract."
+
+"A contract." Jolyne laughs, but it's thin. "You sound like a salesman with a death wish."
+
+"I sound like someone who's done this before." Makima's smile widens. "You're a prisoner. You're framed. You have a Stand that could end this place in seconds. But you're not going to use it, are you?"
+
+"I don't know what you mean."
+
+"Because you're loyal." Makima's voice drops. "To Mickey. To your friends. To people who can't protect themselves. And that's the problem."
+
+Jolyne's jaw tightens. She feels Stone Free strain, the threads beneath her skin pulling taut.
+
+"You're not going to use it," Makima repeats, "because if you do, you'll lose them. And you'll regret it."
+
+The yard falls silent. The fences rattle again, and a distant guard shouts something unintelligible. Jolyne's hands clench into fists.
+
+"You're not just a prisoner," Makima says, stepping closer. "You're a symbol. A warning. And I'm interested in how you'll choose."
+
+"I don't care what you want," Jolyne says, but her voice wavers. "I care about getting out."
+
+"That's a start." Makima's eyes gleam with something almost like respect. "But it's not enough."
+
+Jolyne's fingers twitch. Stone Free pulses, and she realizes—too late—that she's already reacting. Makima isn't just observing. She's testing.
+
+"You're not just curious," Jolyne says. "You're manipulating."
+
+"Is that wrong?" Makima asks, and her voice is gentle. "Everyone is."
+
+The fences rattle again. Jolyne feels the weight of Makima's gaze, and she hates how much it unsettles her.
+
+"What do you want?" she asks.
+
+"To understand you." Makima's smile doesn't waver. "And perhaps, if you're willing, to give you something better than what you have."
+
+Jolyne's fingers twitch again. Stone Free hums, and she feels the pull of the threads beneath her skin—not just as power, but as a choice.
+
+"I don't know," she says, and her voice is honest. "I don't know what I want."
+
+Makima's eyes widen, and for a moment, the mask slips. "Then let's find out."
+
+The fences rattle. The yard holds its breath. And Jolyne realizes—just as Makima does—that the game has already begun.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

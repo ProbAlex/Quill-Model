@@ -1,0 +1,331 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. The story is to be set in Cardiff. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The creaky floorboards groaned beneath the weight of a man who was clearly not used to this type of setting.
+
+"You're closed," he said, leaning against the counter and staring at the sign that read "CLOSED."
+
+"No, I'm not closed. I'm just closed to the public." The bookstore owner, Gwenda, looked up from the book she was reading. She was wearing a tweed skirt and a cozy cardigan, and she had a fringe of dark hair that fell over her forehead. She was not particularly tall, but she had a regal bearing that made her seem much taller than she was.
+
+"Why are you closed to the public?" the man asked, his voice a little too loud for the small space.
+
+"Because I'm not open to the public." Gwenda looked up from her book and smiled. "But you're not the public. You're an actor."
+
+The man's eyes widened. "You know who I am?"
+
+"Everyone knows who you are." Gwenda smiled and gestured toward the counter, where a few books were stacked. "But you're not here for the books. You're here to escape the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled and gestured toward the door. "You're not going to leave because you're afraid of the paparazzi."
+
+The man let out a sigh and sat down on a stool. "I need a break. I need to be alone."
+
+"You can be alone here," Gwenda said. "But you can't be alone with me."
+
+The man snorted. "You're not the one I need to be alone from."
+
+"No," Gwenda said. "But you're the one I need to be alone from."
+
+The man looked up from the book he was reading, and his eyes widened. "What do you mean?"
+
+"I mean that you're a famous actor, and you're here in my bookstore, and you're not going to leave." Gwenda smiled
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

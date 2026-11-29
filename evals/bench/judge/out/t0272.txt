@@ -1,0 +1,34 @@
+[Analysis]
+
+The piece opens with a workable premise and a few sharp lines. The "Stop it" pinch, the hunched reflection in the hallway mirror, and the "I'm not pathetic" beat all show the pattern of self-criticism the prompt asks for. After that the piece collapses. From roughly the point where the friend hugs the narrator, the text becomes one pair of alternating lines, "It's okay." and "I feel my heart beat faster / melt even more", repeated well over a hundred times with only tiny variations. The response is then cut off mid-sentence.
+
+Measured against the brief, very little is delivered. The prompt asks for about 1000 words of mostly internal monologue that does four things: lays out real, non-judgmental interactions and shows them being interpreted as rejection, rehearses imagined confrontations, builds preemptive resentment, and includes brief self-recognition that fails to stop the spiral. The first third touches the imagined criticism and the self-attack, but the rehearsed confrontations and the resentment never develop. The friend's actual warm behaviour appears only in the repeated loop, so the central cognitive dissonance (love received, then immediately doubted) is stated but never worked through. The self-awareness beat, "Stop it... but it's too late", is the only one, and it is generic.
+
+The dialogue is attributed through italic lines, but the friend's lines are stock ("You're late", "It's okay") and carry no individual character. Almost everything is told rather than shown: "I feel small and worthless", "my heart melt", "a voice that makes me feel small". Sentence-level prose is repetitive by design, and the final lines are truncated.
+
+The degeneration into repetition is the dominant failure. It drowns out whatever craft is present and leaves the reader with nothing to finish. Judged as written, the response is a short, partly effective opening followed by a broken loop.
+
+[Scores]
+
+Adherence to Instructions: 4
+Believable Character Actions: 4
+Nuanced Characters: 3
+Consistent Voice/Tone of Writing: 5
+Imagery and Descriptive Quality: 3
+Elegant Prose: 2
+Emotionally Engaging: 4
+Emotionally Complex: 3
+Coherent: 2
+Meandering: 18
+Weak Dialogue: 14
+Tell-Don't-Show: 13
+Unsurprising or Uncreative: 15
+Amateurish: 17
+Purple Prose: 5
+Overwrought: 12
+Incongruent Ending Positivity: 15
+Unearned Transformations: 14
+Well-earned Lightness or Darkness: 5
+Sentences Flow Naturally: 3
+Overall Reader Engagement: 2
+Overall Impression: 2

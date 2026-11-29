@@ -1,0 +1,91 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. A hallway mirror offers a glimpse of their anxious posture before they turn away. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I keep rehearsing the moment before it happens. The hallway mirror catches me—shoulders drawn tight, jaw set, as if I can stiffen my face into something harder than the person I actually feel inside. My friend, the one I love, has been distant. Not cruel. Not cold in any way I can prove. Just quieter, slower to reply, as if they are carrying something I can't see. I build the scene anyway: they walk in, see me looking too frantic, and something in their expression shifts—a flicker of pity, maybe, or judgment. *You're always like this,* they'd say. *You make everything so heavy.* And my mind answers before they can: *No, you're the one who's pulling away. You're the one who doesn't get it.*
+
+But the actual hallway is ordinary. The light is flat. My hands are steady until I look at them, and then they aren't. I rehearse the confrontation in a voice that sounds righteous and wounded at the same time—*Why do you make me feel like this? Why won't you just tell me what's wrong?*—and then I hear myself asking the quieter question: *What if I'm the problem?*
+
+The fear is enormous and specific. I imagine being rejected and feel it in my chest, a tightening that makes my throat close. I rehearse the conversation so many times that the imagined version starts to feel more real than the one I'm about to have. I rehearse it with my jaw clenched, with a sharpness I don't usually feel, and then I feel ashamed of the sharpness—because it's not fair, not true, not what the person actually seems to want.
+
+When the door opens, the moment is gentle. They look at me with concern, not criticism. They say something small and warm—*Hey, I've missed you, I've been a little off, can we talk?*—and the words land like a hand on my shoulder. I feel the relief, the love, the need to be held and understood. Then the pattern reasserts itself. *Maybe they're being nice because they feel sorry for me. Maybe the warmth is a performance. Maybe I'm imagining it.*
+
+The cognitive dissonance is dizzying. I want to believe the love is real, and I want to believe it isn't. I want to interrupt the cycle—*I'm not going to do this again, I'm going to ask them honestly, I'm going to trust the feeling*—and then the imagined rejection pulls me back, and the rehearsal begins again. The mirror shows me an anxious posture, a person bracing for something that isn't there. I turn away from it, not because the feeling is gone but because the feeling is too big to look at directly.
+
+I recognize the pattern, briefly. I know the cycle. I know it's protective, not accurate. I know that the imagined criticism is a story I tell myself to survive the possibility of abandonment. But the story is compelling. It's vivid, it's dramatic, it feels true in a way the gentle truth doesn't. So I keep rehearsing, keep bracing, keep feeling the desperate need to be validated and the immediate doubt about whether the validation is real. The struggle is not that I don't see the pattern. It's that the pattern is more gripping than the honesty, and I keep choosing it, over and over, because it feels safer than the alternative.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

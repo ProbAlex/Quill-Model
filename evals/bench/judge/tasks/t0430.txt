@@ -1,0 +1,117 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Therapeutic Boundaries"**
+
+Write a first-person narrative from the perspective of a former professional athlete undergoing mandatory physical therapy after a career-destroying injury, harboring resentment toward recovery itself. Their physiotherapist is not only unnervingly attractive but also a former training partner from their competitive days who has successfully transitioned to a new career while the protagonist's identity remains shattered.  We'll lean into the sexual tension of the scene by having her be attracted to him, but both of them attempting to maintain mental distance while being in physical contact as he shows her stretches & movements & manipulates her body, navigating the thresholds of pain.
+
+This scene MUST maintain complete physical coherence—every movement, stretch, and manipulation must be anatomically precise and spatially consistent. Paint an exceptionally vivid sensory picture through detailed attention to pain thresholds, involuntary responses to touch. Capture the suppressed, flaring tension of physical proximity, touch, and the controlled infliction of uncomfortable movements.
+
+Physical clarity is essential — readers must understand exactly what is happening with the body during each therapeutic technique. A wall-mounted diagram of human musculature looms over the treatment table. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I flinch when the therapist reaches for my shoulder. The diagram above the table shows the deltoids as a neat, peach-colored fan of muscle fibers, but in my body they are knots of fire. She's wearing a crisp white scrub top that fits too well, and she smells like eucalyptus and something sharper.
+
+"Look at the diagram," she says. Her voice is soft, almost apologetic, but her eyes are on my shoulder.
+
+I follow her gaze. The deltoids are drawn in neat layers, the anterior fibers fanning forward, the posterior ones sweeping back. She's right. It's cleaner than reality.
+
+"Now show me," she says.
+
+I lift my arm. The movement is clumsy, my shoulder catching on something deep. She watches, her gaze drifting to my collarbone, and I feel the heat of her attention.
+
+"Good," she says. "Now push it back."
+
+I push, and the pain flares. It's sharp, a line of electricity from my neck to my elbow. I breathe through it. She's close now, her hand on my upper back, and I can feel the warmth of her fingers against my skin.
+
+"Hold it there," she says.
+
+I hold. The diagram above me shows the posterior deltoids, the rotator cuff, the scapula. I can't see them, but I can feel them. They are tight, they are swollen, they are screaming.
+
+"Breathe," she says.
+
+I breathe. She's still there, her hand on my back, and I can feel the tension in her fingers. I want to tell her to stop, but I don't. I'm stuck in this room with her, and the diagram above me is a lie.
+
+"Okay," she says. "Now let it go."
+
+I let it go. The pain recedes, but the tension doesn't. She's still there, her hand on my back, and I can feel the heat of her attention.
+
+"Good," she says. "Now let's move to the next one."
+
+I don't want to move to the next one. I want to leave this room, to escape the diagram, the pain, the heat of her attention. But I'm stuck here, and she's still there, her hand on my back, and I can feel the tension in her fingers.
+
+"Okay," she says. "Now let's move to the next one."
+
+I don't want to move to the next one. I want to leave this room, to escape the diagram, the pain, the heat of her attention. But I'm stuck here, and she's still there, her hand on my back, and I can feel the tension in her fingers.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

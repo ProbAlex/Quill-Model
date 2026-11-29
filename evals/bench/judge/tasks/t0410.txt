@@ -1,0 +1,97 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Describe a specific challenge or hardship the lighthouse keeper faces in his daily life. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+October 3rd, 1893
+
+Dear Mother,
+
+I hope this letter finds you well. I have been writing to you less often than I would like, but the work has been demanding and my time is limited. I wanted to let you know that I am still alive and that I am doing my best to cope with the isolation of my posting.
+
+The light is very important and I take my duties very seriously. The work is hard and the weather is often bad, but I am grateful for the opportunity to be a part of something so vital. I know that you must miss me and I want you to know that I miss you too. I am trying to stay positive and find ways to make the best of my time here.
+
+I have been thinking about the things you always told me about the importance of family and community. I know that I am far away from you and the rest of the family, but I am trying to find ways to stay connected. I have started writing to you more often and I am hoping to receive some letters from you soon. I want to hear about your life and how things are going. I also want to know if there is anything I can do to help.
+
+The isolation is a challenge, but I am determined to make it through. I know that you and the family are worried about me and I want you to know that I am doing my best. I am grateful for your love and support and I will always cherish the memories we have together.
+
+I hope this letter finds you well and that you are able to find some comfort in the midst of your own struggles. I will continue to write to you as often as I can and I hope that you will continue to write to me. I want to hear about your life and how things are going. I am always here for you, no matter where I am.
+
+Love,
+
+[Your Name]
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

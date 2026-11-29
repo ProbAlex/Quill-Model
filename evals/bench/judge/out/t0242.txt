@@ -1,0 +1,3 @@
+Explanation: The response selects option c, which matches the reference answer. It gives a sound reason: a group has surrounded a student and is taking control of her belongings, which is a clear pattern of bullying. It also rules out the other three options briefly and correctly (normal play, a minor disagreement, and a rule violation that is not bullying). The answer is short, but the question is a simple one and the reasoning is adequate.
+
+Rating: [[9]]

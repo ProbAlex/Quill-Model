@@ -1,0 +1,193 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi (Author style: Asimov)
+The Azra Gambit
+Colonial mars is being mined by corporations who take leases on indentured labourers. The thing they are mining is Azra, a recently discovered exotic metal which accelerates radioactive decay to such a rate that it is greatly sought after for interstellar drives and weapons alike. This has created both a gold rush and an arms race as various interests vie for control and endeavour to unlock Azra's secrets. The story follows Arthur Neegan, a first generation settler and mining engineer. Upon discovering that his unassuming plot sits atop an immense Azra vein, he is subjected to a flurry of interest and scrutiny. Write the next chapter in this story, in which an armed retinue descends on Arthur's home and politely but forcefully invites him to a meeting with some unknown party off-world. The insignia look like that of the Antares diplomatic corp -- diplomatic in name only. Arthur finds himself in the centre of a political tug of war. The chapter involves a meeting with this unknown party, who makes Arthur an offer. The scene should be primarily dialogue, interspersed with vivid description & scene setting. It should sow hints of the larger intrigue, stakes & dangers. Include Asimov's trademark big-and-small-picture world building and retrofuturistic classic scifi vibe. The chapter begins with Arthur aboard the transfer vessel, wondering just what he's gotten involved in.
+
+Arthur keeps adjusting his collar, unused to the formal attire he was instructed to wear. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Arthur keeps adjusting his collar, unused to the formal attire he was instructed to wear. He feels like a fish out of water, and his mind is racing with a myriad of questions and doubts. He is a mining engineer, not a diplomat, and he is far from certain that he can handle the pressure that this meeting will bring.
+
+He sits alone in his cabin, staring at the ceiling and trying to calm his nerves. The transfer vessel rumbles and groans, as it travels through the blackness of space. Arthur's thoughts drift to the events that led him to this point. He has always been a curious and adventurous man, but he has never been so close to the center of a political storm. He is not sure what to expect, but he knows that he must be prepared.
+
+As the vessel approaches its destination, Arthur's thoughts become more focused. He knows that he has a choice to make, and he must make it quickly. He is not sure what the offer will be, but he knows that it will be tempting. He knows that he must resist the temptation, and he knows that he must stand by his principles.
+
+As the vessel docks, Arthur feels a sense of relief. He has made it this far, and he knows that he can handle whatever comes next. He steps out into the corridor, and he feels a sense of anticipation. He is not sure what to expect, but he knows that he must be ready.
+
+As he walks down the corridor, Arthur passes a group of uniformed guards. They are armed and alert, and they do not seem to be friendly. Arthur wonders if they are there to protect him, or to keep him in line. He feels a sense of unease, but he knows that he must remain calm.
+
+He reaches the door to the meeting room, and he pauses for a moment. He takes a deep breath and tries to calm his nerves. He knows that he must be prepared for whatever comes next. He knocks on the door, and a voice from the other side says, "Come in."
+
+Arthur enters the room, and he is immediately struck by the opulence of the setting. The walls are lined with marble, and the floor is covered in plush carpeting. There are several large windows that offer a panoramic view of the city below. The room is filled with people, and they all seem to be dressed in formal attire. Arthur feels out of place, but he knows that he must be respectful.
+
+He walks towards a long table that is set up in the center of the room. There are several chairs around the table, and several people are already seated. Arthur takes a seat at the end of the table, and he feels a sense of anticipation. He knows that this is where the real meeting will take place, and he knows that he must be prepared.
+
+The man at the head of the table stands up, and he gestures for Arthur to sit down. Arthur sits down, and he feels a sense of relief. He knows that he has made it this far, and he knows that he can handle whatever comes next.
+
+The man at the head of the table introduces himself as Mr. Antares, and he says that he is here on behalf of the Antares Diplomatic Corp. He says that they are interested in Arthur's discovery of the Azra vein, and they would like to make him an offer.
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He listens intently as Mr. Antares speaks.
+
+Mr. Antares says that the Antares Diplomatic Corp is interested in acquiring the Azra vein, and they are willing to offer Arthur a significant sum of money in exchange for his cooperation. He says that the Antares Diplomatic Corp is a powerful and influential organization, and they have the resources to make the most of this discovery.
+
+Arthur feels a sense of temptation. He knows that the offer is significant, and he knows that it could change his life. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next.
+
+He says, "I appreciate the offer, but I am not interested in selling my discovery. I have always believed in the importance of the Azra vein, and I believe that it should be used for the benefit of all."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used for the benefit of all, and I am not willing to sell it for personal gain."
+
+Mr. Antares looks at Arthur, and he says, "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization. We have the resources to make the most of this discovery, and we can ensure that it is used for the benefit of all."
+
+Arthur feels a sense of unease. He knows that he has been in the middle of a political tug of war, and he knows that he must be prepared for whatever comes next. He says, "I appreciate your offer, but I am not interested in selling my discovery. I believe that it should be used
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

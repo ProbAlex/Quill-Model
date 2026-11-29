@@ -1,0 +1,7 @@
+The user asked for a grammar-corrected version of a deliberately ungrammatical paragraph. The response returns a corrected paragraph that fixes most of the errors: "remembre" becomes "remember," "where is her purse" becomes "where her purse was," "I thinks" becomes "I think," "he's say" becomes "he says," "he are not sure" becomes "he isn't sure," "looking" becomes "look," and "Did you found it?" becomes "Did you find it?" The dialogue punctuation is repaired and the sentence boundaries are sensible.
+
+The response has two problems. First, the corrected text still contains "but there's no sure," which is ungrammatical. The response's own note says this phrasing is awkward and offers "I'm not sure" as the natural version, but the corrected paragraph itself was not updated. A grammar correction that leaves a known error in the main text and points to the fix only in a note is a real miss. Second, the note about "ain't" is helpful but the response also changed "ain't" to a neutral form in the main text without explaining that choice clearly. That is a reasonable call, but it is only half-explained.
+
+The extra commentary is useful and short, and it gives the user a choice about register. Overall the answer is helpful and mostly accurate, but it does not fully deliver a grammatically correct paragraph.
+
+Rating: [[6]]

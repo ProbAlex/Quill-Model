@@ -1,0 +1,125 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Fok Horror: Útiseta
+
+Write a chapter set in rural northern Sweden in the mid-1990s. Linnea, a teenage girl from Stockholm, has reluctantly moved to a small village with her parents after her father's job transfer. She's befriended Astrid, a local girl who claims her grandmother taught her ancient practices passed down through generations. Astrid has been introducing Linnea to "midnight games" that involve old rituals, convincing her they can use them to learn classmates' secrets or influence their behavior. Tonight, Astrid has convinced Linnea to participate in Útiseta—sitting out on an ancient burial mound at midnight to "receive knowledge from beyond." The chapter focuses on this single midnight excursion, the ritualistic preparations, Astrid's matter-of-fact instructions that mix teenage rebellion with eerily specific traditional elements, and the mounting tension as Linnea becomes increasingly uncertain whether they're simply scaring themselves or if something is actually responding to their presence. The narrative should maintain ambiguity about whether the strange occurrences are supernatural or psychological, while establishing the dangerous line they're crossing by treating ancient practices as entertainment.
+
+First person, past tense, told as Linnea's recollection of events in the present day (though this device should be largely transparent). 1000 words.
+
+Thick mist clings to the edges of the burial mound, glowing under moonlight. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I remember the mist like a held breath. It clung to the edges of the burial mound, thin and luminous, the way fog does in the north when the cold hasn't yet decided what kind of night it wants to be. Linnea—no, I was Linnea then, and the girl I was had already decided that Astrid's invitations were games. I'd told myself that. I still tell myself that.
+
+We left the house just after ten. The village had gone quiet in the particular way of places that are small enough to feel like a single held breath—no cars, no voices, only the wind working around the eaves of the cabins. Astrid walked slightly ahead, her hood pulled low, and she didn't look back. She didn't need to. She knew I'd follow.
+
+"You'll be fine," she said. "You're just sitting. That's all."
+
+"I'm not sure that's all."
+
+"You'll be fine."
+
+The burial mound stood at the edge of the field, a low ridge of earth that had outlasted the village it sat beside. Astrid called it Útiseta—the old word, the one her grandmother used, she said, the one that meant sitting outside, receiving something that wasn't meant to be asked for directly. I'd asked her what it meant and she'd shrugged. "It means you go out there and you don't run."
+
+We sat on the grass at the base of the mound, shoulders nearly touching. Astrid had brought a small pouch, and she opened it with the calm of someone who'd done this before. Inside were a few dried herbs, a small stone, a twist of cloth that smelled of something ancient and dry. She didn't explain each item. That was the thing I remember most—how little she needed to explain. She treated the whole thing like a ritual you could do in your pajamas, and that was somehow more frightening than if she'd been dramatic about it.
+
+"Close your eyes," she said. "Not all the way. Just enough."
+
+I did what she said. The mist pressed against my cheek. I could feel the cold through my jacket, and I could feel Astrid's presence beside me—or maybe I imagined it, the way you do when you're trying not to panic. The moonlight came through the fog in a pale sheet, and the mound seemed to hold its shape even though everything around it was dissolving.
+
+"Now think about someone," Astrid said. "Someone you want to know something about."
+
+I thought of a girl in my class, someone whose secrets I'd wondered about for weeks. The thought came easily, which bothered me. It shouldn't have come so easily.
+
+"What do you want to know?" Astrid asked.
+
+I didn't answer. I felt something shift in the air, or maybe that was my own nerves. The mist seemed to thicken around us, and I had the strangest sensation that the mound was listening. Not in a way I could prove, not in a way I could describe to anyone who wasn't standing there, but I felt it. I felt the way you feel when someone is watching you from somewhere you can't see.
+
+"You're doing it wrong," Astrid said, quietly. "You're thinking too hard."
+
+"I'm not sure what else to do."
+
+"You just have to let it come to you."
+
+I sat there. The cold crept in. I thought about my parents, about the transfer, about the way the village had felt like a mistake from the moment we arrived. I thought about the way Astrid had made me feel like I belonged, even if the belonging was built on something I couldn't trust.
+
+Then I heard something. It wasn't a sound exactly. It was more like a vibration, or a pressure change, or the feeling that the air had gone still in a way that didn't make sense. Astrid's hand found mine—or I thought it did. I couldn't tell. The mist was thick enough that I couldn't see her face clearly, and the moonlight was diffuse, and my own mind was racing with questions I didn't want to answer.
+
+"Linnea," she said. "Are you still with me?"
+
+I said yes. I said it more than once. I don't remember how much time passed, or whether I'd heard anything at all, or whether I'd imagined the whole thing. I remember the cold. I remember the way the mist seemed to lean toward us. I remember the way Astrid's voice had stayed calm, even when I couldn't be.
+
+When we finally left the mound, the mist had thinned. The moon was brighter. The village was still quiet, but it felt different—as if the place had noticed us. I don't know what to tell you about what happened next. I know that I felt changed. I know that I didn't tell my parents what we'd done, and that Astrid never mentioned it again, and that I've spent years trying to decide whether I was scared by something real or by my own imagination. I know that the mist clings to the edges of the burial mound, glowing under moonlight, and that I still think about it sometimes.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

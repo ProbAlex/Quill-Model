@@ -1,0 +1,317 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Breaking Formation"**
+
+Write a first-person narrative from the perspective of a street dancer from a rough neighborhood who's won a scholarship to an elite K-pop training academy in Seoul. Desperately out of place culturally and technically, they struggle with a militaristically precise choreography that contradicts everything about their improvisational background. The punishing rehearsal takes place under a famous instructor known for breaking students to remake them, who sees potential in the narrator's raw talent but not their attitude.
+
+This scene MUST maintain complete physical coherence—each dance move, position shift, and spatial relationship must be tracked with precision throughout the studio. Paint an exceptionally vivid kinetic picture through descriptions that capture not just movement but the contrast between the narrator's fluid, expressive style and the mechanical precision demanded. Their internal monologue should reveal culture shock, class anxiety, and the threatening realization that success here might mean losing their authentic movement voice.
+
+Include technical terminology that highlights the collision of street and commercial styles, moments when muscle memory betrays them, and a crucial decision point about whether to conform or rebel. Physical clarity is essential—readers must be able to visualize exactly how bodies move through space, how rhythms align or clash, and how the protagonist's body struggles against unfamiliar discipline. The instructor occasionally snaps a hand fan shut to signal a pause in routine. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The mirrors glare back at me, cold and merciless. I stand at the edge of the white dance floor, my sneakers squeaking on the polished wood. This is the same floor where, in my neighborhood, I’d improvise a cypher with just a circle of friends and the beat of a boombox. Here, the choreography is a series of crisp, angular movements designed to make my body feel like a machine.
+
+"Again," Instructor Lee shouts, her hand fan snapping shut. "From the beginning."
+
+I take a deep breath, feeling the tension in my shoulders. My body remembers the rhythm of the streets—the fluid, expressive movements that flow like water. But here, each step is a calculated move, a precise angle that doesn’t allow for spontaneity. I shift my weight, trying to find the rhythm, but my feet feel heavy, disconnected.
+
+"Feet together," Lee says, her voice sharp. "Knees bent. Shoulders back."
+
+I adjust, but my body keeps slipping back into its old patterns. My arms sway outward, reaching for a melody that doesn’t exist in this choreography. I feel the culture shock wash over me—this place is foreign, a world where every movement is dictated by a metronome of perfection.
+
+"No, no, no," Lee barks. "You’re not dancing, you’re stumbling. Lift your chin, keep your spine straight."
+
+I lift my chin, but it’s a hollow gesture. In my neighborhood, I’d sway with the beat, letting my body tell a story. Here, I’m reduced to a series of poses, a collection of angles and lines. My muscles twitch, unaccustomed to this rigidity.
+
+"Focus," Lee snaps, the hand fan snapping shut again. "You’re here to be remade."
+
+The words sting. Remade? I’ve spent years honing my craft, learning to express myself through movement. But here, my expression is a liability, a weakness to be corrected. I feel the class anxiety creeping in—this is a world that doesn’t understand or value my way of moving.
+
+"Again," Lee commands.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that my body has a story to tell. But the discipline is too strong, a force that demands obedience.
+
+"Again," Lee says.
+
+I take a deep breath, steeling myself. I close my eyes, letting my mind wander back to the streets, to the cyphers where I could be myself. But the discipline is relentless, a force that threatens to erase everything I am.
+
+"Feet together," Lee says.
+
+I snap back to attention, my feet finding their place. But the muscle memory betrays me, my body slipping into its old rhythms. I try to resist, to find the right angles, but it feels like a battle against my own nature.
+
+"Stop," Lee shouts. "You’re not listening."
+
+I stop, my hands clenching into fists. I want to scream at her, to tell her that I’m not a machine, that
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

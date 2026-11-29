@@ -1,0 +1,5 @@
+The first answer is correct. Starting from 38 people at the terminal, the arithmetic (x/2 + 4 - 6 + 8 = 25) gives x = 38, matching the reference.
+
+The second answer is wrong. The question asks for the total money earned by the bus, and the reference counts every passenger who boarded: 38 at the terminal, 4 at the first stop, and 8 at the second stop, for 50 people at $2 each, or $100. The assistant counts only the 38 terminal passengers and states that "the bus carries 38 people," which ignores the 12 people who got on at the stops. The answer of $76 is therefore incorrect, and the response does not acknowledge the stop boardings at all. The method is clear and the arithmetic inside it is right, but the premise it rests on is wrong.
+
+Rating: [[3]]

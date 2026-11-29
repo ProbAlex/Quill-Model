@@ -1,0 +1,7 @@
+The question's second answer is "Suresh was facing north", which is wrong. The reference answer also says north, so it is wrong too and needs correcting.
+
+Working it through: the sun rises in the east and the shadow points west. The shadow falls to Suresh's right, so his right-hand side is west. If you face north, your right hand points east. If you face south, your right hand points west. So Suresh was facing south.
+
+The response's own reasoning contradicts itself. Its first answer says "his right side must be west", which implies facing south. Its second answer then says "If west is on his right, then he must be facing north", which is the wrong inference. The shadow direction in the first answer is correct, but the answer to the second question, which this evaluation focuses on, is wrong and the step that produces it is an error.
+
+Rating: [[2]]

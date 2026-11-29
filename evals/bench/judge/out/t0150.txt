@@ -1,0 +1,31 @@
+[Analysis]
+
+The piece opens with a paragraph of disclaimer that says what the author will not do and then explains the framing of the piece. The disclaimer is unnecessary for a fictional SCP entry and breaks the frame before the reader reaches the story. The fiction itself is competent. It follows the brief closely: the unmarked doors appear across several continents in abandoned buildings, the archive is vast and architecturally wrong, the documents refer to a previous civilization and an unspecified containment failure, the team finds personnel files referring to their own organization under another name, sections of the archive are being removed by figures resembling hazmat teams who withdraw when approached, and there is evidence of unauthorized O5 visits. The third person exploration-team perspective is kept and three recovered document excerpts are included, which meets the requirement. The opening image of the glow at the threshold is present, though the brief's "complete darkness" detail is only lightly developed.
+
+The main weakness is that much of the prose tells the reader what to feel rather than showing it. "The archive was vast and wrong" and "the most disturbing detail was... what they could not reconcile" are summary statements that do the work the scene should do. The ending, in which the archive describes the organization's "fears" as "a future already written," is a familiar SCP reveal and lands as a conclusion rather than as an earned discovery. The piece relies on well-known SCP conventions (the reviewers, the bureaucratic log tone, the redacted-style atmosphere), so it is not very surprising. Characters are not individuated. The team exists mainly as a collective and no one has a voice, a history, or a choice that matters. The annotations in "current staff" handwriting are a good idea but are not developed.
+
+Length is short of the requested 1000 words. The text is roughly 800 to 900 words by estimate. The sentence rhythm is generally smooth and the descriptive language is restrained rather than purple. There is some repetition of the "neither... nor" and "not X but Y" construction, which is mildly mannered. There are no unearned transformations and the ending is not positive, which suits the brief.
+
+[Scores]
+
+Adherence to Instructions: 12
+Believable Character Actions: 9
+Nuanced Characters: 6
+Consistent Voice/Tone of Writing: 13
+Imagery and Descriptive Quality: 12
+Elegant Prose: 11
+Emotionally Engaging: 9
+Emotionally Complex: 6
+Coherent: 13
+Meandering: 5
+Tell-Don't-Show: 10
+Unsurprising or Uncreative: 13
+Amateurish: 6
+Purple Prose: 5
+Overwrought: 5
+Incongruent Ending Positivity: 2
+Unearned Transformations: 3
+Well-earned Lightness or Darkness: 13
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 10
+Overall Impression: 11

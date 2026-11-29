@@ -1,0 +1,35 @@
+[Analysis]
+
+The opening three or four paragraphs set the scene competently. Arthur adjusts his collar, feels out of place in formal wear, and sits in a cabin on the transfer vessel, which matches the brief's starting point. The early prose is plain but clear.
+
+After that the text becomes filler. "He knows that he must be prepared" and "he knows that he must be ready" recur across many paragraphs without advancing anything. The brief asked for a scene that is primarily dialogue, but the early sections are almost entirely summary of Arthur's feelings.
+
+The meeting then falls into a loop. The Antares representative's line "I understand your position, but I must remind you that the Antares Diplomatic Corp is a powerful and influential organization" and Arthur's reply "I appreciate your offer, but I am not interested in selling my discovery" alternate roughly two dozen times with the same surrounding sentence about "a political tug of war." The output then stops mid-sentence ("I believe that it should be used").
+
+Measured against the brief, the requirements are largely absent. The armed retinue descending on Arthur's home is never shown. The offer is never made concrete, so the reader does not learn what is being bought or what the stakes are. The Azra vein's wider political context and Asimov-style big-picture world-building do not appear, and nothing evokes the retrofuturistic classic science fiction register. The "Antares" insignia and its diplomatic-in-name-only character are reduced to a name. There is no suspense: the same beat repeats until the text is cut off.
+
+The sentences are readable at the sentence level, but the repetition makes the piece unpublishable in its current form.
+
+[Scores]
+Adherence to Instructions: 4
+Believable Character Actions: 4
+Nuanced Characters: 2
+Consistent Voice/Tone of Writing: 5
+Imagery and Descriptive Quality: 4
+Elegant Prose: 3
+Emotionally Engaging: 3
+Emotionally Complex: 2
+Coherent: 2
+Meandering: 19
+Weak Dialogue: 15
+Tell-Don't-Show: 16
+Unsurprising or Uncreative: 16
+Amateurish: 17
+Purple Prose: 3
+Overwrought: 5
+Incongruent Ending Positivity: 4
+Unearned Transformations: 5
+Well-earned Lightness or Darkness: 3
+Sentences Flow Naturally: 4
+Overall Reader Engagement: 2
+Overall Impression: 2

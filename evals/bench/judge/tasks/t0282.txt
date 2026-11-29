@@ -1,0 +1,179 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Young adult drama
+Gone South
+Taylor is a 16 year old teen with a history of "concerning behavioural patterns" (or that's how the stupid smug school counsellor worded it on the phone call to Mom). It shouldn't be a surprise: When you live in a backwater town in Tennessee, your choices are: a. be mind-fuckingly bored, or b. invent some drama. Two days ago, Taylor came out to their family as trans. This disclosure was *not* in the category of invented drama -- it was, in fact, the real deal, and a long time coming. It didn't go well. The last 48 hours had been pure disaster. In a moment of desperate inspiration, Taylor had decided to get the hell out of dodge. And so an escape plan was hatched and executed within the space of 30 minutes. That was last night. Now Taylor was two states away, having been unceremoniously ejected from their hitched ride in downtown New Orleans. Write the next chapter in Taylor's story as they find their feet in this new environment. Tell the chapter over the course of their first day in New Orleans, in which Taylor meets another runaway with issues and secrets. Taylor navigates this new world, not knowing who to trust or what the dangers are. Write in Taylor's voice, and incorporate their internal monologue as they grapple with intense & conflicting emotions. Also incorporate dialogue with the interesting characters Taylor meets. First person, mixed tense. The strap on Taylor's backpack keeps slipping off their shoulder. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The strap on Taylor's backpack keeps slipping off their shoulder. It's a small, almost ridiculous detail—a fraying nylon strap that reminds me just how exposed I am right now. Two states away from home, and the weight of everything feels like it's trying to pull me back.
+
+I stand on the edge of the crowd in Canal Street, watching the neon lights flicker against the damp air. My hands are shaking, but I won't let anyone see. Two days ago, I told my family who I am. Two days ago, they threw me out. Now I'm here, in a city that feels like it was built to swallow people like me whole.
+
+A voice cuts through the noise. "You look like you need a drink."
+
+I turn. The person is wearing a faded hoodie and has the kind of exhausted energy that makes you wonder what they've already survived. "Do I?"
+
+"Yeah. You look like you've been crying."
+
+"I haven't."
+
+"You have."
+
+I look at the ground. "I have not."
+
+The person laughs, but there's something real underneath it. "Name's Micah. I'm not your friend. But I'm not going to leave you standing here like a lost tourist either."
+
+I want to run. I want to disappear into the crowd and pretend I don't exist. But the strap slips again, and I realize I can't go back to where I came from anyway. So I say, "Okay."
+
+"Okay what?"
+
+"Okay. I'm going to walk with you."
+
+We move through the crowd. The noise is overwhelming—music, laughter, the constant hum of people who have somewhere to be. I don't. Micah doesn't seem to either, but he moves with a kind of practiced ease that suggests he's done this before.
+
+"You're new," he says.
+
+"Yeah."
+
+"You're not the first person I've seen walk into this city like they don't know where they're going."
+
+"What are you doing here?"
+
+"I don't know. I'm not going anywhere."
+
+"That sounds like a bad thing."
+
+"It is."
+
+We stop near a coffee shop that's barely open. The bell above the door chimes, and a woman in an apron looks up at us. "You two need help?"
+
+"We're just looking," Micah says.
+
+"You look like you need more than that," the woman says.
+
+"We're fine," I say.
+
+"You don't look fine."
+
+"I'm fine."
+
+The woman sighs and turns away. Micah watches her go. "She's not wrong."
+
+"She's right," I say.
+
+"What do you want?"
+
+"I don't know."
+
+"That's okay."
+
+The strap slips off my shoulder again. I catch it, but I don't fix it. I'm not ready to be fixed. I'm not ready to be anyone's friend, or anyone's problem. I just want to be somewhere where the air doesn't feel like it's trying to suffocate me.
+
+"Where are you staying?" Micah asks.
+
+"I don't know."
+
+"Do you have any money?"
+
+"Not enough."
+
+"Do you have any ID?"
+
+"I have a school ID."
+
+"That's not going to help you much."
+
+"I know."
+
+"Do you want to talk about it?"
+
+"No."
+
+"Okay."
+
+We walk. The city is loud, but it's also strangely quiet in the way that cities are when you're alone in them. I think about my family. I think about the phone call, the way the school counsellor worded it, the way they made it sound like I was a problem instead of a person. I think about the 30 minutes it took to decide to leave. I think about the 48 hours that followed.
+
+"You don't have to talk," Micah says.
+
+"I don't want to."
+
+"Okay."
+
+But he stays. He doesn't push me, doesn't try to fix me, doesn't treat me like I'm broken. He just walks beside me, and the strap keeps slipping off my shoulder, and I keep catching it, and I keep walking.
+
+By the time we reach the edge of the crowd, the light has changed. The city is still loud, but it feels different. Not better, but different. I don't know what happens next. I don't know if I'll find a place to stay, or if I'll be safe, or if I'll ever feel like myself again.
+
+But I'm here. I'm walking. The strap keeps slipping off my shoulder, and I keep catching it. I keep walking.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

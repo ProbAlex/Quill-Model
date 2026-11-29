@@ -1,0 +1,7 @@
+I am judging only the answer to the second question (the three-term sequence). The recurrence and base cases are right: sequence(3) = 0 + (-1) + (-1) = -2 and the recursion sums the three preceding terms correctly. The code compiles and computes the sequence as specified under its indexing.
+
+The main difference from the reference is indexing. The reference treats n as 1-based (n = 1 gives 0), while the response is 0-based (n = 0 gives 0, n = 1 gives -1). The user said "the first three numbers are 0, -1, -1" and asked for "the nth number," which reads as 1-based, so entering 1 here returns the second term. The response does not state its convention, so a user would likely get an off-by-one result without warning.
+
+The response also has practical gaps. It does not validate input, so a negative n recurses without reaching a base case and overflows the stack. It keeps the naive recursion, which is exponential in n, and does not mention this, while the reference explicitly notes that the loop-based version is more efficient. The explanation is clear, but the answer is less correct and less robust than the reference.
+
+Rating: [[5]]

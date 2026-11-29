@@ -1,0 +1,18 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Which word does not belong with the others?
+tyre, steering wheel, car, engine
+
+[The Start of Reference Answer]
+Car does not belong with the others, as tyre, steering wheel, and engine are all parts of a car, while car is the whole vehicle.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The word that does not belong with the others is "car." The other three words (tyre, steering wheel, and engine) are all parts of a car, while "car" is the whole vehicle itself.
+[The End of Assistant's Answer]

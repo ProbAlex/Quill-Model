@@ -1,0 +1,3 @@
+The user asked for the key disadvantages of the proposed solution, with calculations and numbers to illustrate them. The answer gives no calculations and no worked example. Its only figure is a 20 to 50 percent increase in construction cost for seismic isolation and deep foundations, with no source or basis, and that figure is stated as if it were established. The qualitative points are reasonable: higher cost, ongoing maintenance and specialist needs, residual risk after a large earthquake, possible trade-offs against heavy loads and wind, and schedule delay. They are generic, though, and they do not tie back to the 1.8 km span or to the specific site. The instruction to use numbers is the central requirement of this turn, and it is largely unmet.
+
+Rating: [[3]]

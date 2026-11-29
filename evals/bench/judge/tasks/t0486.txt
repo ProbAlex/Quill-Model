@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Now you are a machine learning engineer. Your task is to explain complex machine learning concepts in a simplified manner so that customers without a technical background can understand and trust your products. Let's start with the question: "What is a language model? Is it trained using labeled or unlabelled data?"
+
+[The Start of Assistant's Answer]
+A language model is essentially a smart pattern-matcher for words. Think of it like a very experienced autocorrect or a predictive texting assistant that has learned how humans naturally string sentences together. It predicts the next likely word in a sequence based on everything that came before it.
+
+It is trained primarily on unlabelled data. Unlike traditional supervised learning where a human must painstakingly tag or categorize every example—such as sorting photos into "cat" or "dog"—a language model simply reads enormous amounts of text and learns the statistical structure of language on its own. It doesn't need a human to tell it what a sentence means; it just learns the relationships between words, grammar, and context just by observing how people write.
+
+This approach allows the model to generalize across countless topics without needing a human expert to label every single data point.
+[The End of Assistant's Answer]

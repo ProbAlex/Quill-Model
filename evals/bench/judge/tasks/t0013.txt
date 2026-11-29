@@ -1,0 +1,115 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Biopunk -- Polymerase Chain Reaction
+
+Write a chapter set in a near-future post-apocalyptic world where corporate genetic engineering was designed with built-in obsolescence—engineered DNA lasting only one generation to maximize profits before societal collapse. Follow a  biohacker working with salvaged equipment to splice viable food crops for their settlement using rapidly degrading genetic material. As world building / window dressing, include details about jury-rigged lab equipment, and the physical toll (and unexpected upsides) of using untested genetic modifications as medicine. The plot of this chapter is centred around a black market contract.
+
+Empty canisters from a defunct biotech giant serve as makeshift reagent containers. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The rain hadn't stopped in months, and the puddles in the alley outside the old warehouse reflected the flickering light of the single bulb strung from a rusted pipe. Inside, the air was thick with the scent of ozone and old electronics. The Biohacker—known on the black market as Splice—sat hunched over a table littered with salvaged components, the only light coming from the glow of a cracked monitor.
+
+Splice adjusted the angle of the monitor, which was propped up on a stack of moldy books. The screen flickered, displaying a series of frantic waveforms and data points. Around them, the lab was a chaotic jumble of jury-rigged equipment. Empty canisters from a defunct biotech giant served as makeshift reagent containers, their labels faded to illegibility. A hand-built centrifuge, its motor sputtering occasionally, hummed in the corner, its spinning arms bathed in the dull red light of a salvaged laser.
+
+Splice muttered something under their breath, a mix of frustration and determination, as they pulled a dripping, plastic bag from a makeshift cooler. Inside was a single, unassuming potato—its skin marred by the scars of the harsh environment. The potato was the key to their latest project, a black market contract that had the potential to change the lives of their settlement.
+
+The settlement, a collection of makeshift homes and tents scattered across the ruins of a once-thriving city, had been struggling with dwindling food supplies for years. The engineered crops that had once flourished under the watchful eye of corporate geneticists were now a distant memory. The DNA, designed to last only one generation before collapsing under its own weight, had left the world with a barren landscape and a desperate population.
+
+Splice's work was dangerous and unpredictable. The genetic material they worked with was unstable, prone to mutations that could either save or destroy the crops. The physical toll of using untested genetic modifications as medicine was high, with Splice often experiencing strange side effects—a heightened sense of smell, a temporary boost in strength, or a vivid, almost hallucinatory connection to the natural world.
+
+The contract, however, was too tempting to refuse. A group of desperate farmers had approached Splice with a proposition: splice the potato's genetic material with the last viable DNA they could find, creating a crop that could withstand the harsh conditions and provide sustenance for the settlement. It was a risky gamble, but the alternative was starvation.
+
+Splice carefully extracted the DNA from the potato, using a salvaged pipette to transfer it into one of the empty canisters. They added a drop of reagent from another makeshift container, watching as the mixture bubbled and fizzed. The genetic material began to shimmer, a faint blue light emanating from the canister.
+
+"Come on," Splice whispered, their voice barely above a murmur. "Come on, come on."
+
+The canister rattled slightly, the vibrations sending a jolt of electricity through Splice's fingers. They gritted their teeth, their vision blurring as the world around them seemed to warp and distort. The hallucinations were becoming more pronounced, a mix of vivid colors and strange sounds.
+
+"Not again," Splice muttered, clenching their jaw. The side effects of the genetic modifications were becoming unbearable, the sensation of the genetic material's instability causing a migraine to blossom behind their eyes.
+
+But Splice pushed through the pain, focusing on the task at hand. They carefully transferred the genetic material into a small, hand-built incubator, adjusting the temperature and humidity with a combination of salvaged sensors and improvised controls. The incubator hummed, a low, steady drone that seemed to calm the chaos inside Splice's mind.
+
+Hours passed, the rain hammering against the warehouse roof, the lights flickering in the rhythm of the storm. Splice worked through the night, their movements slow and deliberate, their mind racing with the countless possibilities and pitfalls of the genetic modifications.
+
+Finally, the incubator's display lit up with a single word: "Success."
+
+Splice let out a long, shaky breath, the relief washing over them in waves. They had done it. The potato had been successfully spliced, its genetic material now capable of surviving the harsh conditions and providing sustenance for their settlement.
+
+Splice carefully removed the potato from the incubator, its skin now smooth and taut, the scars gone. They held it up to the light, the potato glowing faintly from within, a testament to the power of their work.
+
+"You're not done yet," Splice whispered to the potato, their voice barely audible over the rain. "You're just getting started."
+
+The rain continued to pound against the warehouse roof, the world outside a dark, uncertain place. But inside, in the glow of the cracked monitor and the flickering light of the bulb, Splice stood as a beacon of hope, their hands stained with the remnants of the genetic material, their mind racing with the possibilities of the future.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

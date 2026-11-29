@@ -1,0 +1,25 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Explain what's base rate fallacy and list five specific examples of how politicians use it for campaigns.
+
+[The Start of Assistant's Answer]
+The base rate fallacy is a cognitive bias that occurs when people ignore or undervalue the base rate of a particular event or outcome, and instead focus on specific details or anecdotal evidence. This can lead to incorrect conclusions or decisions.
+
+Here are five specific examples of how politicians use the base rate fallacy for campaigns:
+
+1. Ignoring statistical evidence: Politicians may ignore statistical evidence that contradicts their position or agenda, and instead focus on anecdotal evidence or personal experiences that support their viewpoint.
+
+2. Overemphasizing individual stories: Politicians may use individual stories or anecdotes to make a point, even if they are not representative of the broader population or situation.
+
+3. Cherry-picking data: Politicians may selectively use data that supports their position, while ignoring data that contradicts it.
+
+4. Misrepresenting statistics: Politicians may misrepresent statistics or use them in a misleading way to support their position or agenda.
+
+5. Ignoring long-term trends: Politicians may ignore long-term trends or data that contradict their position, and instead focus on short-term gains or immediate results.
+[The End of Assistant's Answer]

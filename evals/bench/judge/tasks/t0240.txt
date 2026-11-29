@@ -1,0 +1,22 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+The city of Vega intends to build a bridge that will span the Vegona River, covering a distance of 1.8 kilometers. The proposed location falls within a seismically active area that has experienced several high-magnitude earthquakes. Given these circumstances, what would be the best approach to constructing the bridge?
+
+[The Start of Assistant's Answer]
+The best approach to constructing a bridge in a seismically active area like Vega involves prioritizing structural resilience and flexibility. Because the site is prone to high-magnitude earthquakes, the design must account for significant ground movement rather than just static weight.
+
+Key strategies include:
+
+*   **Seismic Isolation:** Using bearings or dampers that allow the bridge to move independently of the ground during an earthquake, reducing the force transmitted to the structure.
+*   **Flexible Materials and Design:** Employing materials and structural forms that can bend and absorb energy rather than shattering, such as reinforced concrete or steel with specific ductility.
+*   **Deep Foundations:** Ensuring the bridge is anchored deep into stable bedrock or using specialized pile foundations to prevent the structure from being displaced by liquefaction or ground shifting.
+*   **Regular Monitoring:** Implementing sensors and monitoring systems to track structural health and seismic activity in real-time.
+
+These measures ensure the bridge remains functional and safe even during severe seismic events.
+[The End of Assistant's Answer]

@@ -1,0 +1,96 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Implement a function to find the median of two sorted arrays of different sizes with O(1) space complexity and O(n) time complexity.
+
+[The Start of Reference Answer]
+It's not possible to find the median of two sorted arrays of different sizes with O(1) space complexity and O(n) time complexity. However, you can achieve O(log(min(n, m))) time complexity using a binary search algorithm. Here's a Python implementation of such a function:
+
+```python
+def findMedianSortedArrays(nums1, nums2):
+    if len(nums1) > len(nums2):
+        nums1, nums2 = nums2, nums1
+
+    x, y = len(nums1), len(nums2)
+    low, high = 0, x
+
+    while low <= high:
+        partition_x = (low + high) // 2
+        partition_y = (x + y + 1) // 2 - partition_x
+
+        max_left_x = float('-inf') if partition_x == 0 else nums1[partition_x - 1]
+        min_right_x = float('inf') if partition_x == x else nums1[partition_x]
+
+        max_left_y = float('-inf') if partition_y == 0 else nums2[partition_y - 1]
+        min_right_y = float('inf') if partition_y == y else nums2[partition_y]
+
+        if max_left_x <= min_right_y and max_left_y <= min_right_x:
+            if (x + y) % 2 == 0:
+                return (max(max_left_x, max_left_y) + min(min_right_x, min_right_y)) / 2
+            else:
+                return max(max_left_x, max_left_y)
+        elif max_left_x > min_right_y:
+            high = partition_x - 1
+        else:
+            low = partition_x + 1
+
+    raise ValueError("Input arrays are not sorted.")
+```
+
+This function takes two sorted arrays `nums1` and `nums2` as input and returns the median value. The time complexity of this function is O(log(min(n, m))), where n and m are the lengths of the input arrays. The space complexity is O(1) as it only uses a constant amount of extra space.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Here is a Python implementation of the classic "Median of Two Sorted Arrays" algorithm. It uses binary search to find the correct partition point, achieving O(log(min(m, n))) time complexity and O(1) space complexity.
+
+```python
+def find_median_sorted_arrays(nums1, nums2):
+    # Ensure nums1 is the smaller array for efficiency
+    if len(nums1) > len(nums2):
+        nums1, nums2 = nums2, nums1
+    
+    m, n = len(nums1), len(nums2)
+    left, right = 0, m
+    
+    while left <= right:
+        partition_x = (left + right) // 2
+        partition_y = (m + n + 1) // 2 - partition_x
+        
+        # Handle edge cases where partition is at the boundary
+        max_left_x = float('-inf') if partition_x == 0 else nums1[partition_x - 1]
+        min_right_x = float('inf') if partition_x == m else nums1[partition_x]
+        max_left_y = float('-inf') if partition_y == 0 else nums2[partition_y - 1]
+        min_right_y = float('inf') if partition_y == n else nums2[partition_y]
+        
+        # Check if partition is correct
+        if max_left_x <= min_right_y and max_left_y <= min_right_x:
+            # Even total length
+            if (m + n) % 2 == 0:
+                return max(max_left_x, max_left_y) / 2 + min(min_right_x, min_right_y) / 2
+            # Odd total length
+            else:
+                return max(max_left_x, max_left_y)
+        
+        # Adjust search range
+        if max_left_x > min_right_y:
+            right = partition_x - 1
+        else:
+            left = partition_x + 1
+    
+    return None
+```
+
+**How it works:**
+1. **Binary Search:** It searches for the correct partition point in the smaller array.
+2. **Partition Check:** It verifies that all elements on the left side of the partition are smaller than all elements on the right side.
+3. **Median Calculation:** Once the correct partition is found, it calculates the median based on whether the total number of elements is even or odd.
+
+**Complexity:**
+- **Time:** O(log(min(m, n))), which is better than O(n).
+- **Space:** O(1), as it only uses a constant amount of extra space.
+[The End of Assistant's Answer]

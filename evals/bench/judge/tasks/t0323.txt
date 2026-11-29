@@ -1,0 +1,278 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Mention a specific landmark or geographical feature near the lighthouse. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Dear Mum,
+
+The light here is steady, but the days are not. I write from the watch-room, where the kettle is always just about to boil and the window looks out on the grey cliffs of the Mull of Galloway. It is a long stretch of coast, windy and exposed, and I am not sure I can stay in it forever.
+
+I have been here eleven months now. The work is simple enough: polish the lens, check the oil, note the weather, and make sure the light does not fail. But the work does not fill the silence. Some nights I can hear the sea against the rocks below the tower, and it sounds less like weather and more like something trying to get in.
+
+I am not complaining exactly. I am trying to tell you what it is like.
+
+Your son,
+Callum
+
+---
+
+Dear Callum,
+
+I am glad you are writing. I know the work is hard, but I also know you have always had a way of carrying things that other people would not understand. I am not asking you to come home. I am only asking you to be honest with me.
+
+Mum
+
+---
+
+Dear Mum,
+
+Honesty is not the same as relief. I have been thinking about the old harbour at the end of the road, where the boats used to come in before the new ferry route changed everything. It still looks half-empty, like a place waiting for a reason to be useful again.
+
+I wonder if that is what I feel. Not lost exactly. More like a man standing at the edge of a job that no longer quite fits.
+
+The weather has been strange this week. Fog, then wind, then a cold clear night that made the cliffs look almost white. I stood there for a while. I did not say anything to anyone, because there is no one to say it to.
+
+Callum
+
+---
+
+Dear Callum,
+
+I hear that the isolation is wearing you down. I do not know how to fix it. I can only tell you that you are not alone in my thoughts.
+
+Mum
+
+---
+
+Dear Mum,
+
+I think that is the thing I need to say. You are not just my mother in a letter. You are the one person who knows me before the work changed me.
+
+There is a small stone marker on the cliff path near the lighthouse. It says nothing much, but I have started to think of it as a kind of signpost. Not to where I am going, but to what I have left behind.
+
+I do not want to become someone I cannot write to.
+
+Callum
+
+---
+
+Dear Callum,
+
+I do not want you to become that either.
+
+Mum
+
+---
+
+Dear Mum,
+
+I have been thinking about the day I first came here. I was younger then, and I thought the work would give me purpose. It does. It gives me something to do, at least. But purpose is not the same as belonging.
+
+The lighthouse keeps the light for others. That is the job. It does not ask much of the keeper beyond staying still and keeping watch. But staying still is not the same as being at peace.
+
+I am writing this because I want you to know what I feel before I lose the words for it.
+
+Callum
+
+---
+
+Dear Callum,
+
+I am glad you wrote it down. I think that matters more than you know.
+
+Mum
+
+---
+
+Dear Mum,
+
+A few days ago, a sailor came to the door. He was tired, and he asked if I had seen any boats out beyond the point. I told him I had not. But after he left, I realised that I had been watching the horizon all morning, and that I had been waiting for something to happen that never did.
+
+That is the part I cannot explain. The lighthouse is built to be useful. But I am not sure I am useful to anyone, or to myself, in the way I need to be.
+
+I have started to think about the cliffs again. The Mull of Galloway is a place where the land narrows and the wind gets loud. It is not a place for someone who wants to disappear. But I feel like I am disappearing anyway.
+
+Callum
+
+---
+
+Dear Callum,
+
+I know you are hurting. I do not know how to heal it, but I know I will not stop listening.
+
+Mum
+
+---
+
+Dear Mum,
+
+I have not heard from anyone in a long time. The letters from the town are slow, and the phone line is unreliable. I have started writing to you more often because it is the only way I can keep myself honest.
+
+I do not want to become a man who only writes about weather.
+
+I am thinking about the stone marker again. It is not a grave, and it is not a shrine. It is just a small place where something ends and something else begins. I think I need to stop trying to be the lighthouse keeper and start being the man who lives with it.
+
+Callum
+
+---
+
+Dear Callum,
+
+I hear you. I am not going anywhere.
+
+Mum
+
+---
+
+Dear Mum,
+
+The light is still on. I checked it last night. The work is still there, and the job is still mine.
+
+But I have also started to think about what comes after the work. The sea will still be there. The cliffs will still be there. The wind will still be loud. But I am not sure I can keep being a man who only watches from the tower.
+
+I want to go home. Not because I am afraid of the work, but because I am afraid of becoming someone who cannot leave it.
+
+Callum
+
+---
+
+Dear Callum,
+
+I know you are tired. I am not asking you to be strong. I am asking you to stay close to yourself.
+
+Mum
+
+---
+
+Dear Mum,
+
+I have been thinking about the harbour again. It is still there, half-empty, waiting for a reason to be useful. I think I have been waiting for a reason to be useful too.
+
+The lighthouse is a good job. It keeps the light for others. But it is not enough for me. I want to be more than a man who keeps a light for strangers.
+
+I am not sure what I want to be. But I know what I do not want to be.
+
+Callum
+
+---
+
+Dear Callum,
+
+I hear you. I will be here.
+
+Mum
+
+---
+
+Dear Mum,
+
+I have written this letter because I need to say it plainly. I am struggling. The isolation is not just a feeling. It is a weight. It is the kind of weight that can change a person if they do not have someone to tell.
+
+I am not asking you to come. I am asking you to stay in my life.
+
+The light is still on. I will keep it on. But I need to know that you are not just a voice in a letter.
+
+Callum
+
+---
+
+Dear Callum,
+
+I am not just a voice. I am the person who knows you.
+
+Mum
+
+---
+
+Dear Mum,
+
+I think that is enough.
+
+I have not decided what I will do next. But I have decided that I will not let the silence swallow me. I will keep writing to you. I will keep telling you what I feel. And I will keep trying to be the man who can still write to his mother.
+
+The light is still on. I hope it stays on.
+
+Callum
+
+---
+
+Dear Callum,
+
+I hope it does too.
+
+Mum
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

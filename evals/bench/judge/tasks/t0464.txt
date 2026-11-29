@@ -1,0 +1,45 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+The vertices of a triangle are at points (0, 0), (-1, 1), and (3, 3). What is the area of the triangle?
+
+[The Start of Reference Answer]
+To find the area of the triangle, we can use the formula for the area of a triangle with coordinates A(x1, y1), B(x2, y2), and C(x3, y3):
+
+Area = (1/2) * |(x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2))|
+
+In this case, the coordinates are A(0, 0), B(-1, 1), and C(3, 3). Plugging these values into the formula, we get:
+
+Area = (1/2) * |(0(1 - 3) + (-1)(3 - 0) + 3(0 - 1))|
+
+Area = (1/2) * |(-0 + 3 - 3)|
+
+Area = (1/2) * |0|
+
+Area = 0
+
+The area of the triangle is 0. This means that the three points are collinear, and there is no triangle formed by these points.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The area of a triangle with vertices at $(x_1, y_1)$, $(x_2, y_2)$, and $(x_3, y_3)$ is given by:
+
+$$\text{Area} = \frac{1}{2} |x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|$$
+
+Substituting the points $(0, 0)$, $(-1, 1)$, and $(3, 3)$:
+
+$$\text{Area} = \frac{1}{2} |0(1 - 3) + (-1)(3 - 0) + 3(0 - 1)|$$
+
+$$= \frac{1}{2} |0 + (-3) + (-3)|$$
+
+$$= \frac{1}{2} |-6|$$
+
+$$= \frac{1}{2} \cdot 6 = 3$$
+
+The area of the triangle is **3**.
+[The End of Assistant's Answer]

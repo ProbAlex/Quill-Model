@@ -1,0 +1,3 @@
+Explanation: The question asks for the same monthly highest and lowest closing prices, now in JSON with every number rounded to the nearest integer. I checked each value against the data. 2022-01: highest 156.25 rounds to 156 and lowest 153.80 rounds to 154. 2022-02: highest 163.90 rounds to 164 and lowest 161.80 rounds to 162. 2022-03: highest 168.20 rounds to 168 and lowest 166.80 rounds to 167. All six values are correct. The JSON is valid, the keys match the earlier CSV headers, and the response has no extra text. The only thing I would fault is that the response does not say that the rounding was applied. That is minor.
+
+Rating: [[9]]

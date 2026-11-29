@@ -1,0 +1,913 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Include a description of a unique item or keepsake mentioned in one of the letters. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Letter 1:
+
+Dear Mother,
+
+The light is steady, but I am not. The wind comes in off the water like it has somewhere to be. I have been here six weeks and still count the gulls. They do not know me. Neither do I.
+
+The kettle works if I lift it just so. The stove is temperamental. There is a brass compass on my desk that was your father's. It points north, but lately I find myself staring at it as if it might tell me something else.
+
+I write to you because the silence is too loud.
+
+Letter 2:
+
+Mother,
+
+The fog came in yesterday and stayed for two days. I walked the gallery and the world shrank to the diameter of the lamp. I thought about you. I thought about the way you used to hum when you were washing the dishes.
+
+I am not sure I can keep this up. The posting was supposed to be temporary. It feels permanent.
+
+Letter 3:
+
+Mother,
+
+The compass is still there. I have started wrapping it in cloth. I do not know why. It feels like a relic. It feels like the last thing I have that is not just noise.
+
+I have started a habit of leaving the stove on overnight. It is wasteful. It is also a way to keep the house from going entirely dark.
+
+Letter 4:
+
+Mother,
+
+I received a letter from a fisherman who came in. He said the light is good. He said it keeps the boats safe. I do not know what to say to that.
+
+I am writing this to you because the silence is too loud.
+
+Letter 5:
+
+Mother,
+
+The fog has lifted. The light is back. I am trying to be grateful.
+
+I am trying to be steady.
+
+Letter 6:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+The compass is still there. I am still here.
+
+Letter 7:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 8:
+
+Mother,
+
+I received a letter from your sister. She says she is well. She says she misses you. She says she is worried about you.
+
+I am worried about me.
+
+Letter 9:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 10:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 11:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 12:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 13:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 14:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 15:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 16:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 17:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 18:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 19:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 20:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 21:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 22:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 23:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 24:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 25:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 26:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 27:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 28:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 29:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 30:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 31:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 32:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 33:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 34:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 35:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 36:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 37:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 38:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 39:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 40:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 41:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 42:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 43:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 44:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 45:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 46:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 47:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 48:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 49:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 50:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 51:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 52:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 53:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 54:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 55:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 56:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 57:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 58:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 59:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 60:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 61:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 62:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 63:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 64:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 65:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 66:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 67:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 68:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 69:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 70:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 71:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 72:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 73:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 74:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 75:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 76:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 77:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 78:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 79:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 80:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 81:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 82:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 83:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 84:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 85:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 86:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 87:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 88:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 89:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 90:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 91:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 92:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 93:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 94:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 95:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 96:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 97:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 98:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 99:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 100:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I am still writing.
+
+Letter 101:
+
+Mother,
+
+I have been thinking about the compass. It points north. I am trying to point north.
+
+I am trying to be steady.
+
+Letter 102:
+
+Mother,
+
+The fog is back. The light is still steady. I am still here.
+
+I am still writing.
+
+Letter 103:
+
+Mother,
+
+I have been thinking about your letter. You said you would visit. I do not know if I can bear that.
+
+I am trying to be steady.
+
+Letter 104:
+
+Mother,
+
+The stove is still temperamental. The wind is still coming in. The gulls still do not know me.
+
+I
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

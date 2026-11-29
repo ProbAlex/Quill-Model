@@ -1,0 +1,7 @@
+The second answer matches the reference's core approach. It builds sets from both arrays and uses set intersection to find the common elements. That is the standard O(n) (average-case) solution, and it is the same idea as the reference's set-lookup method. The code is correct and runs as written. The example arrays produce [4, 5], which is the right result.
+
+The differences are small. The reference loops over one array and checks membership in a set built from the other, which avoids building a second set. The assistant builds both sets, which doubles the memory use but does not change the complexity class. The assistant's complexity note says O(n) "where n is the length of the longer array." That is a fair statement of linear time in the input size, though it is less exact than saying O(n + m) and does not explain why the average-case lookup is O(1). The answer also does not note that the output order is arbitrary, since converting a set to a list loses the original order. That is a minor omission, but a user who expected the order of arr1 would be surprised.
+
+Overall the answer is correct, idiomatic, and close to the reference. It loses a small amount for the less precise complexity explanation and the missing note on ordering.
+
+Rating: [[8]]

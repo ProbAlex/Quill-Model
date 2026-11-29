@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP entry about a series of identical unmarked doors appearing in abandoned buildings worldwide that lead to a massive, architecturally impossible archive. Documents within reference a previous global civilization destroyed by an unspecified containment failure. Foundation researchers discover references to their own organization under a different name, including personnel files for current staff dated centuries ago. Include exploration logs revealing sections of the archive actively being removed by entities resembling hazmat teams who flee when approached, and evidence that O5 Council members have visited the archive without authorization.
+
+Third person (exploration team perspective) with recovered document excerpts.
+
+All unmarked doors share identical scratches around the doorknob area. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+**Item #:** SCP-XXXX
+
+**Object Class:** Euclid
+
+**Special Containment Procedures:** All doors matching SCP-XXXX's description are to be sealed using containment-grade materials. Access to the archive is restricted to Level 4 researchers only. The doors are to be monitored by Foundation surveillance teams, and any new occurrences are to be reported immediately.
+
+**Description:** SCP-XXXX consists of a series of unmarked doors appearing in abandoned buildings globally. These doors lead to a massive, architecturally impossible archive. The documents within reference a previous global civilization destroyed by an unspecified containment failure. The archive contains references to Foundation personnel, including current staff, with personnel files dated centuries ago.
+
+The doors exhibit identical scratches around the doorknob area, which are believed to be a unique identifier for SCP-XXXX.
+
+**Exploration Log - Team Alpha:**
+
+Date: 19/10/20XX
+
+Team members: Dr. ███████, Dr. ███████, Agent ███████
+
+Upon entry into the archive, Team Alpha encountered a section being actively removed by entities resembling hazmat teams. These entities fled upon approach, leaving behind discarded equipment and documents.
+
+**Excerpt from Document #XXXX-01:**
+
+"The containment failure of █████ civilization led to the destruction of the global population. The Foundation was established to prevent such an event from occurring again."
+
+**Excerpt from Document #XXXX-02:**
+
+"O5 Council members have been known to visit the archive without authorization. Their actions are unexplained and unauthorized."
+
+**Excerpt from Document #XXXX-03:**
+
+"Current Foundation personnel have been referenced in the archive, with personnel files dating centuries ago. This raises questions about the nature of the archive and its connection to the Foundation."
+
+Team Alpha has been tasked with further exploration of the archive and the investigation of the entities removing sections of the archive.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

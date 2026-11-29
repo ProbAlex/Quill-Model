@@ -1,0 +1,5 @@
+Explanation: The question asks for all x such that 4x^3 - 9x - 14 = 0. The response factors out (x - 2) and gets (x - 2)(4x^2 + 8x + 7). I expanded the product to check it: 4x^3 + 8x^2 + 7x - 8x^2 - 16x - 14 = 4x^3 - 9x - 14, which matches. The quadratic has discriminant 64 - 112 = -48, so its roots are -1 ± (√3/2)i. The response lists all three roots and correctly states that x = 2 is the only real solution.
+
+The reference answer is wrong here. It uses Newton-Raphson, and its third step yields 1.876, yet it reports x ≈ 1.65 as the root. The actual real root is x = 2, which the earlier part of the conversation already established. The reference also gives an approximation where an exact answer exists. The assistant's answer is exact, complete, and correct, and it is clearly laid out. It is the stronger response.
+
+Rating: [[10]]

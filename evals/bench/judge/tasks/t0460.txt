@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Historical Fiction: Write a scene from a story set during the height of the Roman Empire, focusing on a slice of a day in the life of a gladiator. Do not write a combat scene. Use sensory details to capture the sights, sounds, and smells of ancient Rome. Explore the gladiator's thoughts and emotions. The story should also touch on the larger political and social issues of the time period. The piece should feel like a slice of a larger story. Describe the gladiator's weapon of choice and its significance to them. First person, past tense, 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The morning sun greeted me with a warm embrace as I awoke in my cramped quarters. The air was thick with the scent of sweat and oil, a familiar aroma that always made my stomach churn with anticipation. I stretched my limbs, testing their flexibility, and whispered a silent prayer to the gods of the arena. My weapon, a heavily decorated gladius, lay beside me, its gleaming blade catching the light. To me, it wasn't just a piece of steel; it was my lifeline, my connection to the audience's cheers and the thrill of the crowd.
+
+Outside, the bustling streets of Rome hummed with energy. The chatter of merchants, the clatter of carts, and the distant shouts of children filled the air. I pulled on my tunic and followed the crowd to the training ground. The scent of roasted meats from nearby stalls mingled with the pungent odor of the Colosseum's sewers. As I walked, I caught glimpses of the lavish lifestyles of the wealthy patricians, contrasting sharply with my own humble beginnings. The social divide was stark, and I often pondered the fleeting nature of fortune.
+
+At the training ground, the sound of clashing swords and the shouts of my fellow gladiators echoed through the air. The atmosphere was electric, a mix of camaraderie and competition. Our instructor, a grizzled veteran with a scarred face, barked orders to keep us sharp. "Again! Faster!" he yelled, his voice booming across the field. I took a deep breath, focusing on my technique. The rhythm of my movements, the weight of the gladius, and the sweat trickling down my back became a meditative symphony.
+
+As the day wore on, the political tensions in Rome became more palpable. Whispers of rebellion and rumors of power struggles among the elite buzzed through the crowd. I remembered the days when the empire seemed unshakable, a golden age where the gods smiled upon us. Now, the cracks were visible, and the future of my world was uncertain.
+
+By midday, the sun beat down relentlessly, and the air grew heavy with the scent of baking dust and sweat. I paused, taking a moment to catch my breath, and watched the shadows stretch across the field. The political landscape had always been a chessboard of alliances and betrayals, and I wondered how it would affect us, the gladiators, who were often the pawns in this grand game.
+
+As the afternoon wore on, the training intensified. The instructor pushed us to our limits, testing our endurance and skills. The sound of metal on metal, the shouts of encouragement and pain, and the rhythmic pounding of our feet on the dirt became a symphony of life and death. I focused on my form, channeling the energy of the crowd into my movements.
+
+In the late afternoon, the light began to shift, casting long shadows across the field. The political intrigue continued to loom large in my thoughts. I remembered the stories of gladiators who rose from obscurity to become emperors, and I pondered the possibility of change. The gladius, still gleaming beside me, seemed to symbolize both my hopes and my fears.
+
+As the sun began to set, the training ground emptied out. The shadows lengthened, and the air grew cooler. I walked back to my quarters, the sounds of Rome fading into the background. The political landscape was a labyrinth of power and intrigue, and I knew that my fate was intertwined with it.
+
+In the quiet of my room, I sat by the window, watching the city lights flicker on. The gladius, resting beside me, seemed to whisper secrets of the past and the future. The political turmoil was a constant backdrop to my life, and I wondered how long I could endure its weight. The sounds of the city, the chatter of the streets, and the distant calls of the gods became a symphony of uncertainty.
+
+As the night fell, I lay down, exhausted but resolute. The political landscape was a chessboard, and I was a pawn in its game. But I knew that I had to keep moving, to keep fighting, for myself and for the hope of a better tomorrow. The gladius, still gleaming beside me, symbolized my determination to survive and to seize the opportunity to change my fate.
+
+In the darkness, I whispered a silent prayer to the gods of the arena, asking for strength and clarity in the face of uncertainty. The political turmoil in Rome was a constant backdrop to my life, and I knew that I had to keep moving, to keep fighting, for myself and for the hope of a better tomorrow. The gladius, still gleaming beside me, symbolized my determination to survive and to seize the opportunity to change my fate.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

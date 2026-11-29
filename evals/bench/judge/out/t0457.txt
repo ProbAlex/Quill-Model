@@ -1,0 +1,3 @@
+Explanation: The response states that A is the grandfather of C, which matches the reference. The reasoning is also sound: A is B's father, B is C's father, so A is C's grandparent. The one slip is the phrase "A is the parent of B, which makes A the grandparent of C". Calling A "the parent" of B is correct, but the sentence would be more precise if it said A is B's father and that makes A C's grandfather. The grandfather label is the direct answer, and the explanation adds a short, correct justification.
+
+Rating: [[9]]

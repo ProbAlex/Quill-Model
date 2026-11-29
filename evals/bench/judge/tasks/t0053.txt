@@ -1,0 +1,29 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Describe the process and write out the balanced chemical equation for the reaction that occurs when solid calcium carbonate reacts with hydrochloric acid to form aqueous calcium chloride, carbon dioxide, and water. What type of reaction is this, and what observations might indicate that the reaction is taking place?
+
+[The Start of Assistant's Answer]
+The reaction between solid calcium carbonate (CaCO₃) and hydrochloric acid (HCl) is a classic example of a double displacement reaction, specifically a neutralization reaction. In this process, the calcium carbonate reacts with the hydrochloric acid to produce calcium chloride (CaCl₂), carbon dioxide (CO₂), and water (H₂O).
+
+The balanced chemical equation for this reaction is:
+
+CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l)
+
+In this equation:
+- CaCO₃ is the solid calcium carbonate.
+- HCl is the aqueous hydrochloric acid.
+- CaCl₂ is the aqueous calcium chloride.
+- CO₂ is the gaseous carbon dioxide.
+- H₂O is the liquid water.
+
+Observations that might indicate that the reaction is taking place include:
+- The effervescence (bubbling) of carbon dioxide gas, which can be seen as bubbles forming and rising to the surface.
+- The dissolution of the solid calcium carbonate as it reacts with the acid.
+- The release of heat, which may be felt as a slight warming of the solution.
+[The End of Assistant's Answer]

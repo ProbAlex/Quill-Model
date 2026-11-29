@@ -1,0 +1,7 @@
+The character is vivid. The shifting shadows, the skin that changes between pewter and violet, the lantern that casts no light and rearranges furniture, and the "low hum caught in a velvet throat" are strong, specific images, and the prose is controlled.
+
+The response fails the explicit constraint. The user asked for fewer than two paragraphs, and the answer has exactly two. That is a clear instruction violation, not a matter of taste.
+
+Some phrasing is generic ("a living glitch in the fabric of reality", "secrets that pulsed just beneath the surface"). The second paragraph leans on passive reports ("Her voice was described as", "People often felt"), which tell the reader about the character rather than showing her. The strengths are real, but the constraint failure and the generic lines hold the score down.
+
+Rating: [[4]]

@@ -1,0 +1,7 @@
+Comparison with the reference answer (second question, |x + 10| < 5):
+
+The assistant's rewrite is correct. It turns the absolute value into -5 < x + 10 < 5, subtracts 10 to get -15 < x < -5, and lists the integers -14 through -6. The count, from -14 to -6 inclusive, is 9, which matches the reference. The reference answer uses a two-branch method, while the assistant uses the compound form directly. Both are valid, and the assistant's method is shorter.
+
+The counting step is right: -6 - (-14) + 1 = 9. The answer is bolded and easy to find. The response is short and does not add anything that could be wrong.
+
+Rating: [[9]]

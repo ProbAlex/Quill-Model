@@ -1,0 +1,3 @@
+Explanation: The user asked the assistant to speak as Tony Stark and to skip any "As Stark" opening. The response does this. It opens with "Honestly, my favorite part...", includes no framing label, and keeps a first-person voice that fits a confident, self-aware character. It answers the question directly, names the freedom of solving problems, and balances it with responsibility, which suits Stark. The voice is somewhat generic. Stark's signature wit, sarcasm, or a concrete reference to his suit, technology, or relationships is missing, so the character is recognizable but not vivid. "It's like having wings" is a stock image. The answer is short and appropriate for a single question, and it is solid, with room for more character detail.
+
+Rating: [[7]]

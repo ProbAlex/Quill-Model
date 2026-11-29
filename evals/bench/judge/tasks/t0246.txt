@@ -1,0 +1,156 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+A single, giant hourglass in the courtroom drips shimmering sand. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The sand in the giant hourglass dripped with a sound like distant rain on a tin roof. Dream did not look up. "State your case."
+
+"First Love," said a small voice from the gallery, rosy cheeks flushed, bashfulness visible even in the way she stood. "I was constructing a recurring dream for a young person, a boy named Max. It featured a field of wildflowers. A girl. A muddled almost-kiss. Pleasant confusion of emotions."
+
+"And?"
+
+"And Mora infiltrated it."
+
+Mora sat in the shadows of the witness box, still faintly trembling with what appeared to be pride. "A girl's gotta eat too, you know?"
+
+Dream turned slowly. "You've been feeding on a boy's breath."
+
+"On his chest." Mora's voice was softer. "It was confusing."
+
+"It was terrifying."
+
+"It was also..." Mora hesitated, then said, "attractive."
+
+"That is not an argument."
+
+"No, Your Majesty. But it's a defense."
+
+The clerk cleared her throat. "The boy reports paralysis. Terror. A girl who..." She paused. "Who feeds on him."
+
+"I am a nightmare spirit," Mora said. "I have a mandate."
+
+"You have a mandate to terrorize."
+
+"I have a mandate to..." Mora shifted, and for a moment the darkness around her seemed to ripple. "To feed."
+
+Dream looked at the hourglass. The sand was almost gone. "The original dream was a romantic experience," Dream said. "It was crafted with care."
+
+"Yes, Your Majesty."
+
+"And it was subverted."
+
+"Yes."
+
+"And the boy is suffering."
+
+"Yes."
+
+"And the girl is..." Dream paused. "Confusing."
+
+"Yes," said Mora, and there was something almost sincere in the admission.
+
+Dream closed her eyes. The hourglass dripped. Outside the courtroom, the Dreaming hummed with the low, restless energy of a place that never truly slept. She felt a flicker of something — mischief, perhaps, or the simple desire to make the outcome slightly more complicated than it needed to be.
+
+"The girl," Dream said, "will be reassigned."
+
+"Reassigned?"
+
+"To a different dream. A different boy."
+
+"But she likes Max."
+
+"She will like someone else."
+
+"But the original dream..." First Love began, her voice tight.
+
+"The original dream," Dream said, "will be reconstructed."
+
+"With care?"
+
+"With care."
+
+Mora leaned forward. "And what about me?"
+
+"You will be..." Dream paused. "Reassigned."
+
+"To what?"
+
+"To something else."
+
+The hourglass dripped. Dream did not look up. "The sand will run out," she said, "before the boy wakes."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

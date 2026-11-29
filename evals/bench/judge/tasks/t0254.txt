@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+What are some business etiquette norms when doing business in Japan?
+
+[The Start of Assistant's Answer]
+Business etiquette in Japan is built around respect, hierarchy, and harmony. One of the most important norms is the use of formal titles and honorifics, such as "Mr." or "Ms." followed by a last name, rather than first names. Greetings are also highly ritualized; a slight bow is standard, and it is important to maintain eye contact while doing so.
+
+Communication tends to be indirect and polite, often prioritizing group harmony over individual expression. Punctuality is also a major expectation, as being on time for meetings is seen as a sign of respect for others' schedules. Additionally, gift-giving is common, but it should be done with proper wrapping and etiquette to show the appropriate level of respect.
+
+Finally, dressing conservatively is expected in professional settings. While specific customs can vary by industry or region, these core principles of respect and formality generally guide business interactions.
+[The End of Assistant's Answer]

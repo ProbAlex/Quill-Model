@@ -1,0 +1,45 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Describe five key principles in evaluating an argument in analytical writing.
+
+### Assistant A:
+Evaluating an argument in analytical writing involves looking beyond surface-level claims to assess the underlying logic and evidence. Here are five key principles to guide that process:
+
+First, assess the clarity of the claim. A strong argument begins with a specific, arguable thesis that is easy to understand. If the central point is vague or ambiguous, it becomes difficult to evaluate the supporting evidence or the logic used to reach a conclusion.
+
+Second, examine the evidence. Look at the quality, relevance, and sufficiency of the data or examples provided. Evidence should be credible and directly support the thesis; if the data is outdated, biased, or irrelevant, the argument loses its foundation.
+
+Third, evaluate the reasoning and logic. Check whether the steps taken to move from the evidence to the conclusion are sound. This involves identifying any logical fallacies, such as circular reasoning or hasty generalizations, and ensuring that the connections between ideas are valid.
+
+Fourth, consider the context and assumptions. Every argument is built on a set of underlying beliefs or values. Identifying these assumptions allows you to see how they might influence the perspective of the writer and whether they are reasonable or contestable.
+
+Finally, assess the counterarguments. A robust argument acknowledges opposing viewpoints and addresses them rather than ignoring them. Evaluating how an argument handles potential objections reveals the depth of its reasoning and its ability to withstand scrutiny.
+
+### User:
+With the listed principles, write a response in which you discuss what specific evidence is needed to evaluate the argument and explain how the evidence would weaken or strengthen the argument.
+
+===
+
+The following is a memorandum from the advertising head of Zorblatt Animal Outlets, a chain operating thirty animal outlets globally.
+
+"Half a decade ago, our rival Aquatic Pavilion started publicizing in Rare Pets Digest periodical. Their overall sales have been consistently growing at a rate of 3-to-5 percent each year since then. In particular, the Aquatic Pavilion outlet in Harbor Town experienced even more significant growth, securing the title of the most frequented animal store in the United States the previous year. In contrast, our two Zorblatt outlets in Harbor Town have recorded a consistent drop in sales during the same duration. It is evident that we must promptly start featuring our own advertisements in Rare Pets Digest and other popular animal publications. If we take this step, we can confidently anticipate a reversal in this recent trend of decreasing sales and return to profitability."
+
+### Assistant A:
+To evaluate this memorandum, specific evidence is needed to determine if the proposed advertising strategy will actually reverse the sales decline. The first piece of evidence required is a causal link between the rival's advertising and their sales growth. The memo assumes that appearing in Rare Pets Digest caused Aquatic Pavilion's success, but this is not proven. To strengthen the argument, Zorblatt would need data showing a direct correlation between the timing of the ads and the sales spike. Without this, the argument remains speculative.
+
+Second, the evidence must account for external factors. The memo notes a consistent drop in sales for Zorblatt outlets, but it does not explain why. To strengthen the argument, Zorblatt should provide data on local economic conditions, changes in consumer behavior, or shifts in the local market that might be driving the decline. If the sales drop is due to a broader economic downturn or a change in local demographics, advertising in a national publication may not be the solution.
+
+Third, the evidence should include a comparison of the two brands' market positions. The memo highlights that Aquatic Pavilion’s Harbor Town outlet is the most frequented in the U.S., but it does not provide data on Zorblatt’s market share or profit margins. To strengthen the argument, Zorblatt needs to show that their outlets are losing market share specifically to Aquatic Pavilion’s advertising, rather than to other competitors or general market trends.
+
+Finally, the evidence must address the effectiveness of advertising in general. To strengthen the argument, Zorblatt should provide historical data on how their own advertising campaigns have performed in the past. If previous ads had little impact on sales, the argument for a new campaign would be weakened. Conversely, if past ads were successful, the argument for a new campaign would be strengthened.
+
+In summary, the evidence needed to evaluate this argument includes causal data, external market factors, market share comparisons, and historical advertising performance. Without this, the argument remains a leap from correlation to causation, and the proposed solution may not address the root cause of the sales decline.
+
+<|The End of Assistant A's Conversation with User|>

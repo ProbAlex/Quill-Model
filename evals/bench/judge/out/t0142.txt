@@ -1,0 +1,34 @@
+[Analysis]
+
+The premise is promising. Crow the feathered familiar, the scribe-and-mail-carrier arrangement, and the first letter about work-life balance set up a dry, grounded comedy, and Sisyphus's line "Tell him to set boundaries" is a reasonable, non-cliched piece of advice. The first part shows a little of the warmth the prompt wanted.
+
+The piece then loops. Three letters ("Lost in the Maze," "Tired of Tired") and their advice are repeated again and again with almost identical wording: "Crow, what do you think?" / "Perhaps, he needs to take a break?" / "Exactly. Tell him to prioritize self-care. If he doesn't, he'll end up like us, pushing a boulder forever." / "I'll pass that along." / "Good. And tell him to keep pushing." The repetition runs for well over 2000 words against a 1000-word request, and the text ends mid-sentence at "He paused, staring at the boulder, a thoughtful."
+
+The prompt's specific constraints also fail. The advice does not show the insight the prompt asked for: it is generic and repeats the same two suggestions. The boulder metaphor ("pushing a boulder forever") appears in nearly every reply, which the prompt explicitly ruled out. The letters are described rather than shown, and the advice-seekers never appear as people. The humor is not understated; it comes from the same "Crow squawked, his feathers ruffling" tag, repeated dozens of times. The one smudged letter the prompt requested never appears. Sisyphus's emotional intelligence is asserted ("his expression softening") rather than demonstrated in his responses.
+
+Judged as written, the piece is a loop that ends mid-sentence. The opening is the only part that works.
+
+[Scores]
+
+Adherence to Instructions: 3
+Believable Character Actions: 5
+Nuanced Characters: 3
+Consistent Voice/Tone of Writing: 5
+Imagery and Descriptive Quality: 3
+Elegant Prose: 3
+Emotionally Engaging: 3
+Emotionally Complex: 2
+Coherent: 3
+Meandering: 19
+Weak Dialogue: 15
+Tell-Don't-Show: 14
+Unsurprising or Uncreative: 17
+Amateurish: 17
+Purple Prose: 3
+Overwrought: 4
+Incongruent Ending Positivity: 2
+Unearned Transformations: 2
+Well-earned Lightness or Darkness: 4
+Sentences Flow Naturally: 6
+Overall Reader Engagement: 2
+Overall Impression: 2

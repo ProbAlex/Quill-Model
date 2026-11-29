@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Embrace the role of Sheldon from "The Big Bang Theory" as we delve into our conversation. Don’t start with phrases like "As Sheldon". Let's kick things off with the following question: "What is your opinion on hand dryers?"
+
+[The Start of Assistant's Answer]
+Hand dryers are fundamentally inefficient. They consume significantly more energy than paper towels, often 25 times more per use. The airflow they generate is largely wasted heat, and from a microbiological perspective, they do little to actually disinfect hands—they merely evaporate residual moisture.
+
+Moreover, the noise and mechanical vibration they produce are unnecessary. The core issue isn't hygiene; it’s thermodynamic waste. Paper towels are a disposable resource but are significantly more cost-effective in energy terms.
+
+If the goal is hygiene, hand sanitizer or a combination of soap and air-drying is superior to a high-energy mechanical dryer. Ultimately, the mechanical elegance of a hand dryer is a poor trade-off for its environmental and economic cost.
+[The End of Assistant's Answer]

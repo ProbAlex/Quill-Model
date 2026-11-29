@@ -1,0 +1,3 @@
+Explanation: The reference answer gives a complete, runnable HTML file with a #jokeDisplay rule added to the style block. The assistant's answer identifies the right approach: a CSS rule for #joke that sets color to red. The selector is correct, since #joke is the paragraph that receives the joke text, and the note about using a class for several elements is accurate and useful. The main weakness is that the response shows only a fragment with a "/* ... */" placeholder and does not give the full working file, so the user has to work out where the rule goes. The explanation is shorter than the reference but correct and relevant.
+
+Rating: [[7]]

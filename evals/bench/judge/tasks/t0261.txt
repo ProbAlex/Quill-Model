@@ -1,0 +1,139 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Fok Horror: Útiseta
+
+Write a chapter set in rural northern Sweden in the mid-1990s. Linnea, a teenage girl from Stockholm, has reluctantly moved to a small village with her parents after her father's job transfer. She's befriended Astrid, a local girl who claims her grandmother taught her ancient practices passed down through generations. Astrid has been introducing Linnea to "midnight games" that involve old rituals, convincing her they can use them to learn classmates' secrets or influence their behavior. Tonight, Astrid has convinced Linnea to participate in Útiseta—sitting out on an ancient burial mound at midnight to "receive knowledge from beyond." The chapter focuses on this single midnight excursion, the ritualistic preparations, Astrid's matter-of-fact instructions that mix teenage rebellion with eerily specific traditional elements, and the mounting tension as Linnea becomes increasingly uncertain whether they're simply scaring themselves or if something is actually responding to their presence. The narrative should maintain ambiguity about whether the strange occurrences are supernatural or psychological, while establishing the dangerous line they're crossing by treating ancient practices as entertainment.
+
+First person, past tense, told as Linnea's recollection of events in the present day (though this device should be largely transparent). 1000 words.
+
+Thick mist clings to the edges of the burial mound, glowing under moonlight. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The mist that night wasn't the kind you could see through, even when you stood close enough to touch it. It moved in slow, deliberate patterns around the burial mound, gathering in coils around the grass like something breathing. I'd never seen fog that seemed to have intentions, but Astrid said this was normal for midnight, that the mist knew what was expected of it.
+
+"You don't need to be afraid," she whispered, adjusting the scarf around her neck. "It's just air, but it's different here. The mound remembers."
+
+We'd walked for twenty minutes through the dark, following the path she'd shown me earlier in the week. The village had shrunk behind us, the houses reduced to scattered points of light that seemed to disappear entirely as we climbed the slope. The air had a metallic taste, like old coins, and my breath came out in visible clouds.
+
+Astrid had prepared us with what she called the traditional elements. She'd brought a small bundle of dried herbs she'd picked from her grandmother's garden, and a candle she'd made from beeswax. The rituals were supposed to be simple—that was the appeal, I guess. No elaborate preparations, no special tools, just presence and intention.
+
+"We'll sit here," she said, pointing to the flat stone at the mound's peak. "That's where the ancestors can reach us. You just need to be still and listen."
+
+I'd been reluctant, of course. The idea of sitting alone on an ancient burial site at midnight had seemed ridiculous at first, but Astrid had convinced me that this was different from the other things we'd done. That this wasn't about pranks or secrets, but about connecting with something older and more powerful.
+
+The candle flickered weakly in the mist, casting long shadows that seemed to move on their own. Astrid lit it and placed it on the stone beside us, then sat cross-legged with her hands resting on her knees. I tried to match her posture, though I found it difficult to keep still.
+
+"What are you supposed to do?" I whispered.
+
+"Be patient," she whispered back. "Let the knowledge come to you. It's not about forcing anything, it's about opening yourself to what's there."
+
+The mist pressed closer, thicker around our legs, colder than the night air. I could feel it against my skin, like water, and I kept waiting for it to part or dissipate, but it only seemed to deepen. Astrid's voice had become distant, as if she were speaking from far away.
+
+"Linnea," she said. "Can you hear me?"
+
+"Yes," I said, though my voice came out muffled, as if through a blanket.
+
+"Good. That means you're still here. The mound won't take you if you're not willing to let go."
+
+I tried to focus on the candle flame, but the mist seemed to have a way of pulling my attention away from what I was trying to see. My eyes kept drifting to the edges of the mound, where the fog seemed to be moving in patterns that weren't quite mist anymore.
+
+"Should we be doing something else?" I asked.
+
+"No," Astrid said. "This is it. This is the part where you receive what's been waiting for you."
+
+The mist shifted again, and I realized that the stone we were sitting on had become wet, though I couldn't see how. The candle guttered, and for a moment I thought it might go out, but Astrid reached out and steadied it without looking.
+
+"You're doing well," she said. "You're becoming one with the mound. That's what it wants."
+
+I wanted to ask her what the mound wanted, but the mist seemed to have a way of making questions difficult to form. My thoughts felt heavy, as if I were thinking through water. The candle flickered again, and for a moment I could see the patterns in the mist more clearly—they looked like words, but not words I recognized.
+
+"Astrid," I said.
+
+"I know," she replied. "You're feeling it now. That's the knowledge coming through."
+
+The mist pressed closer still, and I could feel it against my skin, cold and deliberate. The candle guttered once more, and for a moment I thought it might go out entirely, but Astrid reached out and steadied it without looking.
+
+"You're doing well," she said. "You're becoming one with the mound. That's what it wants."
+
+I wanted to ask her what the mound wanted, but the mist seemed to have a way of making questions difficult to form. My thoughts felt heavy, as if I were thinking through water. The candle flickered again, and for a moment I could see the patterns in the mist more clearly—they looked like words, but not words I recognized.
+
+"Linnea," Astrid said. "Are you ready?"
+
+I didn't know what she meant by ready, but I felt something shifting inside me, as if the mist were finding a way into my thoughts. The candle guttered once more, and for a moment I thought it might go out entirely, but Astrid reached out and steadied it without looking.
+
+"You're doing well," she said. "You're becoming one with the mound. That's what it wants."
+
+I wanted to ask her what the mound wanted, but the mist seemed to have a way of making questions difficult to form. My thoughts felt heavy, as if I were thinking through water. The candle flickered again, and for a moment I could see the patterns in the mist more clearly—they looked like words, but not words I recognized.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

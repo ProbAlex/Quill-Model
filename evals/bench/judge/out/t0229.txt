@@ -1,0 +1,5 @@
+The user asks whether the earlier claim is true, and the answer says yes without correcting the earlier reply. The earlier reply's suggestion that language models may be trained on labeled data is misleading. Most modern language models learn from unlabeled text through self-supervision, and the second answer never clarifies this.
+
+The second answer also has factual problems. It presents RLHF as learning from human feedback "instead of just learning from patterns in the language," but RLHF is a fine-tuning step applied on top of pretraining, not a replacement for it. It describes BERT's masked-word training as a way of making models safer, but BERT was not designed for safety. The examples are real and the tone is accessible for a non-technical reader, which helps, but the claims about safety are loose and partly wrong.
+
+Rating: [[4]]

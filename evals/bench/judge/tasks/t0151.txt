@@ -1,0 +1,25 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Provide insights into the correlation between economic indicators such as GDP, inflation, and unemployment rates. Explain how fiscal and monetary policies affect those indicators.
+
+[The Start of Assistant's Answer]
+Economic indicators such as GDP, inflation, and unemployment rates are closely interconnected and can provide valuable insights into the health of an economy.
+
+GDP, or Gross Domestic Product, is a measure of the total value of goods and services produced in a country over a specific period. It is a key indicator of economic growth and can be used to compare the economic performance of different countries.
+
+Inflation is the rate at which the general level of prices for goods and services is rising, and is typically measured by the Consumer Price Index (CPI). High inflation can erode the purchasing power of consumers and reduce the value of savings, while low inflation can lead to deflation, which can be harmful to the economy.
+
+Unemployment rates measure the percentage of the labor force that is unemployed and actively seeking work. High unemployment rates can indicate a weak economy, while low unemployment rates can indicate a strong economy.
+
+Fiscal and monetary policies can have a significant impact on these economic indicators. Fiscal policy refers to the use of government spending and taxation to influence the economy. For example, an increase in government spending can boost GDP by increasing demand for goods and services, while a decrease in taxes can increase consumer spending and stimulate economic growth.
+
+Monetary policy, on the other hand, refers to the use of interest rates and money supply to influence the economy. For example, a decrease in interest rates can encourage borrowing and spending, which can boost GDP and reduce unemployment rates. However, if the money supply is increased too rapidly, it can lead to inflation.
+
+Overall, fiscal and monetary policies can be used to manage the economy and achieve specific economic goals, such as promoting economic growth, controlling inflation, and reducing unemployment rates. However, these policies can also have unintended consequences and must be carefully balanced to avoid negative impacts on the economy.
+[The End of Assistant's Answer]

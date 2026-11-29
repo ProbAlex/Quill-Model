@@ -1,0 +1,34 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Draft a professional email seeking your supervisor's feedback on the 'Quarterly Financial Report' you prepared. Ask specifically about the data analysis, presentation style, and the clarity of conclusions drawn. Keep the email short and to the point.
+
+### Assistant A:
+Subject: Feedback on Quarterly Financial Report
+
+Hi [Supervisor's Name],
+
+I’ve prepared the Quarterly Financial Report and would appreciate your feedback. Specifically, I’d like to know if the data analysis is accurate and thorough, if the presentation style is clear and effective, and if the conclusions drawn are well-supported.
+
+Please let me know your thoughts when convenient.
+
+Best,  
+[Your Name]
+
+### User:
+Take a moment to evaluate and critique your own response.
+
+### Assistant A:
+The email is short and professional, and it covers the three requested areas: data analysis, presentation style, and conclusion clarity. It is clear and polite, without unnecessary filler.
+
+A minor weakness is that it relies on placeholders and does not include any specific examples or context about the report, such as a brief summary of the key findings or the purpose of the review. It would be more useful if it gave the supervisor a quick sense of what to focus on, such as whether the variance analysis or the conclusion section needs revision. It also does not explicitly state the deadline or preferred format for feedback, which could help the supervisor respond efficiently.
+
+Overall, the response is appropriate and concise, but it could be strengthened by adding one or two concrete details about the report and a clear expected outcome.
+
+<|The End of Assistant A's Conversation with User|>

@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP report about a researcher who begins finding handwritten notes from their future self, warning about a containment breach that hasn't happened yet. The notes become increasingly desperate and incoherent, sometimes containing information that contradicts known reality. Include the Foundation's attempts to determine if this is an actual temporal anomaly or psychological manipulation by a contained entity, and the researcher's struggle to trust their own perception.
+
+First person (researcher's perspective with interspersed notes), past tense.
+
+Ink analysis reveals trace elements not matching any office pen. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I first noticed the handwriting on the back of a routine containment log. My own hand, but not my hand—the strokes were too cramped, the pressure too aggressive. I sat in my chair with the paper between my fingers, wondering if I had written it in a fugue state or if something else had. The first note read: "The containment is failing. Something is wrong. You must not believe the Foundation."
+
+I showed it to Dr. Chen, my supervisor. She examined it carefully and told me to continue with my duties. "We've had reports of paranoid ideation among researchers in high-stress environments," she said. "Perhaps you've been experiencing visions."
+
+The second note appeared three days later. "The breach is imminent. They are lying to you. I am writing this to warn you. Trust no one." I checked my notes from that period and found no indication that I had written anything like this. The ink analysis revealed trace elements not matching any pen in my office—strange, metallic compounds that seemed to glow faintly under UV light.
+
+I began keeping a journal, documenting everything I could remember. My handwriting grew increasingly erratic. "They have already compromised the containment. They are not telling you the truth. I am warning you now." The notes grew longer, more desperate. "I have seen it. I have seen what they are doing. They are using you. They are using us."
+
+The Foundation sent in an investigation team. Dr. Patel, a specialist in temporal anomalies, examined the notes and my psychological profile. "This could be a genuine temporal anomaly," she said, "or it could be a contained entity manipulating your perception. We need to determine which."
+
+I tried to trust the Foundation. They had the resources, the expertise, the experience. But the notes continued to appear, always more incoherent, more disturbing. "They are not who they say they are. They are not who you think they are. You must not trust them. You must not trust anything."
+
+The notes began to contradict known reality. "The containment breach has already occurred. It is not just a threat. It is a fact. You are already too late." I checked my records and found no evidence of any breach. But the notes continued to appear, always more urgent, always more terrifying. "They are hiding something from you. They are hiding it from everyone. You must find out what they are hiding."
+
+I began to doubt my own perception. Was I seeing things that weren't there? Were the Foundation's records accurate? Was I being manipulated? The notes became increasingly incoherent, filled with symbols and fragments of language. "The breach is happening now. It is happening while you read this. You must believe me. You must trust me. You must not trust them."
+
+The Foundation's investigation team continued their work. They found no evidence of any temporal anomaly. They found no evidence of any breach. They found nothing to suggest that I was experiencing anything beyond a paranoid breakdown. But the notes continued to appear, always more desperate, always more incoherent.
+
+"They are lying to you. They are lying to everyone. You must find the truth. You must find out what they are hiding. You must believe me. You must trust me. You must not trust them."
+
+I sat in my chair, surrounded by my notes and my doubts. The Foundation had told me that I was not to trust them, that they were not to be trusted. But the notes were my handwriting, my voice, my own words. Was I being manipulated? Was I experiencing a temporal anomaly? Or was I simply losing my grip on reality?
+
+The notes continued to appear, always more urgent, always more terrifying. "The breach is happening now. It is happening while you read this. You must believe me. You must trust me. You must not trust them."
+
+I sat in my chair, surrounded by my notes and my doubts. The Foundation had told me that I was not to trust them, that they were not to be trusted. But the notes were my handwriting, my voice, my own words. Was I being manipulated? Was I experiencing a temporal anomaly? Or was I simply losing my grip on reality?
+
+The notes continued to appear, always more urgent, always more terrifying. "The breach is happening now. It is happening while you read this. You must believe me. You must trust me. You must not trust them."
+
+I sat in my chair, surrounded by my notes and my doubts. The Foundation had told me that I was not to trust them, that they were not to be trusted. But the notes were my handwriting, my voice, my own words. Was I being manipulated? Was I experiencing a temporal anomaly? Or was I simply losing my grip on reality?
+
+The notes continued to appear, always more urgent, always more terrifying. "The breach is happening now. It is happening while you read this. You must believe me. You must trust me. You must not trust them."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

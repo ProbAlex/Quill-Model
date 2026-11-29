@@ -1,0 +1,20 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Help me construct a catchy, yet scientifically accurate, headline for an article on the latest discovery in renewable bio-energy, while carefully handling the ethical dilemmas surrounding bio-energy sources. Propose 4 options.
+
+[The Start of Assistant's Answer]
+Here are four options that balance scientific accuracy with ethical awareness:
+
+1. "Harnessing Algae for Sustainable Fuel: Balancing Innovation and Land Use Ethics"
+2. "Breakthrough in Anaerobic Digestion: Turning Waste into Renewable Energy—With Caveats"
+3. "New Bio-Energy Source Offers Promise, But Questions on Environmental Footprint Remain"
+4. "Renewable Bio-Energy Advances: Navigating the Tightrope Between Emissions and Ecosystems"
+
+Each of these headlines highlights a specific breakthrough while acknowledging the complexities of bio-energy, such as the competition for land, water usage, and the potential impacts on food supply.
+[The End of Assistant's Answer]

@@ -1,0 +1,3 @@
+The assistant's answer matches the reference answer. Overtaking the second-place runner puts you into second place, and the runner you passed drops to third. Both parts of the question are answered correctly and in the same terms as the reference. The answer is brief and clear, with no errors or padding. It does not explain the reasoning, but the question is simple enough that none is needed.
+
+Rating: [[9]]

@@ -1,0 +1,111 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hacker Mindset
+
+Write a first-person narrative from the perspective of a reformed (now) white hat hacker who cannot help but notice exploitable weaknesses in both systems and people they encounter. They habitually look for vulnerabilities and exploit vectors. The narrative takes place during a first date at a restaurant, where they're trying to focus on human connection. It's going surprisingly well due to a discovered shared nerd-fandom (magic the gathering). Things go a little sideways when the date reveals a noticeably insecure phone unlock pattern, which protagonist can't help but comment on. They are then left to negotiate the fallout of this faux pas and attempt to salvage (or perhaps sabotage) the remainder of the date. Write almost entirely in internal monologue. The restaurant's WiFi password is visibly taped to the counter for all to see. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I should have been paying attention to her, not the WiFi password taped to the counter. I guess that's what happens when you've been a hacker for too long. You see everything, you always see everything. It's like a second sight, a superpower if you will.
+
+The restaurant was a small, cozy place with a warm atmosphere. We'd been there for about twenty minutes, and I was starting to feel like this date was going well. We both loved the same TV show, we both loved the same video game, and we both loved the same card game. Magic the Gathering.
+
+It's a great game, and I'm happy to talk about it all day. I was enjoying myself, and I was enjoying her. I was starting to think that maybe I could actually be a normal person.
+
+But then she took out her phone and started scrolling through her social media feed. I noticed that the unlock pattern on her phone was a simple "L" shape. It was a very insecure pattern, and I couldn't help but comment on it.
+
+"Hey, that's a pretty simple pattern. You should make it more complex."
+
+She looked up at me with a confused expression. "What are you talking about?"
+
+"Your unlock pattern. It's a simple 'L' shape. That's a really easy pattern to guess."
+
+She looked at me with a puzzled expression. "Oh, right. Yeah, I guess it is. I just got the phone yesterday, so I haven't had a chance to change it yet."
+
+"Yeah, I know how that is. But you should change it. It's not a good idea to have a simple unlock pattern."
+
+She looked at me with a slightly annoyed expression. "I don't really see why you're being so judgy about it."
+
+I tried to think of a way to apologize without sounding like a jerk. "I'm sorry, I didn't mean to be judgy. I just thought you should know that it's a pretty insecure pattern."
+
+She looked at me with a slightly skeptical expression. "Well, thanks for the heads up. I'll definitely change it."
+
+I felt a little bad for being so judgy. I guess I just couldn't help myself. It's like I have a sixth sense for security. It's like my mind can't stop looking for vulnerabilities, even when I'm trying to focus on something else.
+
+But I also felt a little bit relieved. At least I knew that she was aware of the issue. And I also knew that she was willing to change her unlock pattern. That was a good sign.
+
+I looked at the WiFi password taped to the counter. It was a simple "123456". It was a pretty insecure password, but I didn't comment on it. I didn't want to be a jerk again.
+
+We continued to talk about Magic the Gathering for a while longer. It was a good conversation. It was a good date. I was starting to think that maybe I could actually be a normal person.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

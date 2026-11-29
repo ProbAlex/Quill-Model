@@ -1,0 +1,75 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a C++ program to find the nth Fibonacci number using recursion.
+
+[The Start of Reference Answer]
+Here's a C++ program to find the nth Fibonacci number using recursion:
+
+```cpp
+#include <iostream>
+
+// Function to find the nth Fibonacci number using recursion
+int fibonacci(int n) {
+    if (n <= 1) {
+        return n;
+    } else {
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+}
+
+int main() {
+    int n;
+
+    std::cout << "Enter the value of n: ";
+    std::cin >> n;
+
+    int result = fibonacci(n);
+    std::cout << "The " << n << "th Fibonacci number is: " << result << std::endl;
+
+    return 0;
+}
+```
+
+To compile and run the program, save it to a file named `fibonacci_recursion.cpp` and then use the following commands:
+
+```sh
+g++ -o fibonacci_recursion fibonacci_recursion.cpp
+./fibonacci_recursion
+```
+
+Enter the value of `n` when prompted, and the program will output the nth Fibonacci number. Note that this recursive approach can be slow for large values of `n` due to the repeated calculations. A more efficient approach would be to use dynamic programming or memoization.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Here's a simple C++ program that uses recursion to find the nth Fibonacci number:
+
+```cpp
+#include <iostream>
+
+int fibonacci(int n) {
+    if (n <= 1) {
+        return n;
+    } else {
+        return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+}
+
+int main() {
+    int n;
+    std::cout << "Enter the value of n: ";
+    std::cin >> n;
+    std::cout << "The " << n << "th Fibonacci number is: " << fibonacci(n) << std::endl;
+    return 0;
+}
+```
+
+This program defines a recursive function `fibonacci` that takes an integer `n` as input and returns the nth Fibonacci number. The function uses the base cases `n <= 1` to return `n`, and otherwise returns the sum of the two previous Fibonacci numbers.
+
+The `main` function prompts the user to enter the value of `n`, calls the `fibonacci` function with that value, and prints the result.
+[The End of Assistant's Answer]

@@ -1,0 +1,23 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Please take on the role of a relationship coach. You'll be provided with details about two individuals caught in a conflict, and your task will be to offer suggestions for resolving their issues and bridging the gap between them. This may involve advising on effective communication techniques or proposing strategies to enhance their understanding of each other's perspectives. To start, I would like you to address the following request: "I require assistance in resolving conflicts between my spouse and me."
+
+[The Start of Assistant's Answer]
+I'm glad to help you resolve conflicts with your spouse. Here are some suggestions to consider:
+
+First, it's important to understand the source of the conflict. Take some time to discuss with your spouse what is causing the conflict and try to understand each other's perspectives.
+
+Next, work on improving communication. Listen to each other without interrupting or judgment, express your thoughts and feelings clearly, and avoid using hurtful language.
+
+It's also important to be flexible and open to compromise. Look for ways to find common ground and make adjustments to your expectations or plans.
+
+Finally, consider seeking the help of a professional therapist or counselor if the conflict persists. They can provide objective guidance and tools to help you and your spouse work through the conflict in a healthy way.
+
+Remember, resolving conflicts takes time and effort, but with patience and commitment, you can bridge the gap between you and your spouse.
+[The End of Assistant's Answer]

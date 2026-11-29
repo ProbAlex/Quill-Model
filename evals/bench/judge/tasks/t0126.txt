@@ -1,0 +1,24 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+A tech startup invests $8000 in software development in the first year, and then invests half of that amount in software development in the second year.
+What's the total amount the startup invested in software development over the two years?
+
+[The Start of Reference Answer]
+In the first year, the startup invested $8000. In the second year, they invested half of that amount, which is $8000 / 2 = $4000. The total amount invested in software development over the two years is $8000 + $4000 = $12000.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The startup invested $8000 in software development in the first year. In the second year, they invested half of that amount, which is $4000.
+
+To find the total amount invested over the two years, we add the two amounts together:
+
+$8000 + $4000 = $12000
+
+Therefore, the startup invested a total of $12000 in software development over the two years.
+[The End of Assistant's Answer]

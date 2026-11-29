@@ -1,0 +1,34 @@
+[Analysis]
+
+The piece opens competently. Jolyne is introduced in a prison corridor with her Stand, Stone Free, and the first exchange with Makima has some tension. The early paragraphs have a reasonable atmosphere, with flickering fluorescent lights and whispering walls. The opening also uses Jolyne's catchphrase as the brief requested.
+
+After that the piece breaks down. From roughly the midpoint it repeats the same four-line exchange over and over with almost no variation: Jolyne's eyes widen, she realizes Makima is manipulating her, Makima says "Of course I am... That's what I do," Jolyne says "But I don't want to be manipulated," and Makima replies "I can help you escape, but you have to trust me." This block repeats more than twenty times, word for word. It adds no information, no escalation, and no change in either character. The text then stops mid-sentence ("Of course you don't," Mak), so it is cut off and does not end. The piece as written is not a finished story.
+
+Against the brief, the piece misses several requirements. It is not in present tense; the narration is in past tense ("clenched", "muttered", "spun"). It does not include a battle of wits that escalates dangerously, since no Stand is used and no contest takes place beyond talk. The brief's detail that security cameras malfunction when Makima walks past is absent. Makima's signature quote is not used. The length is far over 1000 words, but almost all of the extra length is repetition, not development. The characterization is flat. Makima announces her own manipulation repeatedly, which is tell rather than show, and Jolyne's reactions are a stock pattern of widened eyes and a pounding heart. Makima does not display the cold, controlling nuance the character profile describes. Jolyne's suspicion, which the brief sets up as the engine of the story, is restated instead of developed. The dialogue is weak: lines are repetitive, use filler such as "But... but", and do not reveal anything about either character.
+
+The prose is clean at the sentence level in the first third, but the repetition damages flow and engagement throughout. The ending is absent, and the lack of any positive resolution is incidental rather than deliberate, so it does not earn any credit as darkness.
+
+[Scores]
+
+Adherence to Instructions: 3
+Believable Character Actions: 3
+Nuanced Characters: 2
+Consistent Voice/Tone of Writing: 6
+Imagery and Descriptive Quality: 5
+Elegant Prose: 4
+Emotionally Engaging: 3
+Emotionally Complex: 2
+Coherent: 3
+Meandering: 18
+Weak Dialogue: 17
+Tell-Don't-Show: 16
+Unsurprising or Uncreative: 15
+Amateurish: 16
+Purple Prose: 6
+Overwrought: 8
+Incongruent Ending Positivity: 5
+Unearned Transformations: 3
+Well-earned Lightness or Darkness: 4
+Sentences Flow Naturally: 4
+Overall Reader Engagement: 2
+Overall Impression: 2

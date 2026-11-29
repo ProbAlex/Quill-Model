@@ -1,0 +1,9 @@
+Comparison with the reference answer:
+
+The reference gives x - y = 0. The assistant reaches the same result. It treats x and y as roots of the quadratic formed by the sum and product, solves for each root, gets x = 2z and y = 2z, and concludes x - y = 0. The arithmetic and the final answer are correct.
+
+The weakness is in how the method is presented. The assistant writes the two quadratic-formula expressions directly and does not show that x and y are the roots of t^2 - (x + y)t + xy = 0, which is the step that justifies the approach. The reference shows that substitution explicitly. The assistant's version is correct, but a reader has to supply the missing step. A simpler route, (x - y)^2 = (x + y)^2 - 4xy = 0, would also have reached the answer directly.
+
+This is a minor gap in exposition and does not affect correctness.
+
+Rating: [[9]]

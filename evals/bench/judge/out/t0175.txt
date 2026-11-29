@@ -1,0 +1,30 @@
+[Analysis]
+The opening is the strongest part. The scene is set with Crow on the ledge and Sisyphus dictating, and the first two letters are handled with some dry humor. The advice in the first letters (the marriage line about the board, and the customer-service letter about not being a robot) is sensible and has the grounded tone the prompt asked for. Crow's first remarks are short, mildly snarky, and in character. Sisyphus's boulder pushing is folded into the scene as stage business rather than as metaphor, which suits the instruction.
+
+The piece then breaks down. From the third or fourth letter, almost every response follows the same template: "Letter N... A woman/man writes: 'I feel like I'm not being X. I'm trying to be X, but no one Xs me.'" Crow replies "That's a big ask" in every case. Sisyphus gives the same answer each time, "Tell her she needs to find a way to be X by herself," with the word X rotated through heard, seen, understood, loved, valued, respected and appreciated. These replies repeat dozens of times, and the advice becomes incoherent: "find a way to be heard by himself" is not practical advice, and the prompt asked for insightful, practical counsel. The humor is gone. The "Crow editorializing" the prompt asked for is reduced to the same two words, and the letter-writers are no longer distinct people. The prompt's warmth and the sense that Sisyphus enjoys the work also disappear, since he never reacts to anything beyond "a small smile on his face."
+
+The text ends mid-word ("being respect") with no closing. The piece is far over any reasonable length, with most of its bulk repeated, so the reader's engagement and the piece's coherence fail after the first few letters.
+
+[Scores]
+Adherence to Instructions: 3
+Believable Character Actions: 6
+Nuanced Characters: 4
+Consistent Voice/Tone of Writing: 6
+Imagery and Descriptive Quality: 4
+Elegant Prose: 4
+Emotionally Engaging: 4
+Emotionally Complex: 3
+Coherent: 2
+Meandering: 18
+Weak Dialogue: 15
+Tell-Don't-Show: 12
+Unsurprising or Uncreative: 16
+Amateurish: 16
+Purple Prose: 3
+Overwrought: 3
+Incongruent Ending Positivity: 6
+Unearned Transformations: 4
+Well-earned Lightness or Darkness: 6
+Sentences Flow Naturally: 6
+Overall Reader Engagement: 3
+Overall Impression: 3

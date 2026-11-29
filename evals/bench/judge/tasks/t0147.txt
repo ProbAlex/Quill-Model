@@ -1,0 +1,19 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+How do the stages of life shape our understanding of time and mortality?
+
+[The Start of Assistant's Answer]
+The stages of life shape our understanding of time and mortality in various ways. In childhood, time is often perceived as endless and mortality is not a concern. As we grow older, we become more aware of the passage of time and the inevitability of death. This awareness can lead to a greater appreciation for the present moment and a desire to make the most of our time on earth.
+
+In adulthood, we may begin to reflect on our own mortality and the mortality of those around us. This can lead to a greater sense of urgency and a desire to make a meaningful impact on the world. We may also begin to think more deeply about the meaning of life and the legacy we want to leave behind.
+
+In later life, we may become more focused on the present moment and less concerned with the future. This can lead to a greater sense of acceptance and peace, as we come to terms with our own mortality and the mortality of those around us. We may also begin to reflect on our own life and the impact we have had on the world, and find a sense of fulfillment and purpose in our legacy.
+
+Overall, the stages of life shape our understanding of time and mortality by influencing our priorities, values, and sense of purpose. As we grow older, we become more aware of the finite nature of life and the importance of making the most of our time on earth.
+[The End of Assistant's Answer]

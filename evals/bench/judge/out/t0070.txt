@@ -1,0 +1,5 @@
+The second question asks what the startup invests in year three if it halves the previous year's amount. The reference answer is $2000, from half of $4000. The assistant's answer gives $2000 and shows the step: second-year spending was $4000, half of that is $2000. The answer is correct, directly responsive, and clearly explained. The restatement of the strategy at the start is a little wordy but it does not distract.
+
+The answer is accurate and well organised. It loses a point only for being slightly padded for a one-step calculation.
+
+Rating: [[9]]

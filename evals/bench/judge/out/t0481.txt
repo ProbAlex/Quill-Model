@@ -1,0 +1,9 @@
+Checking the math independently: a total below 3 can only come from a sum of 2, and the only outcome with sum 2 is (1,1). The sum 3 outcomes, (1,2) and (2,1), are at least 3, so they count as favorable. So there is exactly 1 unfavorable outcome out of 36.
+
+P(total >= 3) = 1 - 1/36 = 35/36 ≈ 0.972.
+
+The reference answer is wrong. It says there are 2 outcomes with a sum of 2, but (1,2) and (2,1) both sum to 3. Its final 34/36 is therefore incorrect.
+
+The assistant's answer is correct. It gives 35/36 with a valid complement-rule argument. The explanation is short but complete, and it does not need more detail.
+
+Rating: [[9]]

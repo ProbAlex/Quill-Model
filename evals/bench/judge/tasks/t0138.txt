@@ -1,0 +1,154 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Lost & Found in Osaka
+
+Slice of Life / Coming-of-Age: First Connection. Write one scene within a larger story set in Osaka, Japan. A shy, introverted teenager & synthesizer nerd, is browsing the electronics district of Den Den Town. She is drawn to the sound of an electric guitar. A girl, slightly older and radiating confidence, is busking near the entrance to a crowded arcade, playing a blistering rendition of a classic anime theme. The scene takes us through their initial awkward interaction, transitioning into a surprisingly easy conversation. The busker, intrigued by the teenager's quiet intensity and knowledge of music, suggests they grab some sushi at a nearby kaitenzushi (conveyor belt sushi) restaurant. They bond briefly over a niche anime soundtrack they both love. Write primarily in dialogue, capturing the distinct voices of the two characters: the teenager's hesitant and -- initially -- awkward speech, and the busker's more outgoing and playful tone. 
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The fluorescent hum of Den Den Town wrapped around her like a blanket, all neon and buzzing power lines. Hana pressed her shoulders into the crowd, eyes flicking over the towering displays of synths and amps. Then she heard it—a blistering electric guitar, ripping through the air near the arcade entrance.
+
+The sound cut through the static. Hana stopped walking.
+
+The girl at the edge of the arcade entrance didn't look like she'd been there long—maybe twenty, denim jacket worn over a band tee, one foot tapping to the rhythm. She didn't look up when Hana paused, but she didn't stop playing either.
+
+"You're playing that too loud," Hana said, and immediately felt ridiculous.
+
+The girl glanced over, a slow smile spreading across her face. "You heard it?"
+
+"I know it," Hana said. Her voice came out quieter than she meant it to.
+
+"You know it?" The girl grinned, strumming a chord that seemed to wobble with effort. "Okay. That's interesting."
+
+Hana shifted her bag on her shoulder. "I... I just—" She trailed off, staring at the arcade crowd instead of the girl.
+
+"You into synths or guitar?" the girl asked.
+
+"Both," Hana said. "I mean—" She stopped. "I make music."
+
+The girl looked at her properly for the first time. "You make music?"
+
+"I'm... I make synths. I—" Hana gestured vaguely at the electronics around them. "I fix them. I..."
+
+"Fix them?" The girl chuckled, and it wasn't unkind—more curious. "Or build them?"
+
+"Both, I guess."
+
+"Both," the girl repeated, like she was trying it out. "That's a lot of 'both.'"
+
+Hana laughed despite herself. It surprised her.
+
+The girl leaned into the guitar, strumming a slower, more melancholic passage. "You're quiet," she said. "Not rude. Just... observant."
+
+"I'm not quiet," Hana said, though she wasn't sure why she felt the need to correct her.
+
+"Okay." The girl grinned. "But you're the kind of quiet that makes people notice you."
+
+Hana looked down at her shoes. "That's..."
+
+"I know," the girl said. "It's a weird thing to say to a stranger."
+
+"I'm not a stranger," Hana said, and then realized how awkward that sounded.
+
+The girl laughed again, and this time she turned toward Hana. "You're not a stranger," she agreed. "You're someone who knows what a song sounds like. That's different."
+
+The guitar riff ended, and the girl let the silence sit for a moment. Then she said, "You want to grab some sushi?"
+
+Hana blinked. "I—"
+
+"Kaitenzushi," the girl said. "It's right there. I'm starving."
+
+"Okay," Hana said. "Okay."
+
+They walked toward the restaurant, the girl talking about the anime soundtrack they both knew—the way it layered melancholic melodies over chaotic drums, how it made the arcade crowd feel like it was part of the music. Hana nodded, quiet but engaged, and the girl seemed to notice.
+
+"You're into it," she said.
+
+"I am," Hana said. "I just—" She stopped again.
+
+"Just what?"
+
+"I don't know how to say it," Hana admitted.
+
+The girl smiled. "You don't have to say it."
+
+They sat at a small table, the conveyor belt of sushi spinning past. Hana picked up a piece of tuna, and the girl reached over and took it, smiling.
+
+"You know this one?" the girl asked, pointing at the screen showing the anime title.
+
+"Yeah," Hana said. "I know it."
+
+The girl nodded, and for a moment, the conversation felt easy—not because it was effortless, but because they were both in the same space, listening to the same music, and not trying to be anything other than what they were.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

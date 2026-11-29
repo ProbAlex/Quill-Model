@@ -1,0 +1,70 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Implement a program to find the common elements in two arrays without using any extra data structures.
+
+[The Start of Reference Answer]
+You can implement a program to find the common elements in two arrays without using any extra data structures by using nested loops. Here's an example in Python:
+
+```python
+def find_common_elements(arr1, arr2):
+    # Iterate through each element in the first array
+    for i in range(len(arr1)):
+        # Iterate through each element in the second array
+        for j in range(len(arr2)):
+            # If the elements match, print the common element
+            if arr1[i] == arr2[j]:
+                print(arr1[i], end=" ")
+
+# Example usage
+arr1 = [1, 2, 3, 4, 5]
+arr2 = [3, 4, 5, 6, 7]
+find_common_elements(arr1, arr2)
+```
+
+This program will output:
+
+```
+3 4 5
+```
+
+Keep in mind that this approach has a time complexity of O(n^2) due to the nested loops. If you were allowed to use extra data structures, you could improve the time complexity by using a set or a hash table.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+To find common elements in two arrays without using extra data structures (like hash sets or dictionaries), you can use a brute-force approach. This involves comparing every element in the first array with every element in the second array.
+
+Here is a Python implementation:
+
+```python
+def find_common_elements(arr1, arr2):
+    # Iterate through the first array
+    for i in range(len(arr1)):
+        # Check if the element is already printed to avoid duplicates
+        if i > 0 and arr1[i] == arr1[i-1]:
+            continue
+            
+        for j in range(len(arr2)):
+            if arr1[i] == arr2[j]:
+                print(arr1[i])
+                break # Move to the next element in arr1
+
+# Example usage
+arr1 = [1, 2, 3, 4, 5]
+arr2 = [2, 4, 6, 8]
+find_common_elements(arr1, arr2)
+```
+
+**How it works:**
+1. The outer loop iterates through the first array.
+2. The inner loop checks if the current element exists in the second array.
+3. If a match is found, it prints the element and breaks the inner loop to avoid printing the same element multiple times.
+4. The `if i > 0 and arr1[i] == arr1[i-1]` check ensures that if the first array contains duplicates, they are only printed once.
+
+**Note:** This approach has a time complexity of O(n * m), where n and m are the lengths of the two arrays. It does not use any extra data structures beyond the loop variables, but it is less efficient than using a hash set for large arrays.
+[The End of Assistant's Answer]

@@ -1,0 +1,529 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Sisyphus Gives Advice
+Write a comedic scene in the style of Terry Pratchett featuring Sisyphus, who has started an advice column while continuing his eternal boulder-pushing. Rather than being bitter about his punishment, Sisyphus has developed a comfortably zen emotional intelligence and wisdom from his centuries of repetitive labor. Not in the cliche ways you might expect -- he's actually very grounded, warm & connected with the everyday human plight. He dictates responses to "Crow," his feathered familiar who serves as both scribe and mail carrier.
+The piece should include Sisyphus thoughtfully answering several advice-seekers' letters about everyday problems (relationship troubles, work-life balance, dealing with difficult people, life purpose doubts) while periodically returning to his boulder-pushing duties. His advice should be surprisingly insightful and practical.
+The humor should emerge naturally from the messages he receives, from mundane to risque. Sisyphus should genuinely enjoy helping others, finding meaning in this new pursuit while maintaining his boulder routine. The humour should be *understated and not forced*. Contrary to expectation, almost none of his advice involves boulder rolling metaphors (though he does sneak *one* subtle in there), nor a treatise on stoicism. We are also going against the obvious fish-out-of-water trope; in fact, he's surprisingly a natural at this.  In all of this , it's important to *show, don't tell*.
+The format should be largely epistolary, with the occasional interjection for scene setting.
+One of the advice letters is illegibly smudged, causing guesswork and hilarity. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Dear Reader,
+
+Your letter arrived yesterday, and I must say it made me smile. You ask about the man who keeps "borrowing" your things. I've been rolling this boulder for so long I’ve learned that objects are often just excuses for feelings. He likely wants to feel useful or wanted. Try telling him what you need, not just what you have. Then, push the boulder a little further.
+
+Now, about the boulder. It’s heavy. It’s relentless. But I’ve found that the trick isn’t to stop, it’s to notice the rhythm. I push, I rest, I push again. It’s less about the climb and more about the breath.
+
+Yours,
+Sisyphus
+
+---
+
+Dear Reader,
+
+You mention feeling stuck in a job that feels meaningless. I know that feeling. When I started, I thought the boulder was a punishment. Now I think it’s a reminder that the world is messy and we just have to keep moving. Try finding one small task each day that gives you a sense of completion. It might not fix the big picture, but it keeps you grounded.
+
+---
+
+Dear Reader,
+
+You ask about a relationship that feels "stuck." I’ve spent centuries watching people try to force things to change. Usually, it’s best to sit with the discomfort and see what happens. If you can’t change the other person, focus on how you want to show up. That’s where the real work happens.
+
+---
+
+Dear Reader,
+
+You mention feeling like a failure. I’ve failed plenty of times in my life. It’s part of the process. The boulder doesn’t care about your feelings. It just keeps moving. Try to be kinder to yourself when things don’t go your way. It’s not a sign of weakness, it’s a sign of awareness.
+
+---
+
+Dear Reader,
+
+You ask about a difficult friend. I’ve seen this before. Sometimes, the best thing you can do is set a boundary. Not because you’re angry, but because you need to protect your own energy. It’s not selfish; it’s necessary.
+
+---
+
+Dear Reader,
+
+You mention feeling lost. I’ve felt that too. It’s okay to be lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step. That’s all you can do.
+
+---
+
+Dear Reader,
+
+You ask about a secret you’re keeping. I’ve kept plenty of secrets in my time. Sometimes, the truth is more liberating than the lie. If you can, try sharing it with someone you trust. It might feel scary, but it’s often the first step toward clarity.
+
+---
+
+Dear Reader,
+
+You mention feeling overwhelmed by life. I’ve been there. It’s easy to feel like the world is too much. But I’ve learned that the world is just a collection of small, manageable moments. Focus on the one in front of you.
+
+---
+
+Dear Reader,
+
+You ask about a dream that feels unattainable. I’ve had dreams that felt impossible. But I’ve learned that the only way to get there is to start. Even if it feels small, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling disconnected from others. I’ve felt that too. It’s okay to feel alone. The key is to reach out. Even if it’s just a small gesture, it can help you feel more connected.
+
+---
+
+Dear Reader,
+
+You ask about a mistake you made. I’ve made plenty of mistakes. It’s part of being human. The key is to learn from them. Don’t let them define you.
+
+---
+
+Dear Reader,
+
+You mention feeling stuck in a rut. I’ve been there. It’s easy to feel like you’re going nowhere. But I’ve learned that the only way to change is to try. Even if it feels uncomfortable, it’s the only way forward.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of emptiness. I’ve felt that too. It’s okay to feel empty. The key is to fill it with something. Whether it’s a hobby, a conversation, or a walk, find something that brings you joy.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not good enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a fear of the future. I’ve been there. It’s okay to be afraid. The key is to face it. Don’t let fear paralyze you. Take small steps toward what you want.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a relationship that feels distant. I’ve been there. It’s okay to feel distant. The key is to try to bridge the gap. Even if it’s just a small gesture, it can help.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not living your best life. I’ve felt that too. It’s okay to feel that way. The key is to try to live it. Even if it’s imperfect, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if it’s small, it’s a start.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being stuck. I’ve been there. It’s okay to feel stuck. The key is to keep moving. Even if it’s slow, it’s a start.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not enough. I’ve felt that too. It’s okay to feel that way. The key is to remember that you are enough. Not perfectly, but enough.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being lost. I’ve been there. It’s okay to feel lost. The key is to keep moving. Even if you don’t know where you’re going, just take one step.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not in control. I’ve felt that too. It’s okay to feel that way. The key is to focus on what you can control. That’s where the power is.
+
+---
+
+Dear Reader,
+
+You ask about a feeling of being overwhelmed. I’ve been there. It’s okay to feel overwhelmed. The key is to break it down. One step at a time.
+
+---
+
+Dear Reader,
+
+You mention feeling like you’re not making a difference. I’ve felt that too. It’s okay to feel that way. The key is to find your place. Even if
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

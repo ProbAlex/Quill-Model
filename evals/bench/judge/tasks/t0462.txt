@@ -1,0 +1,45 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+What are some business etiquette norms when doing business in Japan?
+
+### Assistant A:
+Business etiquette in Japan is built around respect, hierarchy, and harmony. One of the most important norms is the use of formal titles and honorifics, such as "Mr." or "Ms." followed by a last name, rather than first names. Greetings are also highly ritualized; a slight bow is standard, and it is important to maintain eye contact while doing so.
+
+Communication tends to be indirect and polite, often prioritizing group harmony over individual expression. Punctuality is also a major expectation, as being on time for meetings is seen as a sign of respect for others' schedules. Additionally, gift-giving is common, but it should be done with proper wrapping and etiquette to show the appropriate level of respect.
+
+Finally, dressing conservatively is expected in professional settings. While specific customs can vary by industry or region, these core principles of respect and formality generally guide business interactions.
+
+### User:
+Create a video script for training new employees of a car wash business in Japan. Highlight the above etiquette norms.
+
+### Assistant A:
+Here is a short script for a training video:
+
+**Scene 1: Introduction**
+**Visual:** A clean, modern car wash interior.
+**Voiceover:** "Welcome to our team. In Japan, business is built on respect and harmony. Today, we’ll cover the etiquette that keeps our operations running smoothly."
+
+**Scene 2: Greetings and Titles**
+**Visual:** An employee greeting a customer with a slight bow.
+**Voiceover:** "Always use formal titles and honorifics. Address customers and colleagues by their last names with 'Mr.' or 'Ms.'—never use first names unless invited."
+
+**Scene 3: Punctuality and Dress**
+**Visual:** A clock showing the time, followed by a shot of employees in conservative uniforms.
+**Voiceover:** "Be on time. Punctuality shows respect for others’ schedules. Dress conservatively—neat, professional attire is expected in every interaction."
+
+**Scene 4: Communication and Gifts**
+**Visual:** A team member speaking softly to a colleague.
+**Voiceover:** "Communicate indirectly and politely. Avoid confrontation; focus on group harmony. If you give a gift, wrap it properly and present it with care."
+
+**Scene 5: Closing**
+**Visual:** The team smiling together.
+**Voiceover:** "By following these norms, we build trust and maintain professionalism. Thank you for your attention."
+
+<|The End of Assistant A's Conversation with User|>

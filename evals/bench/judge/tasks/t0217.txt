@@ -1,0 +1,476 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Lost & Found in Osaka
+
+Slice of Life / Coming-of-Age: First Connection. Write one scene within a larger story set in Osaka, Japan. A shy, introverted teenager & synthesizer nerd, is browsing the electronics district of Den Den Town. She is drawn to the sound of an electric guitar. A girl, slightly older and radiating confidence, is busking near the entrance to a crowded arcade, playing a blistering rendition of a classic anime theme. The scene takes us through their initial awkward interaction, transitioning into a surprisingly easy conversation. The busker, intrigued by the teenager's quiet intensity and knowledge of music, suggests they grab some sushi at a nearby kaitenzushi (conveyor belt sushi) restaurant. A sudden burst of fireworks outside the arcade momentarily drowns out the guitar. Write primarily in dialogue, capturing the distinct voices of the two characters: the teenager's hesitant and -- initially -- awkward speech, and the busker's more outgoing and playful tone. 
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+"Is this... this is the place?"
+
+"Yeah, this is Den Den Town. You look like you're lost."
+
+"No, I'm not. I'm just... looking at the synthesizers."
+
+"Oh, cool. I'm actually pretty into them, too."
+
+"What are you doing here?"
+
+"Just hanging out. You?"
+
+"Just browsing."
+
+"What are you looking at?"
+
+"Well, I'm trying to decide if I want to buy this one..."
+
+"Oh, that's a good one. I'm a big fan of that brand."
+
+"Yeah? What do you think of it?"
+
+"It's a little too expensive for me, but it's a great sound."
+
+"I'm not sure I can afford it, either. But it's tempting."
+
+"Yeah, it's tempting. But if you can't afford it, then you should probably save up for it."
+
+"That's probably true."
+
+"What are you going to do with it?"
+
+"I'm not sure yet. I'm still trying to figure out what I want to do with it."
+
+"What do you want to do with it?"
+
+"I don't know yet. But I think I'm going to use it to make some music."
+
+"That's cool. What kind of music do you want to make?"
+
+"I don't know yet. But I think I'm going to make some electronic music."
+
+"That's cool. What kind of electronic music do you want to make?"
+
+"I don't know yet. But I think I'm going to make some techno."
+
+"That's cool. What kind of techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some deep house."
+
+"That's cool. What kind of deep house do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"That's cool. What kind of ambient techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some dub techno."
+
+"That's cool. What kind of dub techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some acid techno."
+
+"That's cool. What kind of acid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some jungle techno."
+
+"That's cool. What kind of jungle techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some tribal techno."
+
+"That's cool. What kind of tribal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some liquid techno."
+
+"That's cool. What kind of liquid techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some minimal techno."
+
+"That's cool. What kind of minimal techno do you want to make?"
+
+"I don't know yet. But I think I'm going to make some ambient techno."
+
+"
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

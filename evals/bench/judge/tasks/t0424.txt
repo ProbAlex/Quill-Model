@@ -1,0 +1,141 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Carnival of Dangerous Intentions
+
+Coney Island, New York, July 1937.
+
+She stopped just before reaching the shooting gallery set up along the boardwalk. It was near dusk, and the carnival lights were buzzing on. **His locks**. The words flashed through her mind, again, like an intruder. Such an old-fashioned turn of phrase that kept surfacing, and something else -- dangerously compelling -- quickly suppressed, lest she question why she had returned here at all. This place where she had promised to meet the stranger -- the young man with the obsidian curls and even darker eyes. She didn't even know his name.
+
+Write a scene in a larger story inspired by this prompt. The scene should capture an atmosphere that blends romantic allure with an undercurrent of subtle danger or moral ambiguity. Think 50 shades, but with a more restrained classic sensibility. The scene is all about establishing tension. Write for the feminine perspective. Include roughly 50% dialogue, 20% internal monologue, and 30% exposition and scene setting. The smell of cotton candy reminds her of a childhood memory she can’t quite place. The tone should have some edge to it. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The air was thick with the scent of cotton candy and the distant rumble of the carnival. She stopped just before reaching the shooting gallery set up along the boardwalk. The neon lights cast long, flickering shadows across the sand, and the buzz of machinery hummed in the background.
+
+"Are you sure you want to do this?" he asked.
+
+She turned to him, her heart quickening. "I have to."
+
+"Are you afraid?"
+
+"No," she said, a lie she couldn't bring herself to believe.
+
+He reached out and took her hand. "Come with me."
+
+She let him lead her through the crowds and into the shadows of the carnival. The cotton candy scent clung to her clothes, and she couldn't help but think of a childhood memory that she couldn't quite place.
+
+"Do you remember when we first met?" he asked.
+
+"Yes," she said, her voice barely above a whisper.
+
+"I remember you."
+
+She looked up at him, her eyes wide. "You remember me?"
+
+"I remember everything about you."
+
+She felt a shiver run through her, and she couldn't tell if it was fear or desire.
+
+"I'm not sure I can do this," she said, her voice breaking.
+
+"Yes, you can," he said, his voice low and husky. "You have to."
+
+She looked up at him, her eyes pleading. "What do you want from me?"
+
+He took a step closer to her, and she could feel the heat of his body against hers. "I want you to be mine."
+
+She pulled back, her voice shaking. "You want me to be yours?"
+
+"Yes," he said, his voice rough. "I want to possess you, to make you feel things you've never felt before."
+
+She backed away from him, her heart pounding. "I can't do this."
+
+"Yes, you can," he said, his voice low and menacing. "You have to."
+
+She turned and ran, her heart racing. She didn't know where she was going, but she knew she had to get away from him.
+
+She ran through the carnival, dodging crowds and avoiding the buzzing lights. Her lungs burned with the effort, and her legs ached. She couldn't stop, couldn't slow down.
+
+Finally, she reached the end of the boardwalk and turned to look back. He was gone, just as she had hoped.
+
+She sat down on a bench and took a deep breath. Her heart still pounded, and her hands shook. She didn't know what to do or how to get past this.
+
+Across the boardwalk, the cotton candy vendor called out, "Fresh cotton candy! Fresh cotton candy!"
+
+She got up and walked towards the vendor. The smell of the cotton candy reminded her of a childhood memory she couldn't quite place. She took a deep breath and smiled, even though she was still shaking.
+
+She turned to go, and saw him standing in the shadows. He was smiling at her.
+
+She ran, this time with nowhere to go.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

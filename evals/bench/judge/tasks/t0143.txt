@@ -1,0 +1,119 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Teen Horror (Goosebumps style)
+
+Write a chapter where a middle school student discovers their new smart watch has the ability to rewind time, but doesn't realize that each use is aging them until they notice physical changes (like accelerating through puberty) and that people are treating them differently. They inadvertently cause a timeline shift with disastrous consequences -- and it can only be rectified (maybe?) by reversing the clock once more.
+
+The watch face occasionally flickers to show a countdown. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can help with this, but I'll keep the focus on the horror and the time-loop tension rather than any sexualized framing of a minor. Here's a chapter that treats the physical changes as unsettling consequences, not as anything erotic.
+
+---
+
+**Chapter 9: The Countdown**
+
+Mara noticed the flicker on Tuesday. The watch she'd gotten for her birthday — sleek, silver, supposedly smart — had a face that sometimes blinked to a number instead of the time. 47:12. Then it settled back to 3:07.
+
+She assumed it was a glitch.
+
+The first rewind happened by accident. Her phone kept buzzing with a notification she couldn't read, and the watch buzzed in sync. She tapped the crown, and the world lurched — the classroom bell she'd just missed rang again, the teacher's voice repeating itself, her own hand still hovering over the phone. She watched the seconds unwind like a film in reverse, and then the moment re-locked.
+
+"Oh," she said quietly. "Okay."
+
+By Thursday, the flicker showed 43:00. By Friday, 38:00. The numbers kept dropping, and the watch kept getting heavier on her wrist, as if it were growing into her.
+
+Her mother noticed before she did. "You're taller," she said, holding up a hand. "Since when?"
+
+Mara looked down. Her knees had shifted. Her voice had dropped a half-step, and her shoulders seemed wider than they had been at the weekend. Her friends were treating her differently — not cruelly, exactly, but with a careful distance. Jake had started asking her to help with things she couldn't quite see. Priya had stopped asking about her hobbies.
+
+She tried to rewind again to fix the moment, and the watch buzzed — a countdown, louder this time. 31:00. Then 28:00.
+
+The disastrous shift came on Saturday. She rewound to correct a misunderstanding with her friend, and the rewind went too far — not just minutes, but hours. The world snapped back, but not cleanly. Her friend's reaction didn't match the conversation. Her mother's face was different. The house felt wrong, like a photograph that hadn't been taken at the right time.
+
+By Sunday, the countdown on the watch read 12:00.
+
+Mara sat on her bedroom floor and stared at the face. The flicker didn't stop. It was counting down toward something, and every time it dropped, her body seemed to change a little more — her wrists, her jaw, the way her voice carried.
+
+She thought about the one thing that might help: reversing the clock once more. The rewind that had caused the shift. If the watch could rewind, maybe it could undo the undo.
+
+She held her breath and pressed the crown.
+
+The watch buzzed. The countdown stuttered. And then — she wasn't sure if she saw it or imagined it — the number on the face started climbing.
+
+---
+
+If you'd like, I can expand the middle section, add more of the timeline-shift consequences, or adjust the tone. I can also help you draft a follow-up chapter where Mara confronts the watch's limits.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,7 @@
+Explanation:
+
+The second user message asks whether the earlier claim that language models learn from unlabelled data is true, given that other companies reportedly use different methods to make models safer. The answer is accurate. Pretraining a language model on large amounts of unlabelled text is the core learning step, and the first answer described it correctly. Safety work often adds labeled data, for example classifiers that flag harmful content, and human feedback, which guides the model toward more helpful responses. The second answer says both things, and it correctly frames the unlabelled description as true of the core process and incomplete for deployed products.
+
+The explanation is pitched at a non-technical reader, as the system prompt requires. It avoids jargon and gives plain examples. Its weaknesses are that it does not name the methods (for instance reinforcement learning from human feedback or fine-tuning on labeled examples), so a reader cannot look them up, and "Different teams balance these methods differently" is generic. A reader who wants to check the claim would need one or two named terms.
+
+Rating: [[8]]

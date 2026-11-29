@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Darkroom Revelations
+
+Write a first-person narrative from the perspective of Dani, a 25-year-old assertive art student known for her bold style and take-charge attitude in relationships. For the past semester, she's been quietly fascinated by Elliot (he/him), a 19-year-old boy in her experimental photography class. Dani has been intrigued by his unconventional masculinity: killer thrift-shop-nu-goth style, soft demeanour and quiet intellect. When they're paired for a final project requiring late nights in the darkroom, Elliot tentatively shares that he's been questioning his gender identity and expression. Set during one of these intimate darkroom sessions where the red light creates a confessional atmosphere. Explore Dani's complex attraction—her usual assertiveness complicated by her desire to protect Elliot's vulnerability, her excitement at witnessing his self-discovery, and her confusion about what this means for her own identity as someone typically attracted to more defined gender presentations. The narrative should capture the tender awkwardness of their conversations, Dani's internal struggle between taking charge and wanting to give Elliot agency, and the unexpected chemistry that develops as both find themselves in uncharted territory. Dani’s phone silently buzzes in her pocket, but she ignores it to stay focused. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The red light of the darkroom cast long shadows across the space, creating an intimate atmosphere that seemed to strip away the layers of our everyday identities. Dani, a 25-year-old art student, stood beside Elliot, a 19-year-old boy in her experimental photography class. Their project required late-night sessions in the darkroom, and Dani couldn't help but be drawn to the way Elliot moved with a quiet confidence, his killer thrift-shop-nu-goth style standing out in a sea of conventional fashion.
+
+Elliot, with his soft demeanour and quiet intellect, had always intrigued her. He was different, and in a world that often pigeonholed people into rigid categories, Dani found his unconventional masculinity both alluring and bewildering. As they worked, the red light seemed to amplify their shared vulnerability, and Elliot's tentative sharing of his questioning of gender identity and expression felt like a confession.
+
+"I've been thinking a lot about how I present myself," Elliot said, his voice barely above a whisper. "It's like... I'm not quite sure where I fit."
+
+Dani's usual assertiveness, her take-charge attitude, seemed to falter in the face of Elliot's vulnerability. She wanted to protect him, to give him space to explore his identity without the pressure of external expectations. Yet, she couldn't help but feel a rush of excitement at witnessing his self-discovery. It was as if she were witnessing a transformation, a journey into the unknown, and she found herself caught between the desire to guide and the need to let him find his own path.
+
+"It's okay," Dani said softly, trying to reassure him. "You don't have to figure it all out at once."
+
+Elliot nodded, his expression thoughtful. "That's what I've been trying to tell myself. But it's hard."
+
+Dani's phone buzzed in her pocket, a silent reminder of the world outside the darkroom. She ignored it, focusing on the task at hand and the delicate balance of their conversation. The red light cast a warm glow on Elliot's face, highlighting the sincerity in his eyes. It was a moment of connection, a shared understanding that transcended the usual boundaries of gender.
+
+As they worked, the awkwardness between them began to thaw. The tender awkwardness of their conversations was a testament to the courage it took for Elliot to share his thoughts, and Dani felt a pull towards him, a desire to be there for him in this uncharted territory. Her usual attraction to more defined gender presentations was being challenged, and she found herself grappling with the complexities of her own identity in the process.
+
+"I don't know what this means for us," Elliot said, his voice a mix of uncertainty and hope.
+
+Dani paused, considering his words. "Maybe it means we get to explore together. To see where this journey takes us."
+
+Elliot smiled, a rare and genuine expression that warmed Dani's heart. "I like that idea."
+
+The red light continued to illuminate their space, casting long shadows that seemed to symbolize the uncharted paths they were both on. Dani's usual assertiveness was challenged, but in its place was a newfound desire to give Elliot agency, to support him as he navigated his journey of self-discovery. The unexpected chemistry between them was a reminder of the complexities of attraction and the ways in which it could defy traditional boundaries.
+
+As the night wore on, the darkroom became a sanctuary, a place where they could explore their identities without judgment. The tender awkwardness of their conversations gave way to a sense of understanding and connection, and Dani found herself caught up in the whirlwind of emotions that came with witnessing Elliot's self-discovery.
+
+"I don't know where this is going," Dani admitted, her voice barely audible.
+
+Elliot looked at her, his expression a mix of vulnerability and determination. "But I know that I want to be part of it."
+
+Dani smiled, the red light casting a warm glow on their faces. "Me too."
+
+And as they worked, the boundaries of gender and identity seemed to blur, replaced by a sense of shared purpose and understanding. Dani's usual assertiveness was challenged, but in its place was a newfound desire to give Elliot agency, to support him as he navigated his journey of self-discovery. The unexpected chemistry between them was a reminder of the complexities of attraction and the ways in which it could defy traditional boundaries.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

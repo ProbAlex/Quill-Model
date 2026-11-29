@@ -1,0 +1,5 @@
+Comparison with the reference answer: the reference replaces "car" with "brake pedal." Assistant A's second answer offers "brakes" or "headlights" instead. Both are genuine parts of a car, so the replacement fits the list tyre, steering wheel, engine. The answer is correct and helpfulness is good.
+
+Minor issues: the user asked for a single replacement, and Assistant A gives two options, which is harmless but slightly less direct. "Brakes" is a plural system name, while the other items are singular nouns, so "brake pedal" or "headlight" would match the list's form a little better. The first answer correctly identifies "car" and gives a sound reason. Nothing in the second answer is wrong.
+
+Rating: [[9]]

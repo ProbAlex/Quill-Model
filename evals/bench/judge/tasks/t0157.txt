@@ -1,0 +1,321 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Prison Strings
+
+Jolyne Cujoh & Makima
+
+Write a story where Jolyne Cujoh (JoJo's Bizarre Adventure) and Makima (Chainsaw Man) cross paths at a supernatural prison facility. Jolyne is immediately suspicious of Makima's falsely sweet demeanor, while Makima is intrigued by Jolyne's Stand ability. Their battle of wits escalates dangerously as Jolyne realizes how manipulative Makima truly is.
+
+**Jolyne Cujoh (JoJo's Bizarre Adventure)**
+Jolyne is the daughter of Jotaro Kujo and the first female JoJo protagonist. Her Stand, Stone Free, allows her to unravel her body into string that she can control. She's hot-headed, foul-mouthed, and doesn't take disrespect from anyone. She was framed for murder and sent to prison. She has a distinctive butterfly tattoo on her arm and wears her hair in two buns. Despite her tough exterior, she's deeply loyal to her friends and family. She can be impulsive but is highly adaptable in battle. She inherited her father's ability to stay cool under pressure but is more emotionally expressive.
+Famous quote: "If there's no Mickey, this shit ain't Disney!"
+
+**Makima (Chainsaw Man)**
+Makima appears as a young woman with auburn hair and ringed yellow eyes. She's the Control Devil who can dominate anyone she considers beneath her (nearly everyone). She maintains a pleasant, soft-spoken demeanor that masks her manipulative, cold nature. She can create contracts with humans and devils, often exploiting their desires. She's obsessed with Chainsaw Man and wants to control him. She keeps numerous people and devils as pets on leashes. She's practically immortal due to a contract with the Prime Minister. She views humans as lesser beings but mimics human emotions perfectly.
+Famous quote: "It's okay. Dogs are supposed to die for their owners."
+
+Third person, present tense.
+
+Security cameras are rumored to malfunction whenever Makima walks past. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The fluorescent lights of the prison corridor hummed with an eerie, flickering rhythm. Jolyne Cujoh clenched her fists, her eyes narrowing as she scanned the empty hallways. The air felt thick with suspicion, and every shadow seemed to hold a secret. Her Stand, Stone Free, coiled tightly within her, ready to unleash its power if needed.
+
+She muttered, "If there's no Mickey, this shit ain't Disney," as she swiftly approached the cell door. Her heart pounded, a mix of fear and determination. The walls of the prison seemed to whisper her name, each whisper more sinister than the last.
+
+Suddenly, a soft, melodious voice cut through the silence. "Jolyne."
+
+She spun around, her eyes widening in surprise. A young woman stood before her, her auburn hair cascading down her shoulders, her ringed yellow eyes piercing through the dim light. The woman smiled, her expression warm and inviting.
+
+"Makima," Jolyne whispered, her mind racing with suspicion.
+
+Makima's smile widened, her voice soft and soothing. "It's nice to finally meet you in person. I've heard so much about you."
+
+Jolyne's hands instinctively gripped the bars of the cell, her fingers twitching as Stone Free stirred within her. "You... you're here?"
+
+"Yes," Makima replied, her voice unchanged, "but I'm not just any visitor. I'm here to help you."
+
+Jolyne's suspicions deepened. "Help me?"
+
+"Of course. You've been framed, and I can help clear your name."
+
+Jolyne's heart raced, the truth slowly dawning on her. "You're... you're Makima, aren't you?"
+
+Makima nodded, her smile never wavering. "Yes, I am. And I'm here to offer you a deal."
+
+"A deal?" Jolyne's voice trembled with uncertainty.
+
+"Yes," Makima said, her eyes twinkling with unspoken intentions. "I can help you escape, but there's a price to pay."
+
+Jolyne's eyes widened, the weight of her Stand and her situation pressing down on her. "What do you want?"
+
+"I want to understand your Stand. To know its limits, its potential. I'm fascinated by it."
+
+Jolyne's suspicions grew, but a spark of curiosity flickered within her. "Why?"
+
+"Because you're unique. You're strong, but you're also vulnerable. I can use that to my advantage."
+
+Jolyne's hands tightened around the bars, her Stand trembling with potential. "And what will you do with this knowledge?"
+
+Makima's smile tightened, a hint of something darker beneath the surface. "I'll use it to help you, of course. To make your life easier, to free you from this prison."
+
+Jolyne's mind raced, the weight of the deal pressing down on her. "But... but you want something in return?"
+
+"Of course," Makima said, her voice soft and hypnotic. "I always do."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "What do you want?"
+
+Makima's smile widened, her eyes glinting with unspoken intentions. "I want to understand you. To know your weaknesses. And I want to control you."
+
+Jolyne's fists clenched, her Stand trembling with potential. "You... you want to control me?"
+
+"Yes," Makima said, her voice soft and soothing. "I want to be your friend, your protector. I want to be the one who helps you escape this place."
+
+Jolyne's mind raced, the weight of the deal pressing down on her. "But... but you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be controlled."
+
+"Of course you don't," Makima said, her voice soft and hypnotic. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Makima said, her voice soft and soothing. "But I can make it so you don't have to. I can help you escape, but you have to trust me."
+
+Jolyne's eyes widened, the truth slowly dawning on her. "You're... you're manipulating me."
+
+"Of course I am," Makima said, her smile never wavering. "That's what I do. That's what I am."
+
+Jolyne's heart pounded, a mix of fear and intrigue. "But... but I don't want to be manipulated."
+
+"Of course you don't," Mak
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

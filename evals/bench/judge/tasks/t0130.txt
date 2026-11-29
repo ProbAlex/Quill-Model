@@ -1,0 +1,337 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Teen Horror (Goosebumps style)
+
+Write a chapter where a middle school student discovers their new smart watch has the ability to rewind time, but doesn't realize that each use is aging them until they notice physical changes (like accelerating through puberty) and that people are treating them differently. They inadvertently cause a timeline shift with disastrous consequences -- and it can only be rectified (maybe?) by reversing the clock once more.
+
+A stray cat near the school looks at the student with uncanny recognition after each rewind. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The clock on my smart watch ticked down, the second hand spinning backward like a frantic, uncontrollable pendulum. It was a strange, unsettling sensation, as if my own thoughts were reversing, rewinding to a time before I had even known this device existed.
+
+I was in the middle of my algebra class, the teacher droning on about equations and the intricacies of geometry. The watch, a gift from my parents, had been a mystery to me, a sleek black band with a glowing screen that seemed to know things I didn't.
+
+"Class, let's move on to the next problem," the teacher said, his voice muffled as I stared at the watch.
+
+The second hand hit zero, and the watch beeped, a sharp, jarring sound that pierced the quiet of the room. I looked at the watch, and my heart skipped a beat. The time on the screen had changed. It was now 2:00 PM, an hour earlier than it should have been.
+
+I swiped the screen, and the watch displayed a message: "Time Rewound."
+
+I had no idea how this had happened. I had not pressed any buttons or activated any functions. Yet, there it was, the evidence of my watch's strange abilities.
+
+I looked up at the teacher, who was still droning on, oblivious to the world around him. I felt a rush of adrenaline, a mix of curiosity and fear.
+
+What would happen if I rewound the time again?
+
+I looked at the clock, which had now advanced to 2:15 PM. I could rewind the time once more, and perhaps I could undo the changes that had occurred.
+
+I pressed the button, and the second hand started spinning backward again. This time, the watch beeped, and the time on the screen showed 2:00 PM again.
+
+I had rewound the time, and the changes that had occurred in the hour had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and there was a stray cat, sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 1:45 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 1:30 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 1:15 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 1:00 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 12:45 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 12:30 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 12:15 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 12:00 PM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 11:45 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 11:30 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 11:15 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 11:00 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 10:45 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 10:30 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 10:15 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 10:00 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 9:45 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 9:30 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I looked out the window, and the stray cat was still sitting on the windowsill, staring at me with an uncanny recognition. The cat seemed to know something, to understand the changes I was experiencing.
+
+I felt a chill run down my spine, and I knew that I had to act quickly to undo the changes before they became too much to bear.
+
+I pressed the button again, and the second hand started spinning backward once more. This time, the watch beeped, and the time on the screen showed 9:15 AM.
+
+I had rewound the time, and the changes that had occurred in the 15 minutes had been erased.
+
+I felt a sense of relief, but also a growing unease.
+
+What if the changes were not so easily undone? What if the watch's ability to rewind time had consequences that I could not foresee?
+
+I
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

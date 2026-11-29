@@ -1,0 +1,366 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+The bailiff mispronounces witnesses’ names with an ominous booming voice. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The Bailiff, a gaunt figure with a voice like a thunderclap, bellowed: “All rise for the honorable Court of Dreaming!”
+
+The room was vast and shadowed, lined with plush velvet seats and a dais where Dream, the judge, sat hunched over a stack of scrolls. The air was heavy with the scent of old parchment and faintly of lavender.
+
+“This is the case of First Love versus Mora,” Dream began, his voice muffled by a silk scarf. “First Love, a humble entity who crafts the tender moments of youthful romance, claims that Mora has invaded and corrupted a dream she created for a schoolboy named Max.”
+
+The Bailiff boomed, “Max!”
+
+“Yes, Max,” First Love said, a faint blush creeping up her cheeks. “The dream was simple: Max lying in a field of wildflowers with his crush, always ending in a muddled almost-kiss and a whirlwind of emotions. It was a cherished memory.”
+
+The Bailiff bellowed, “Cherished?”
+
+“Yes, cherished. But now Mora has infiltrated the dream, transforming it into a nightmare. She has turned the girl into a terrifying, yet still confusingly attractive vision who sits on Max’s chest and feeds on his breath.”
+
+The Bailiff booms, “Terrifying?”
+
+“Yes, terrifying,” Dream murmured, his eyes narrowed. “Mora, you have the floor.”
+
+Mora, a tall, gaunt figure with a Slavic accent, leaned forward. “Yes, Your Highness. Let me explain. A girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat. Max’s dream was a feast, and I am but a guest. I merely took what was rightfully mine.”
+
+“Mora,” Dream sighed, “your actions have disrupted a tender moment. You have turned a sweet dream into a nightmare.”
+
+Mora shrugged. “A girl’s gotta eat too, you know?”
+
+The Bailiff booms, “You know what?”
+
+“Yes, I know,” Dream sighed, his eyes glazing over. “I know. But this is a delicate matter. First Love, how do you respond to this?”
+
+First Love clutched her hands together. “I understand that you are hungry, Mora. But Max’s dream was meant to be a happy memory. It is a part of his psyche that he cherishes.”
+
+The Bailiff booms, “Psyche?”
+
+“Yes, psyche. It is a delicate balance, Your Highness.”
+
+Dream rubbed his temples. “Indeed it is. I have heard your argument, Mora, but I must consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora grinned. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream sighed. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream rubbed his temples again. “I am tempted to some mischief in the resolution of this case. But I must uphold the law.”
+
+The Bailiff booms, “Law?”
+
+“Yes, law. I must find a resolution that respects both First Love’s work and Mora’s needs.”
+
+Mora shrugged. “I am but a guest, Your Highness. I merely took what was rightfully mine.”
+
+The Bailiff booms, “Rightfully mine?”
+
+“Yes, rightfully mine.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness. And children dream of many things. But a girl’s gotta eat too, you know?”
+
+The Bailiff booms, “Eat?”
+
+“Yes, eat.”
+
+Dream rubbed his temples again. “I understand. But I must also consider the integrity of the dreamscape. If I allow Mora to continue this invasion, other entities may follow suit. It would be a slippery slope.”
+
+First Love nodded. “Exactly, Your Highness. We must protect these tender moments.”
+
+Dream sighed. “I understand. But I must also consider the impact on Max. He is a child, and his dreams are a reflection of his innermost desires.”
+
+Mora shrugged. “He is a child, Your Highness.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

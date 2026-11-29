@@ -1,0 +1,293 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Overthinking It
+
+Write a first-person narrative from the perspective of an intelligent 8th-grade girl with social anxiety who has developed a crush on a classmate. The narrative takes place during a group science project where they're paired together, as she cycles through rehearsed conversations while second-guessing each potential approach. Her inner thoughts should reveal the gap between her articulate internal voice and her difficulty expressing herself aloud, her fears of coming across as desperate or weird, and the exhausting process of monitoring her every word, expression, and movement for potential embarrassment. Write almost entirely in internal monologue. She doodles tiny sketches in her lab notes, each representing a different group member. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The group is quiet, and I'm trying to figure out what to say. I've already rehearsed three different openings in my head—something about the experiment, something about the project, and one I thought was clever but now feels ridiculous. I doodle a tiny sketch of Alex in my lab notes, careful not to make it too detailed so I won't be caught.
+
+I'm overthinking this. I know I'm overthinking it, but my brain keeps going in circles.
+
+"Hey, Alex," I say, my voice coming out a little too loud. I adjust my posture, hoping I don't look like I'm about to fall over.
+
+"Hey," Alex says, looking up from their paper.
+
+"So," I start, and then I stop. What was I going to say?
+
+I replay it in my head. I'm not sure I want to say anything that sounds like I'm trying too hard. But if I don't say anything, will they think I'm boring? Or weird?
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+"I'm trying to figure out what to say," I admit.
+
+"You're doing great," Alex says.
+
+"Really?" I ask, relieved but also a little confused.
+
+"Yeah," Alex says, and then they look back down at their paper.
+
+I feel like I'm being too much. Like I'm not contributing to the project, and I'm just trying to get Alex's attention. I'm not sure how to handle that.
+
+I doodle another sketch, this one of the other group members. They seem to be working on their own stuff, but I'm still trying to figure out what to do.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I'm overthinking this. I know I'm overthinking it, but I can't seem to stop. I keep rehearsing conversations in my head, and I keep second-guessing myself.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+I doodle another sketch, this one of Alex's face. It's not perfect, but I'm trying to capture the feeling of wanting to be close to them.
+
+I try to focus on the project, but it's hard to concentrate when my mind is racing. I feel like I'm not being productive, and I'm not sure how to fix that.
+
+I doodle another sketch, this one of myself. It's awkward, like I'm trying to capture the feeling of being nervous.
+
+I try to take a deep breath and calm myself down. I remind myself that I'm just a normal person, and that I'm not the only one who feels like this.
+
+I try to focus on the project, but my mind keeps wandering. I keep thinking about what I want to say to Alex, and how I want to say it.
+
+I'm not sure how to handle this. I'm not sure how to be myself around Alex. I feel like I'm always trying to impress them, and I'm not sure if that's a good thing.
+
+
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

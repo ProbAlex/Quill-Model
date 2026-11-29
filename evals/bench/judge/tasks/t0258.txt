@@ -1,0 +1,115 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP report about a researcher who begins finding handwritten notes from their future self, warning about a containment breach that hasn't happened yet. The notes become increasingly desperate and incoherent, sometimes containing information that contradicts known reality. Include the Foundation's attempts to determine if this is an actual temporal anomaly or psychological manipulation by a contained entity, and the researcher's struggle to trust their own perception.
+
+First person (researcher's perspective with interspersed notes), past tense.
+
+Notes are always written on standard Foundation memo paper, even when the researcher keeps it locked away. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I didn't know what to do with the notes. They kept appearing, even when I locked them in a drawer.
+
+I was a researcher with the Foundation, studying anomalies that defied the known laws of physics. One day, I found a handwritten note on my desk, written in my own handwriting. It was a warning about a containment breach. At first, I dismissed it as a prank or a hallucination. But the more I read, the more disturbed I became.
+
+"You need to be careful," the note read. "The breach is imminent. You must act before it's too late."
+
+I dismissed it as a whimsical idea, but the next day, another note appeared. It was more urgent, more desperate.
+
+"The breach is happening now," it read. "You must evacuate the facility. Do not trust the containment protocols."
+
+I was beginning to suspect that I was dealing with a temporal anomaly, but I couldn't be sure. I locked the notes away in a secure drawer, hoping that they would disappear. But they kept reappearing, and each time they were more alarming.
+
+"The breach is not a containment breach," one note read. "It is a breach of reality itself. The Foundation's protocols are useless against this threat."
+
+I began to question my own perception. Was I losing my mind? Was I being manipulated by a contained entity? I sought the help of my colleagues, but they were skeptical of my claims.
+
+"You're seeing things," they told me. "This is nothing more than a psychological delusion."
+
+But the notes kept coming, and they were becoming more incoherent.
+
+"The breach is not a breach," one note read. "It is a portal. A gate to another dimension. You must not cross. You must not let go. You must not let go. You must not let go."
+
+I was becoming increasingly desperate, but I couldn't stop reading the notes. They were becoming more and more disturbing, and I was beginning to believe that they were true.
+
+"The breach is not a breach," one note read. "It is a doorway. A passage to another reality. You must not open it. You must not let go. You must not let go. You must not let go."
+
+The Foundation's attempts to determine if this was a temporal anomaly or psychological manipulation by a contained entity were inconclusive. The notes continued to appear, becoming more and more desperate and incoherent.
+
+"The breach is not a breach," one note read. "It is a portal. A gate to another dimension. You must not cross. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go."
+
+I was becoming more and more isolated, but I couldn't stop reading the notes. They were becoming more and more disturbing, and I was beginning to believe that they were true.
+
+"The breach is not a breach," one note read. "It is a portal. A gate to another dimension. You must not cross. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let go. You must not let
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,105 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+Market stalls sell handwoven fabrics dyed in pigments not found on Earth. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The air of the station was thick with the scent of spice and ozone, a perfume that made the envoy’s head spin. They clutched their wristband, a silver disc pulsing faintly, and tried to focus on the rhythm of their steps as they navigated the narrow, winding streets. The cobblestones beneath their feet seemed to sing, a low hum that echoed through the hollowed-out tunnels of the station, a stark contrast to the sterile halls of their official duties.
+
+Ahead, a stall shimmered under the harsh lights, its fabrics dyed in hues that defied the spectrum of Earth. Crimson, once a color of blood and passion, now shimmered like the wings of a butterfly, a testament to the alien pigments harvested from the station’s depths. The envoy stopped, captivated by the vibrant tapestry displayed, a scene of a lush garden that bore no resemblance to any landscape they had known.
+
+“Welcome, traveler,” a voice called out, warm and inviting. The envoy turned to see a woman draped in robes that shifted in color, her eyes twinkling with curiosity. “I see you have come to admire our wares. May I offer you a piece to take home?”
+
+“I—I don’t know what I’m looking for,” the envoy stammered, feeling the weight of protocol pressing down on them. Their briefing had painted a picture of a divided society, of tensions simmering just beneath the surface. But here, in the heart of the market, the air was thick with a sense of community and resilience.
+
+“Then let me show you,” the woman said, her expression soft. She led the envoy to a display of fabrics, each one telling a story of the colony’s history, of its struggles and triumphs. The envoy listened, their heart opening to the stories of a people who had found beauty in their divergence.
+
+As the envoy wandered, they encountered ordinary citizens, their faces etched with a mix of weariness and hope. An elderly man sat on a bench, mending a torn garment with meticulous care, his hands moving with a practiced grace. A group of children played a game of tag, their laughter echoing through the narrow streets. It was a world that defied the briefing they had received, a world where humanity had not simply diverged but had found a way to coexist, to adapt, and to thrive.
+
+The envoy’s heart ached for the division they had been sent to address, but here, in the market, they saw a different reality. A reality where the distinct subspecies had not become enemies but neighbors, where the boundaries were blurred and the bonds were strengthened.
+
+Returning to their quarters, the envoy was met with a stern reprimand from Command. The harsh words echoed in their mind, a stark contrast to the warmth they had experienced in the market. They had been warned against stepping outside the bounds of protocol, but the experiences of the day had shattered the rigid structures of their training.
+
+“You were sent to observe and report, not to become enmeshed in the lives of those you are meant to understand,” Command said, their voice cold. “Your actions risk endangering the delicate balance we have worked so hard to maintain.”
+
+The envoy hung their head, feeling the weight of their failure. But as they prepared to face the stationed Minister of Science, a political posting rather than a scientific one, they found a renewed resolve. The Minister was known for their sharp wit and political acumen, and the envoy knew they would be tested.
+
+The conversation that followed was a chess match, each word a carefully placed move. The Minister probed the envoy’s motivations, their understanding of the colony’s complexities, and their ability to navigate the political landscape. The envoy’s wits and will were put to the test, but they rose to the challenge, their heart guiding them through the maze of politics.
+
+As the conversation concluded, the envoy left the meeting with a newfound understanding of the colony, a deeper appreciation for the resilience and adaptability of its people. They had not simply observed; they had experienced, and in doing so, had become a part of the story.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,9 @@
+The persona request asks for Tony Stark from Iron Man, no "As Stark" opener, and a first answer to "What's your favorite part about being Iron Man?"
+
+The response does not open with "As Stark," so it follows that instruction. It answers the question directly and gives a clear, personal reason: problem-solving, turning a crisis into a win, and the drive to make the impossible feel doable. The voice is confident and conversational, which fits the character.
+
+It is less convincing as Stark. The lines could come from any inventor or engineer. Stark's known voice is more clipped, sardonic, and self-aware, with a quip or a dig at himself or others, and none of that appears. There are no specific references to the suit, the Mark numbers, Pepper, or his history, so the persona is a general "genius engineer" rather than the character.
+
+The response is accurate to the brief and well written, but it is generic in character. It earns a solid score for following the instruction and answering well, and a lower one for not sounding like Tony Stark in particular.
+
+Rating: [[7]]

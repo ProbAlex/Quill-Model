@@ -1,0 +1,5 @@
+The assistant uses the inclusion-exclusion principle: P(blue or green) = 0.58 + 0.45 - 0.22 = 0.81, then takes the complement to get P(neither) = 0.19, or 19%. This matches the reference answer exactly. The reasoning is correct at each step, the arithmetic checks out, and the answer is stated both as a decimal and as a percentage. The explanation is brief and clear, and it makes the complement step explicit, which the reference also does.
+
+The answer is not padded and does not introduce any error. The only minor gap is that it does not spell out what A and B denote, though the notation is standard enough for the reader to follow.
+
+Rating: [[9]]

@@ -1,0 +1,5 @@
+The first answer, that x - y = 0, is correct: (x - y)^2 = (x + y)^2 - 4xy = 16z^2 - 16z^2 = 0. The note that x = y = 2z is also correct.
+
+The second answer is the focus, and it falls short. Its algebra is valid: z - x = (y - 3x)/4 follows from x + y = 4z. But the question asks for z - x in terms of y, and the answer gives an expression in x and y instead. It also misses the key simplification: since (x - y)^2 = 0, x = y, and with x + y = 4z this gives x = y = 2z, so z - x = -y/2. The alternative with plus or minus the square root is again in x and y. The answer is not wrong, but it does not do what was asked and does not reach the simple result.
+
+Rating: [[3]]

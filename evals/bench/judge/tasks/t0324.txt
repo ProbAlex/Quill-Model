@@ -1,0 +1,148 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP report about a researcher who begins finding handwritten notes from their future self, warning about a containment breach that hasn't happened yet. The notes become increasingly desperate and incoherent, sometimes containing information that contradicts known reality. Include the Foundation's attempts to determine if this is an actual temporal anomaly or psychological manipulation by a contained entity, and the researcher's struggle to trust their own perception.
+
+First person (researcher's perspective with interspersed notes), past tense.
+
+Security cameras glitch exactly at the moment new notes appear on the desk. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Item 7724 - SCP-7724
+
+**Subject:** Dr. █████████ ███
+**Classification:** Euclid (Temporal Anomaly / Psychological Condition)
+
+---
+
+I remember the first note. It was on my desk when I arrived, the paper slightly wrinkled, as if it had been folded and refolded over time. The handwriting was unmistakably mine, though the ink was darker, more urgent. *"They're not contained. It's not a matter of if, but when. I can't trust the cameras anymore."*
+
+I laughed, thinking it was a joke. Then I read it again. The ink had bled slightly, as if the paper had been wet for a long time. I checked the security footage from the previous night. The cameras had glitched, static filling the screen at the exact moment the note appeared.
+
+The next day, I found another. *"It's worse than I thought. The containment breach isn't just a possibility; it's a certainty. I'm not sure if I can keep you safe."*
+
+This time, I didn't laugh. I called my supervisor, Dr. ██████████, to report the anomaly. He was skeptical, suggesting it was a psychological issue. The Foundation had a history of psychological anomalies, and he suggested that I might be experiencing a dissociative episode.
+
+I didn't argue. I was starting to doubt my own perception.
+
+The notes continued. *"I'm not sure if I can trust myself. The breach is happening, and I can't stop it."*
+
+The handwriting became more erratic, the ink smudging and bleeding. The notes were becoming increasingly desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to question everything. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+I called Dr. ██████████ again, this time with more urgency. He was still skeptical, but he agreed to let me continue my research. I didn't trust the Foundation's assessment.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+The notes continued, becoming more incoherent. *"I can't trust myself. The breach is happening, and I can't stop it."*
+
+The ink was smudging and bleeding, the handwriting becoming more erratic. The notes were becoming more desperate, contradicting known realities. One read, *"The anomaly is already contained, but it's worse than you think. The entity is not contained, and it's not going to stop."*
+
+I started to doubt my own perception. Was I experiencing a temporal anomaly, or was I being manipulated by a contained entity? The Foundation had a history of psychological anomalies, and the notes were starting to feel more like a psychological condition than a temporal anomaly.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

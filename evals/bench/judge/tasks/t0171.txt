@@ -1,0 +1,361 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Prison Strings
+
+Jolyne Cujoh & Makima
+
+Write a story where Jolyne Cujoh (JoJo's Bizarre Adventure) and Makima (Chainsaw Man) cross paths at a supernatural prison facility. Jolyne is immediately suspicious of Makima's falsely sweet demeanor, while Makima is intrigued by Jolyne's Stand ability. Their battle of wits escalates dangerously as Jolyne realizes how manipulative Makima truly is.
+
+**Jolyne Cujoh (JoJo's Bizarre Adventure)**
+Jolyne is the daughter of Jotaro Kujo and the first female JoJo protagonist. Her Stand, Stone Free, allows her to unravel her body into string that she can control. She's hot-headed, foul-mouthed, and doesn't take disrespect from anyone. She was framed for murder and sent to prison. She has a distinctive butterfly tattoo on her arm and wears her hair in two buns. Despite her tough exterior, she's deeply loyal to her friends and family. She can be impulsive but is highly adaptable in battle. She inherited her father's ability to stay cool under pressure but is more emotionally expressive.
+Famous quote: "If there's no Mickey, this shit ain't Disney!"
+
+**Makima (Chainsaw Man)**
+Makima appears as a young woman with auburn hair and ringed yellow eyes. She's the Control Devil who can dominate anyone she considers beneath her (nearly everyone). She maintains a pleasant, soft-spoken demeanor that masks her manipulative, cold nature. She can create contracts with humans and devils, often exploiting their desires. She's obsessed with Chainsaw Man and wants to control him. She keeps numerous people and devils as pets on leashes. She's practically immortal due to a contract with the Prime Minister. She views humans as lesser beings but mimics human emotions perfectly.
+Famous quote: "It's okay. Dogs are supposed to die for their owners."
+
+Third person, present tense.
+
+A dim overhead light flickers in the prison corridor at irregular intervals. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The dim overhead light flickers in the prison corridor at irregular intervals, casting long, trembling shadows across the tiled walls. Jolyne Cujoh stands at the end of the hallway, her hands clenched at her sides, her two buns bouncing with each sharp breath. She’s been in this place long enough to know that every flicker of light is a test of endurance. Her Stand, Stone Free, hums beneath her skin—a restless, unraveling energy she keeps tightly coiled.
+
+Across the corridor, Makima appears—not as a threat, but as a visitor. Her auburn hair is perfectly styled, her yellow-ringed eyes soft and almost apologetic. She walks slowly, as if she owns the space, and her voice is gentle, almost lulling.
+
+"Jolyne," she says softly. "I heard you were in here. And I thought… perhaps we could talk."
+
+Jolyne’s jaw tightens. She knows that tone. It’s the voice of someone who has never been truly hurt, but has learned how to make others feel safe—until they aren’t.
+
+"You’re here?" Jolyne asks, her voice flat.
+
+"I’m here," Makima repeats, her smile unchanged. "And I’m not here to threaten you. I’m here to understand you."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m curious," Makima says, her voice dropping just a fraction. "You’re strong. You’re angry. You’re… real. And I’m not sure I’ve ever met someone like you."
+
+Jolyne doesn’t answer. She’s already scanning the corridor—the way Makima’s posture shifts slightly when she speaks, the way her ringed eyes flicker with something beneath the surface. Stone Free buzzes, a low, restless hum that feels like a warning.
+
+"You’re not just a visitor," Jolyne says. "You’re… something."
+
+Makima smiles. "Something?"
+
+"Something that doesn’t belong here."
+
+"Perhaps," Makima says, "but I’m not here to judge. I’m here to listen."
+
+Jolyne steps closer. "And if I don’t listen?"
+
+"Then I’ll leave," Makima says, her tone still soft. "But I’d rather not."
+
+Jolyne’s hand drifts toward her arm—the butterfly tattoo, faded but still visible. She doesn’t speak, but her expression is unreadable. Stone Free pulses, a low hum beneath her skin. She doesn’t let go of the feeling.
+
+"You’re dangerous," Jolyne says.
+
+"Dangerous?" Makima’s smile widens slightly. "Or just… honest?"
+
+"You’re not honest."
+
+"No," Makima admits, "but I’m not lying either. I’m just… very good at what I do."
+
+Jolyne’s eyes flick to the flickering light again. It’s the same light that’s been flickering for hours, but now it feels different. Like it’s watching.
+
+"You’re not just a prisoner," Makima says. "You’re a person. And I’m not sure I’ve ever seen someone so… unfiltered."
+
+Jolyne’s fist clenches. "You’re not just a person."
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not here to help," Jolyne says.
+
+"No," Makima agrees. "But I’m here to understand."
+
+Jolyne’s eyes narrow. "And what does that mean?"
+
+"It means I’m not here to fix you," Makima says. "I’m here to see you."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’re not just a visitor," Makima says. "You’re a person."
+
+"And you’re not just a person," Jolyne replies.
+
+"No," Makima says, her voice soft but steady. "But I’m not a monster either."
+
+The light flickers again. Jolyne’s hand tightens around her arm. Stone Free hums, a low, restless rhythm. She doesn’t speak, but her expression is unreadable. She’s not afraid. She’s just… alert.
+
+"You’
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

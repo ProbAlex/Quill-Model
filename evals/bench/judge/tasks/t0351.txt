@@ -1,0 +1,68 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+x+y = 4z, x*y = 4z^2, express x-y in z
+
+[The Start of Reference Answer]
+We have two equations:
+
+1) x + y = 4z
+2) xy = 4z^2
+
+First, let's solve equation 1 for x:
+
+x = 4z - y
+
+Now, substitute this expression for x in equation 2:
+
+(4z - y)y = 4z^2
+
+Expand the equation:
+
+4zy - y^2 = 4z^2
+
+Now, let's solve this equation for y:
+
+y^2 - 4zy + 4z^2 = 0
+
+This is a quadratic equation in y. We can use the quadratic formula to solve for y:
+
+y = (4z ± √((4z)^2 - 4(4z^2))) / 2
+
+y = (4z ± √(16z^2 - 16z^2)) / 2
+
+y = (4z ± 0) / 2
+
+y = 2z
+
+Now that we have y in terms of z, we can substitute it back into the expression for x:
+
+x = 4z - y
+x = 4z - 2z
+x = 2z
+
+Finally, we can express x - y in terms of z:
+
+x - y = 2z - 2z = 0
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+From x + y = 4z and xy = 4z², we can use the identity:
+
+(x - y)² = (x + y)² - 4xy
+
+Substituting the given values:
+
+(x - y)² = (4z)² - 4(4z²)
+(x - y)² = 16z² - 16z²
+(x - y)² = 0
+
+Therefore, x - y = 0.
+
+Note: This means x = y = 2z, so the difference is zero regardless of z.
+[The End of Assistant's Answer]

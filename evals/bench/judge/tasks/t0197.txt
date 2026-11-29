@@ -1,0 +1,91 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Biopunk -- Polymerase Chain Reaction
+
+Write a chapter set in a near-future post-apocalyptic world where corporate genetic engineering was designed with built-in obsolescence—engineered DNA lasting only one generation to maximize profits before societal collapse. Follow a  biohacker working with salvaged equipment to splice viable food crops for their settlement using rapidly degrading genetic material. As world building / window dressing, include details about jury-rigged lab equipment, and the physical toll (and unexpected upsides) of using untested genetic modifications as medicine. The plot of this chapter is centred around a black market contract.
+
+A rudimentary solar panel rig flickers with unstable voltage in the lab. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The solar panel rig flickered again, casting long, wavering shadows across the cluttered counter. Mara adjusted the salvaged microscope—its brass fittings dented from the collapse—and adjusted the focus. Outside, the settlement’s perimeter lights buzzed, a brittle orange against the grey sky. This was the heart of the underground, a space carved from a collapsed biotech warehouse.
+
+She was working on a black market contract, a deal that could save the settlement or destroy it. The contract involved splicing viable food crops using genetic material that degraded rapidly, a desperate measure against famine. The DNA samples were brittle, unstable, and required precise timing.
+
+Mara wore a worn leather jacket, her hands stained with reagents. The physical toll of the work was visible: a faint tremor in her right hand, a headache that never quite left. Yet, there were unexpected upsides. The modifications gave her a surge of energy, a clarity that made the chaos feel manageable.
+
+She mixed the saline solution with the degraded genetic material, watching the faint shimmer as the strands began to interact. The process was messy, chaotic, but necessary. The jury-rigged equipment—a modified centrifuge, a repurposed pipette—was fragile, but it held together.
+
+The settlement depended on her, and the contract was a gamble. If the crops took root, they would feed the people. If not, the collapse would be total. Mara focused, her mind sharp, her body straining, but determined. The future was fragile, but so was she.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

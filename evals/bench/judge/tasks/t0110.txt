@@ -1,0 +1,99 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. Their phone battery hovers at critically low, adding to the anxiety of the evening. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I stare at the battery icon—seven percent, maybe six—and the number feels like a verdict. Seven percent. That's not a phone. That's a countdown. I need to see them tonight, and the screen keeps reminding me that everything is running out, including the one thing I can't recharge.
+
+I rehearse it again, the way I always do. "You're acting weird," I'll say, and my voice in my head sounds too loud, too defensive. "You haven't called in days. You're pulling away." And then they'll say—what will they say? "I don't know," or "I've been busy," or worse, "I'm not sure I can keep up with this." I hear the pause. I hear the way their voice softens, and softening, in my mind, reads as withdrawal.
+
+The doorbell rings. The phone buzzes in my pocket—a text from them. "I'm outside. Sorry I'm late, I had a thing." I read it three times. *Sorry I'm late.* Sorry. Like I'm a burden. Like the distance is something I'm responsible for.
+
+I open the door and they smile—actually smile, warmly, the way they used to. They say, "Hey, I missed you," and my chest does something complicated. It loosens, and then it tightens. Because that's the thing about being loved—it feels like a door opening, and then the fear rushes in through it. If they're here, if they're warm, then what does that mean about the distance? Was it real? Or was it just me imagining it?
+
+They ask about my day. I tell them about the job, about the phone, about how I keep thinking they're leaving. They listen—actually listen, not the distracted way I'd imagined. They say, "That sounds exhausting," and I feel seen, and then I feel like I'm imagining that too. Am I imagining this? Am I just making up that they care?
+
+I start to rehearse the confrontation again—what I'll say if they're distant again tomorrow, if they don't call, if they seem less engaged. I build the argument, the evidence, the case against them. And then, just as quickly, I catch myself. "That's the pattern," I think. "That's the loop." But the loop is sticky. It feels safer than the alternative—the possibility that they're actually fine, that the distance was real but not a verdict, that I'm the one carrying all the weight of this.
+
+The phone dies while I'm sitting on the couch with them. The screen goes dark. I feel a stab of panic—the phone was my lifeline, my way of staying connected, and now it's gone. But then they take my hand, and the contact is physical, immediate, and I feel the thing I've been craving—being held, being known. It feels true. It feels like love. And then I think, *Maybe that's just me wanting it so badly that I'm fooling myself.*
+
+They say, "You're doing the thing where you spiral," and I feel exposed, but also relieved—someone else sees it. They say, "I don't want to leave," and I want to believe them, and I do believe them for a moment. Then I think, *Or maybe you're trying to fix it, and that's not the same as being there.*
+
+The evening goes on. We talk. They laugh at something I say, and the laugh is real, and I feel it in my chest—a warmth that's hard to trust. I recognize the pattern, the way I build the case against them and then feel the shame of building it. I want to interrupt it. I almost do. But the imagined scenarios are so compelling, so vivid, that interrupting feels like a risk—what if the pattern is right and I'm just being naive?
+
+The battery is dead. The phone is dark. But they're here, and they're warm, and I'm not sure what to do with that feeling except hold onto it, even as I question it. I don't know if I can trust it, or if I can trust them, or if I can trust myself to not build the case again. But for now, I'm here. I'm with them. And that feels like something, even if it doesn't last.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,3 @@
+The reference answer is "A is the grandfather of C." The assistant gives the same answer. A is B's father and B is C's father, so A is C's grandfather. The answer is correct and direct. The reply has no explanation, but the question did not ask for one.
+
+Rating: [[10]]

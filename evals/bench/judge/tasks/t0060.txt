@@ -1,0 +1,15 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Craft an intriguing opening paragraph for a fictional short story. The story should involve a character who wakes up one morning to find that they can time travel.
+
+[The Start of Assistant's Answer]
+The alarm didn't sound; it simply dissolved into a faint, humming vibration beneath the floorboards as the sun crept over the horizon. I reached for my coffee, expecting the familiar morning rattle of a city waking up, but instead felt a sudden, dizzying stretch of time—as if the air itself had loosened its grip on the room. 
+
+I opened my eyes to find my bedroom shifted—not just slightly, but impossibly. The wallpaper was faded a shade deeper, and the clock on the shelf read 3:17 AM, though my watch insisted it was noon. A memory flashed in my mind: a rain-slicked alley I didn't recognize, yet one I felt a sudden, raw ache for. I didn't panic; I just felt a strange, quiet certainty that the world outside had already moved on while I remained frozen in this strange, suspended moment.
+[The End of Assistant's Answer]

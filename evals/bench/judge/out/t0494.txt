@@ -1,0 +1,9 @@
+Comparison with the reference answer: The reference gives seven possibilities, including work at the hospital, caregiving for someone else, volunteering, medical training, research participation, rehabilitation, and preventive treatment. The question is open-ended, so the reference's breadth is a reasonable benchmark.
+
+The assistant's answer covers only the medical side of the question. It lists check-ups, ongoing treatments, a temporary illness, and clinical trials. The reference's clinical trial and rehabilitation points have counterparts, but the answer misses the most common non-medical reasons entirely: Thomas works at the hospital, is a caregiver or visitor, volunteers, or is a medical trainee. Since the question says Thomas is "very healthy," the most natural explanations are the non-medical ones, and the answer leads with the medical ones.
+
+The answer also has internal problems. It proposes chemotherapy and dialysis as reasons, which fit a patient who is seriously ill, not someone described as very healthy. It also suggests "a temporary illness or injury," which goes against the premise. The closing caveat that the reasons are speculative is accurate and useful.
+
+The answer is reasonable but narrower than the reference, and it leans on medical explanations that conflict with the stated health.
+
+Rating: [[5]]

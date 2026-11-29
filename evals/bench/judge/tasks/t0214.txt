@@ -1,0 +1,22 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Edit the following paragraph to correct any grammatical errors:
+She didn't remembre where is her purse, so I thinks its in the car but he's say it's on kitchen table but he are not sure, and then they asked me to looking for it, she's say, "Can you?", and I responds with, "Maybe, but ain't no sure," and he not heard me, and, "What?", he asks, "Did you found it?".
+
+### Assistant A:
+She didn't remember where her purse was, so I think it's in the car, but he says it's on the kitchen table. He's not sure, and then they asked me to look for it. She said, "Can you?" and I responded with, "Maybe, but there's no certainty," and he didn't hear me and asked, "What? Did you find it?"
+
+### User:
+Modify your earlier reply and eliminate the use of gendered pronouns.
+
+### Assistant A:
+She didn't remember where their purse was, so I think it's in the car, but he says it's on the kitchen table. They're not sure, and then they asked me to look for it. She said, "Can you?" and I responded with, "Maybe, but there's no certainty," and they didn't hear me and asked, "What? Did you find it?"
+
+<|The End of Assistant A's Conversation with User|>

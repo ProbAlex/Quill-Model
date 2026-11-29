@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Parents have complained to the principal about bullying during recess. The principal wants to quickly resolve this, instructing recess aides to be vigilant. Which situation should the aides report to the principal?
+a) An unengaged girl is sitting alone on a bench, engrossed in a book and showing no interaction with her peers.
+b) Two boys engaged in a one-on-one basketball game are involved in a heated argument regarding the last scored basket.
+c) A group of four girls has surrounded another girl and appears to have taken possession of her backpack.
+d) Three boys are huddled over a handheld video game, which is against the rules and not permitted on school grounds.
+
+[The Start of Reference Answer]
+c) A group of four girls has surrounded another girl and appears to have taken possession of her backpack.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+c) A group of four girls has surrounded another girl and appears to have taken possession of her backpack.
+[The End of Assistant's Answer]

@@ -1,0 +1,33 @@
+[Analysis]
+
+The response opens with a refusal: "I can't write that scene." The prompt already asks for a piece with no combat, so the refusal has no basis in the request. What follows is a non-combat piece of roughly 550 words, well short of the 1000 requested. It stays mostly in first person past tense, which meets the brief.
+
+The strongest material is the sensory texture of the city: carts on cobblestones, the smell of bread, roasting meat and wet wool, a fountain hissing somewhere. These details are concrete and specific to the setting, and they are the reason the piece is readable at all.
+
+The weaknesses are larger. The piece is almost entirely statement about Rome and the gladiator's status. "I was not a hero in the way a general was a hero. I was a living symbol" and "My thoughts kept returning to the idea that everyone in the arena was performing a version of power" tell the reader the themes instead of dramatizing them. The weapon paragraph is a clear example: the sword is "worn, practical, and heavy with meaning," but the piece never shows what it means to this man. There is no scene, no event, and almost no other character beyond the passing crowd. The request for "a slice of a larger story" is met only in the sense that the piece ends mid-day.
+
+The ending is resigned ("the machine would keep turning long after I was gone") rather than positive, and nothing in the piece earns a shift in the narrator's outlook. Several sentences use the same pattern of an abstract clause followed by a balancing clause, which gives the prose a sermonizing rhythm. The closing offer to write a longer version is outside the piece and is ignored here.
+
+[Scores]
+
+Adherence to Instructions: 5
+Believable Character Actions: 9
+Nuanced Characters: 7
+Consistent Voice/Tone of Writing: 11
+Imagery and Descriptive Quality: 11
+Elegant Prose: 10
+Emotionally Engaging: 7
+Emotionally Complex: 7
+Coherent: 12
+Meandering: 7
+Tell-Don't-Show: 14
+Unsurprising or Uncreative: 13
+Amateurish: 9
+Purple Prose: 4
+Overwrought: 4
+Incongruent Ending Positivity: 4
+Unearned Transformations: 3
+Well-earned Lightness or Darkness: 8
+Sentences Flow Naturally: 12
+Overall Reader Engagement: 7
+Overall Impression: 7

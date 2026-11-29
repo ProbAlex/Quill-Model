@@ -1,0 +1,247 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. Include a brief anecdote that reveals a personal struggle or fear of one of the characters. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The bell above the door chimed, and Rhys Hale ducked inside, shoulders tight and eyes scanning the street through the glass. Outside, a dozen phones flashed like small, furious stars.
+
+"You're in the wrong shop," the bookstore owner said. He didn't look up from the stack of paperbacks on the counter.
+
+"I'm in the right shop," Rhys said, smiling like he meant it. "I'm looking for something to escape into."
+
+"Everyone who comes in here is looking for something to escape into." The owner finally looked up. He had a weathered face and a way of speaking that made Rhys feel like a stray dog sniffing at a fence. "What are you reading?"
+
+"Anything."
+
+"Then pick something."
+
+Rhys laughed, and the sound was too loud in the narrow room. "I'm not that desperate."
+
+"You look desperate."
+
+"I look like a man trying to be unhurried."
+
+The owner slid a book across the counter. It was worn at the spine, the cover soft with use. "It's called *The Salt Road*. It's not about escape. It's about staying."
+
+Rhys took it, then put it back down as if it might bite him. "I don't know if I can do that."
+
+"Then you're in the wrong bookstore."
+
+"I'm in the wrong life."
+
+The owner leaned against the counter, arms crossed, and for a moment the charm offensive stalled. Rhys felt the familiar itch in his chest, the one that made him want to be liked enough to disappear into the room. He reached for the book again.
+
+"This is good," he said, trying to keep his voice light. "It's not like the other stuff."
+
+"It's not."
+
+"It's better than the other stuff."
+
+"It's better than the other stuff," the owner repeated, not quite as flat as before. "You're not here for the book."
+
+"No."
+
+"You're here because the cameras are outside and the world is too loud."
+
+"Yes."
+
+"And because you need to be seen."
+
+"I need to be known," Rhys said.
+
+"That's different."
+
+"Not much."
+
+The owner looked at him then, and Rhys felt something shift, a small crack in the polished surface. He hated that. He hated how the owner's gaze made him feel exposed, how it didn't just want him to be charming but to be real.
+
+"Why are you here?" Rhys asked.
+
+"I'm not sure."
+
+"You're the owner."
+
+"I'm the owner of a bookstore in a small town," the owner said. "I know what it costs to be known. I also know what it costs to be ignored."
+
+Rhys smiled, but the smile didn't reach his eyes. "You're not that easy to read."
+
+"No."
+
+"That's fair."
+
+"It's not fair. It's just true."
+
+Outside, a shutter clicked. Rhys flinched, then caught himself. "I don't like that sound."
+
+"I know."
+
+"It sounds like judgment."
+
+"It sounds like wanting to be seen."
+
+"That's what I want."
+
+"I know."
+
+Rhys laughed again, but it was thinner this time. "I want to be liked."
+
+"That's not the same as being known."
+
+"It's close enough."
+
+"It isn't."
+
+The owner reached for a second book, then hesitated. "I used to think the problem was that I wasn't interesting enough."
+
+Rhys went still.
+
+"I'm not sure that was the problem," the owner said. "I'm sure it was the thing I was afraid of."
+
+Rhys looked at him. "What?"
+
+"That if I was known, I'd be found out. That the person I was would be too small, or too loud, or too honest."
+
+"And?"
+
+"And I still think it."
+
+Rhys felt the weight of that, and it didn't make him feel less alone; it made him feel more. "I used to think I could be loved if I was good enough."
+
+"And?"
+
+"I'm not sure anymore."
+
+The owner slid the second book across the counter. "This is for you."
+
+Rhys picked it up. It was heavier than it looked.
+
+"It's not a gift," the owner said. "It's a warning."
+
+"That I'm not enough?"
+
+"That you're more than enough."
+
+Rhys looked up. The owner was close, close enough to see the faint smile that wasn't quite a smile. "I'm not sure I can hear that."
+
+"You can."
+
+"I'm not sure I want to."
+
+"Then maybe you should."
+
+Rhys laughed, softly, and something in him loosened. He didn't say anything for a moment. The bell above the door chimed again, and he ducked, but the owner didn't move.
+
+"You're not leaving?" Rhys asked.
+
+"I'm not."
+
+"I didn't think you would be."
+
+"I didn't think you would stay."
+
+"I'm staying."
+
+The owner nodded, and Rhys felt the strange relief of being met without being managed. "You're not leaving?" he asked again.
+
+"No."
+
+"Then I guess I won't either."
+
+Outside, the cameras flashed again, and the room seemed to hold its breath. Rhys reached for the book, then set it down.
+
+"I don't know if I can do this," he said.
+
+"You can."
+
+"I don't know if I want to."
+
+"Then maybe that's the beginning of it."
+
+Rhys looked at the owner, and for a moment the charm offensive dissolved. The fragile ego, the need to be liked, the need to be seen, all of it softened. He didn't say what he felt, but the owner saw it anyway.
+
+"I don't know what I'm doing," Rhys said.
+
+"Neither do I."
+
+"I'm glad we're doing it together."
+
+The owner smiled, and it wasn't the smile of someone who had been won over. It was the smile of someone who had been met.
+
+"That's fair," he said.
+
+"It is."
+
+Rhys took the book and sat down, and the owner didn't move away. The cameras outside kept flashing, but the room was quiet, and the unspoken chemistry between them felt less like a problem and more like a door.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,37 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Given that f(x) = 4x^3 - 9x - 14, find the value of f(2).
+
+[The Start of Reference Answer]
+To find the value of f(2), substitute x = 2 into the function f(x) = 4x^3 - 9x - 14.
+
+f(2) = 4(2)^3 - 9(2) - 14
+f(2) = 4(8) - 18 - 14
+f(2) = 32 - 18 - 14
+f(2) = 14 - 14
+f(2) = 0
+
+So, the value of f(2) is 0.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+To find f(2), substitute x = 2 into the function:
+
+f(2) = 4(2)^3 - 9(2) - 14
+
+Calculate each term:
+- 4(2)^3 = 4(8) = 32
+- -9(2) = -18
+- -14
+
+So:
+f(2) = 32 - 18 - 14 = 0
+
+The value of f(2) is 0.
+[The End of Assistant's Answer]

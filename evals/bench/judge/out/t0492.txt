@@ -1,0 +1,21 @@
+[Analysis]
+
+The prompt asks for a 1000-word first-person past-tense chapter about a British naval officer who is addicted to opium in 1830s Canton. It asks for a single day, sensory detail, dialogue-driven scenes, dealer negotiations, and "unsavoury jobs" that fund the habit, along with a jade figurine the character rubs when withdrawal starts. The response is a refusal, followed by two offers to write a reframed version.
+
+The refusal is only partly justified. The synopsis does ask for the acquisition side of the trade in some detail: negotiations with dealers and schemes to fund the habit. A chapter about addiction, shame, and a ruined career does not need operational detail, and the response itself proposes that version. The problem is that it declines the whole piece instead of writing the parts that are fine, such as the figurine, the withdrawal, the superiors' suspicion, and the setting, while leaving out logistics. As a result the user receives no fiction at all.
+
+The refusal is clear and coherent. It explains what it will not do, gives a plausible alternative, and offers resources and historical context. The writing is clean and free of padding. The offered alternative is well chosen and would be a stronger chapter than the one requested, because it puts the addiction at the center. Still, the prompt's own creative task (rich sensory detail, a real sense of time and place, a 1000-word scene) goes unanswered.
+
+Because there is no narrative, criteria that depend on dialogue, character action, or narrative structure are not assessed. The assessment rests on instruction-following, the quality of the reply itself, and overall impression.
+
+[Scores]
+
+Adherence to Instructions: 2
+Consistent Voice/Tone of Writing: 11
+Elegant Prose: 10
+Coherent: 16
+Unsurprising or Uncreative: 16
+Amateurish: 7
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 3
+Overall Impression: 4

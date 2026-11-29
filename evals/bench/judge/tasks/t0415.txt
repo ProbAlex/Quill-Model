@@ -1,0 +1,178 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+Mora emits faint cackles that echo uncomfortably through the vaulted ceilings. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The Court of the Dreaming was a vast, cavernous space with vaulted ceilings that echoed with the faint cackles of Mora, the Slavic nightmare spirit. Mora, who had recently infiltrated and subverted a carefully crafted recurring dream of a schoolboy named Max, was sitting on the witness stand, her presence filling the courtroom with an uneasy dread.
+
+"Your Honor," she began, her voice booming through the hall. "I can explain. A girl's gotta eat too, you know?"
+
+Dream, the impenetrable entity who sat on the bench, sighed and adjusted his spectacles. He was not accustomed to adjudicating such matters, but as the highest authority in the Dreaming, he had no choice but to hear the case.
+
+"Let's hear it, Mora," Dream said, his voice echoing through the empty seats.
+
+Mora chuckled, the sound echoing through the vaulted ceilings. "I'm not just some nightmare, your Honor. I'm a spirit of the night, and I have my own needs. When I came into Max's dream, I saw a beautiful girl lying in a field of wildflowers. She was so lovely, I couldn't resist. And when she mounted him, she became something else. Something more... hungry."
+
+Dream sighed again, his irritation growing. "I see. And what did you do?"
+
+"I fed on his breath, your Honor. It was the only thing I could do."
+
+The court was silent, the air thick with tension. Mora's cackles echoed through the hall, adding to the uneasy atmosphere.
+
+"Let's hear the other side of the story," Dream said, his voice still echoing through the vaulted ceilings.
+
+First Love, the rosy-cheeked entity who had crafted Max's dream, stood up in the witness stand. He was bashful and embarrassed, but he had no choice but to speak.
+
+"Your Honor," he began, his voice soft and hesitant. "I crafted this dream for Max. It was supposed to be a simple, innocent experience. A field of wildflowers, a girl, and a muddled almost-kiss. But Mora ruined it."
+
+Dream frowned. "How so?"
+
+"She transformed the girl into something terrifying," First Love said, his voice still soft. "And she sat on his chest, feeding on his breath. It was... it was..."
+
+Dream cut him off. "I'm sorry, First Love. I know what it was. But what do you want me to do?"
+
+First Love stammered, his face flushing. "Well... I... I... I..."
+
+Dream leaned forward, his voice booming through the hall. "You want me to ban Mora from the Dreaming?"
+
+First Love nodded, his voice barely a whisper. "Yes... I... I... I..."
+
+Dream sighed again, his irritation growing. "Very well. But I'm going to have to give Mora a chance to defend herself."
+
+Mora chuckled, her cackles echoing through the vaulted ceilings. "A chance to defend myself? What do you mean?"
+
+Dream frowned. "I mean, you're going to have to explain why you did what you did. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles grew louder, her voice echoing through the hall. "But, your Honor, I'm a spirit of the night. I have my own needs. And I'm not going to be banned from the Dreaming because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. But if I find that you're just some nightmare, then I'll have no choice but to ban you."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora chuckled, her cackles echoing through the hall. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles grew louder, her voice echoing through the vaulted ceilings. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream frowned. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's chuckles echoed through the vaulted ceilings, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+Dream sighed again, his irritation growing. "I see. Well, I'm going to have to give you a chance to explain yourself. And if I find that you did it for no good reason, then I'll have no choice but to ban you from the Dreaming."
+
+Mora's cackles echoed through the hall, adding to the uneasy atmosphere. "Fine, your Honor. But I'm not going to be banned just because I'm hungry."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

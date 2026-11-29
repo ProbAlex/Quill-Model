@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+"Blood Debt" Write a vivid third-person narrative depicting an unsanctioned underground duel between two talented but hot-headed martial artists. Their schools have been embroiled in a generations-old rivalry, and despite strict prohibitions from their masters, these two younger fighters arrange a secret confrontation fueled by personal pride and simmering animosity. - **One fighter** represents **Jigen-ryū**, a traditional, aggressive style practiced historically by elite samurai clans. Its practitioners emphasize explosive offense, decisive strikes, and overwhelming speed. Known historically for their arrogance and disdain toward outsiders, practitioners consider their art superior and untouchable. - **The opposing fighter** employs a form of historical **Piguaquan**, a Chinese martial art traditionally practiced by commoners, bodyguards, and street fighters. This style emphasizes whipping, circular strikes, rapid footwork, unpredictable angles of attack, and evasive maneuvers. Practitioners often come from lower social classes and view the traditional elite as pretentious and detached from true combat effectiveness. The fight takes place in the crumbling ruins of an abandoned temple, now functioning as a hidden arena for illicit duels. Passionate supporters from both factions surround them, wagering money, pride, and reputation on the outcome. **Essential Instructions:** Maintain absolute physical coherence throughout—clearly track fighters' positions relative to each other and their environment. Precisely depict strikes, counters, momentum shifts, and spatial dynamics, allowing readers to clearly visualize the mechanics and choreography of the fight at every moment. A single torch flickers as the only light source, casting dancing shadows on the crumbling walls. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The flickering torch cast long, dancing shadows across the crumbling walls of the abandoned temple. The air was thick with tension, thicker than the smoke from the torch itself, as it struggled to pierce the darkness. In the center of the ruins, two figures stood ready, their eyes locked in a silent, simmering battle of will.
+
+At the far end of the ruins stood Kenji, a young man clad in the worn but respected robes of Jigen-ryū. His stance was low and aggressive, his muscles coiled with the promise of explosive power. He moved with a predatory grace, his movements fluid and precise. Across from him, standing in a more relaxed, yet equally focused posture, was Li Wei, a practitioner of Piguaquan. His movements were quick and unpredictable, his body weaving in and out of Kenji’s reach with effortless agility.
+
+The crowd of supporters, divided into two factions, held their breath, their eyes fixed on the duel. The noise was muted, a low hum of anticipation. Kenji’s jaw was set, his brows furrowed in concentration. Li Wei, on the other hand, moved with a slight smile, his eyes darting around the arena, assessing the environment.
+
+“You’re going to break my arm,” Li Wei muttered, his voice barely audible over the crowd’s murmur.
+
+Kenji’s smile was brief but fierce. “You’re going to break my leg,” he replied, his voice barely above a whisper.
+
+With a sudden burst of energy, Kenji lunged forward, his fists flying in a rapid succession of strikes. Li Wei, however, was faster, his feet moving in quick, circular steps, his arms whipping in a blur of motion. The first strike from Kenji’s hand landed, but Li Wei’s body was already twisting, his arms weaving around Kenji’s wrist, deflecting the blow.
+
+Kenji’s next strike was a powerful kick, but Li Wei’s footwork was even more rapid, his body shifting to avoid the impact. Kenji’s momentum carried him forward, but Li Wei’s agility allowed him to stay just out of reach. The crowd roared as Kenji’s foot caught a piece of debris on the ground, his leg giving way. He stumbled, his balance lost.
+
+Li Wei moved in, his eyes flashing with excitement. He knew he had his opening, but instead of pouncing, he circled around Kenji, his movements unpredictable and evasive. Kenji, feeling his balance return, scrambled to his feet, his eyes narrowing in anger. Li Wei’s circular footwork brought him closer, but Kenji’s speed and strength kept him at bay.
+
+The crowd was split in their support, the noise rising as both fighters traded blows. Kenji’s strikes were powerful, his movements deliberate. Li Wei’s strikes were quick and unpredictable, his movements a blur of motion. The torch flickered, casting long shadows across the arena.
+
+Li Wei’s footwork was relentless, his body twisting and turning in a dance of evasion. Kenji’s explosive offense was a blur of motion, his movements precise and powerful. The crowd roared as Kenji’s kick caught Li Wei in the side, but Li Wei’s evasive maneuvers allowed him to stay on his feet, his body weaving around Kenji’s strikes.
+
+The torch flickered, casting long shadows across the arena. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The tension in the air was palpable, the fighters’ eyes locked in a battle of will.
+
+Li Wei’s footwork was relentless, his body twisting and turning in a dance of evasion. Kenji’s explosive offense was a blur of motion, his movements precise and powerful. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+The fight was a blur of motion, the fighters’ eyes locked in a battle of will. The crowd roared as Kenji’s strike landed, but Li Wei’s evasive maneuvers kept him just out of reach. The torch flickered, casting long shadows across the arena.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

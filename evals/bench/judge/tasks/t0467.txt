@@ -1,0 +1,113 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+The envoy’s cloak draws curious stares from locals who dress more minimally. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The envoy’s cloak, a heavy woolen garment designed to protect against the harsh frost of the distant colony, drew curious stares from the locals who dressed more minimally in light linen and leather. The streets of this colony, a testament to humanity’s resilience and adaptability, were a tapestry of diverse cultures, each representing a distinct subspecies that had emerged over centuries of separation and natural selection.
+
+As the envoy walked, they passed a bustling market where vendors offered goods ranging from crystalline lichen to exotic spices. The air was thick with the scent of roasted meats and fermented fruits, a symphony of flavors that spoke to the colony’s unique ecosystem. Conversations in multiple languages filled the air, a reminder of the rich tapestry of human history and migration that had shaped this community.
+
+The envoy’s official briefings had painted a picture of a colony on the brink of collapse, a place where tensions between the various subspecies were reaching a boiling point. Yet, walking the streets, they found a society that was more complex and nuanced than the reports had suggested. Children played in the streets, unaware of the political strife that their elders navigated daily. Elderly women sold handwoven textiles, their eyes bright with the pride of craftsmanship. The colony was not just a collection of disparate groups; it was a living, breathing entity, with its own rhythms and joys.
+
+Despite the official narrative, the envoy felt a growing sense of unease. They had been sent to address the tensions, to find solutions, but the reality on the ground was far more intricate than the briefings had allowed. The envoy’s mind raced with questions and uncertainties, as they navigated the streets alone, away from the watchful eyes of their superiors.
+
+Upon returning to their quarters, the envoy was met with a stern reprimand from Command. The envoy’s decision to slip away from official functions had not gone unnoticed, and the consequences were swift. They were informed that their actions had not only endangered their own position but also jeopardized the delicate balance of diplomacy on the colony.
+
+The envoy, feeling the weight of their failure, was tasked with approaching the stationed Minister of Science. Unlike the diplomats, the Minister of Science was a political figure, chosen for their strategic acumen rather than their scientific prowess. The envoy knew that this meeting would be a test of their wits and will, as the Minister sought to assess the mettle of the offworlder.
+
+The Minister’s office was a stark contrast to the vibrant streets below. The walls were adorned with charts and graphs, a testament to the Minister’s role in navigating the colony’s scientific and political landscape. The envoy was seated across from the Minister, who was dressed in a tailored suit, a symbol of their authority and influence.
+
+“You’ve been here a short time,” the Minister began, their voice calm yet probing. “But I’ve seen enough to know that you’re not what you seem.”
+
+The envoy, caught off guard, managed to respond with a steady voice. “I am here to understand and address the tensions, Minister. I believe that walking the streets has given me a deeper insight into the colony’s complexities.”
+
+“Insight is a fine thing,” the Minister replied, their eyes narrowing. “But insight without action is merely a curiosity. Tell me, why did you leave your duties?”
+
+The envoy, feeling the pressure, took a moment to gather their thoughts. “I left my duties because I wanted to see the colony for myself. I wanted to understand the people and their struggles. I believe that this understanding is crucial to finding solutions.”
+
+The Minister nodded slowly, a hint of respect in their expression. “And what solutions do you propose?”
+
+The envoy hesitated, unsure of how to proceed. “I believe that we must listen to the colonists. They have lived here for generations, and they have a deep understanding of their environment and their community. Their voices must be heard in any negotiation.”
+
+The Minister’s expression softened slightly. “That is a start. But it is only the beginning. You must prove to me that you can navigate the complexities of this colony with the same skill and determination that you have shown in your journey.”
+
+The envoy felt a sense of resolve. “I will. I will listen, I will learn, and I will act. I am here to serve, and I will do so with my full commitment.”
+
+As the envoy left the Minister’s office, they felt a renewed sense of purpose. The meeting had tested their wits and will, but it had also provided a clear path forward. The colony, with its diverse cultures and complexities, was a challenge, but it was also an opportunity to make a meaningful impact. The envoy walked back to their quarters, their heart filled with a newfound determination.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

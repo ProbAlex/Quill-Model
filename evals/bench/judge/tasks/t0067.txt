@@ -1,0 +1,319 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Teen Horror (Goosebumps style)
+
+Write a chapter where a middle school student discovers their new smart watch has the ability to rewind time, but doesn't realize that each use is aging them until they notice physical changes (like accelerating through puberty) and that people are treating them differently. They inadvertently cause a timeline shift with disastrous consequences -- and it can only be rectified (maybe?) by reversing the clock once more.
+
+The student’s reflection in the bathroom mirror briefly flickers to show an older face. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The glow of the new smartwatch caught Maya’s eye as she lay in bed, the screen lighting her face with a soft, blue light. “It’s a miracle,” her mom had said earlier, proudly showing her the sleek device. “It’s packed with features, even time-rewinding!”
+
+Maya had been skeptical, but after watching a few videos online about the watch’s capabilities, she decided to give it a try. Curiosity got the better of her. She pressed the rewind button, and instantly, her alarm clock chimed, and the clock on the wall reset to a few minutes earlier.
+
+“Wow, it works!” she exclaimed, grinning.
+
+The next day, she tested it again. She accidentally spilled her juice on her shirt, and in a flash, she pressed the button. The spill disappeared, and she was back to the moment before the accident.
+
+“Amazing!” she whispered, thrilled with the newfound power.
+
+Over the next few days, Maya used the watch multiple times. She rewound moments where she accidentally bumped into friends, spilled drinks, or made embarrassing mistakes. Each time, she felt like a genius. The watch was a lifesaver.
+
+But something felt off.
+
+During lunch, she noticed a familiar face from her English class, Jenna, staring at her with a puzzled expression. “Maya, you look different,” Jenna said, leaning closer. “You’re taller, and your voice sounds deeper.”
+
+Maya brushed it off, shrugging. “It’s just puberty,” she muttered, feeling a prick of embarrassment.
+
+That night, she found herself in front of the bathroom mirror. Her reflection flickered briefly, showing a face that was older, with creases and shadows that didn’t belong to her. “What’s happening?” she whispered, her heart pounding.
+
+The next day, her parents were in a hurry to get her to the doctor. “You’re growing too fast,” her mom said, her eyes wide. “We need to figure this out.”
+
+Maya felt a knot in her stomach. “What’s happening?”
+
+“It’s a medical mystery,” the doctor said, frowning at her chart. “We’re not sure why your body is aging so quickly.”
+
+Maya flipped through the watch’s manual, looking for answers. She found a small note: “Each use accelerates your aging process.”
+
+“What?” she cried, her mind racing.
+
+She realized the timeline had been shifting. Every time she rewound, she was aging herself. She needed to undo the damage, but she had no idea how.
+
+In a panic, she decided to rewind the watch again, hoping to fix the timeline. She pressed the button, and the world around her froze. Her parents and friends stood still, their movements frozen mid-stride.
+
+“What’s happening?” her mom asked, her voice echoing in the sudden silence.
+
+Maya pressed the button again, and the world sprang back into motion. But the changes were still there. Her parents were still staring at her with concern, and her friends were still treating her differently.
+
+“What’s going on?” Jenna asked, her voice tight.
+
+Maya didn’t know how to answer. She was stuck in a timeline that had shifted, and she had no idea how to fix it.
+
+The mirror in her bedroom flickered again. Her reflection showed a face that was older, with deep wrinkles and a stern expression. “You’ve done too much,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to find a way to reverse the clock, to undo the damage she had done. But how?
+
+As the sun set, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the night deepened, Maya sat by her window, watching the world go dark. She knew she had to act, but she had no idea where to start.
+
+“What am I going to do?” she whispered, her voice echoing in the silence.
+
+The mirror flickered again, and her reflection showed a face that was older, with deep wrinkles and a stern expression. “You have to face the consequences,” the voice said, her own voice but older.
+
+Maya stared into the mirror, her heart pounding. She had to face the consequences of her actions, to undo the damage she had done. But how?
+
+She knew she had to find a way to reverse the clock, to undo the timeline shift. But she had no idea how.
+
+As the
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

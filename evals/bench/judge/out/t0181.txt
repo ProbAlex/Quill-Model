@@ -1,0 +1,26 @@
+[Analysis]
+The chapter has the right ingredients: a diplomat who breaks protocol, a market where the official model of subspecies breaks down, and a minister who tests her. The market scene is the strongest part. A vendor who wants a childhood memory instead of currency is a concrete idea that shows the social world rather than describing it. The glyphs that echo Earth myths are placed well at the start. The prose is clean and controlled. The problems are many. The piece runs about 600 words, well short of 1000. It does not sound much like Le Guin: her voice is anthropological, measured, and attentive to moral ambiguity, while this is a generic science-fiction register with a second-person "you" that reads more like a game guide than a chapter. Tension is declared rather than dramatized. "The colony was not a machine; it was a living, breathing organism" and "The conversation was a duel, not of words but of will" tell the reader what the scene means. The Minister's conversation is the weakest part. His lines ("Incomplete... Or simply wrong?", "You are young, but you are not naive") are stock lines for a sharp political operator, and the duel is summarized rather than staged. The ending is an upbeat summary of renewed purpose. That is mildly out of step with the unresolved tension the scene sets up, though it is not wildly unearned.
+
+[Scores]
+Adherence to Instructions: 7
+Believable Character Actions: 10
+Nuanced Characters: 8
+Consistent Voice/Tone of Writing: 11
+Imagery and Descriptive Quality: 11
+Elegant Prose: 11
+Emotionally Engaging: 10
+Emotionally Complex: 8
+Coherent: 15
+Meandering: 4
+Weak Dialogue: 9
+Tell-Don't-Show: 10
+Unsurprising or Uncreative: 11
+Amateurish: 7
+Purple Prose: 4
+Overwrought: 4
+Incongruent Ending Positivity: 6
+Unearned Transformations: 5
+Well-earned Lightness or Darkness: 9
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 10
+Overall Impression: 10

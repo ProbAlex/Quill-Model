@@ -1,0 +1,36 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Create a lesson plan that integrates drama, mime or theater techniques into a history class. Duration: 3 class periods (each lasts for 45 minutes) for 3 days
+Topic: Opium Wars between China and Britain
+Grade level: 9-10
+
+[The Start of Assistant's Answer]
+**Lesson Plan: The Opium Wars – A Dramatic History**
+
+**Grade Level:** 9-10  
+**Duration:** 3 days (45 minutes each)  
+
+**Day 1: Setting the Scene (45 mins)**
+*   **Introduction (10 mins):** Briefly discuss the historical context of the Opium Wars, focusing on trade imbalances and imperialism.
+*   **Mime/Tableau (20 mins):** Students create silent tableaux representing key moments: the trade of opium, the Chinese response, and the British military presence.
+*   **Debrief (15 mins):** Discuss how silence and physical movement can convey historical tension and power dynamics.
+
+**Day 2: Role-Playing the Conflict (45 mins)**
+*   **Character Development (15 mins):** Students choose roles (e.g., Chinese merchant, British officer, common citizen) and research their motivations and perspectives.
+*   **Improvisation (20 mins):** Students perform short scenes depicting negotiations, resistance, or conflict.
+*   **Reflection (10 mins):** Analyze how different perspectives shape the historical narrative.
+
+**Day 3: Synthesis and Performance (45 mins)**
+*   **Group Scenes (25 mins):** Students collaborate to create a short skit or monologue summarizing the war’s impact on both nations.
+*   **Performance & Discussion (20 mins):** Perform the scenes and discuss how theater techniques reveal the human cost and consequences of the Opium Wars.
+
+**Assessment:** Observation of participation, creativity in scenes, and ability to connect performance to historical facts.
+
+This plan uses drama to make complex historical events tangible and memorable.
+[The End of Assistant's Answer]

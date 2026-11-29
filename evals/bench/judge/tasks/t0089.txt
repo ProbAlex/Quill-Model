@@ -1,0 +1,372 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Sisyphus Gives Advice
+Write a comedic scene in the style of Terry Pratchett featuring Sisyphus, who has started an advice column while continuing his eternal boulder-pushing. Rather than being bitter about his punishment, Sisyphus has developed a comfortably zen emotional intelligence and wisdom from his centuries of repetitive labor. Not in the cliche ways you might expect -- he's actually very grounded, warm & connected with the everyday human plight. He dictates responses to "Crow," his feathered familiar who serves as both scribe and mail carrier.
+The piece should include Sisyphus thoughtfully answering several advice-seekers' letters about everyday problems (relationship troubles, work-life balance, dealing with difficult people, life purpose doubts) while periodically returning to his boulder-pushing duties. His advice should be surprisingly insightful and practical.
+The humor should emerge naturally from the messages he receives, from mundane to risque. Sisyphus should genuinely enjoy helping others, finding meaning in this new pursuit while maintaining his boulder routine. The humour should be *understated and not forced*. Contrary to expectation, almost none of his advice involves boulder rolling metaphors (though he does sneak *one* subtle in there), nor a treatise on stoicism. We are also going against the obvious fish-out-of-water trope; in fact, he's surprisingly a natural at this.  In all of this , it's important to *show, don't tell*.
+The format should be largely epistolary, with the occasional interjection for scene setting.
+A minor deity stops by to offer pointless criticism of Sisyphus’s new hobby. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Emily, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Emily
+
+Dear Emily,
+
+Firstly, I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking them or making them feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is John, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around her. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+John
+
+Dear John,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking her or making her feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Samantha, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Samantha
+
+Dear Samantha,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is David, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around her. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+David
+
+Dear David,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking her or making her feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Rachel, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Rachel
+
+Dear Rachel,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Olivia, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Olivia
+
+Dear Olivia,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Chloe, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Chloe
+
+Dear Chloe,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Sophia, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Sophia
+
+Dear Sophia,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Emma, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Emma
+
+Dear Emma,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Lily, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Lily
+
+Dear Lily,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Ava, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Ava
+
+Dear Ava,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Mia, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Mia
+
+Dear Mia,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of my despair. My name is Isabella, and I have been in a relationship for three years now, and it just doesn’t feel right. We are always arguing, and I feel like I’m always walking on eggshells around him. I don’t know what to do, but I can’t keep living this way. I need your advice.
+
+Yours sincerely,
+
+Isabella
+
+Dear Isabella,
+
+I must apologize for the delay in responding. I have been busy, as you may know, pushing a boulder up a hill. However, I have taken the time to think about your letter, and I believe I have some advice for you.
+
+It is natural to feel uncomfortable in a relationship, especially when you are constantly arguing. However, it is important to remember that communication is key. Have you tried talking to your partner about your feelings? Perhaps you can express how you feel without attacking him or making him feel defensive.
+
+Additionally, it is important to set boundaries. You should not feel like you are walking on eggshells around your partner. If you feel that you need some space, then it is perfectly fine to ask for it. However, make sure to communicate your needs clearly and respectfully.
+
+I hope this helps, and if you have any further questions, please do not hesitate to reach out to me.
+
+Yours sincerely,
+
+Sisyphus
+
+Dear Sisyphus,
+
+I am writing to you from the depths of
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

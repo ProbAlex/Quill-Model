@@ -1,0 +1,90 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. You evaluation should focus on the assistant's answer to the second question. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Reference Answer|>
+
+### User:
+Some people got on a bus at the terminal. At the first bus stop, half of the people got down and 4 more people got in. Then at the second bus stop, 6 people got down and 8 more got in. If there were a total of 25 people heading to the third stop, how many people got on the bus at the terminal?
+
+### Reference answer:
+Let's denote the number of people who got on the bus at the terminal as x.
+
+At the first bus stop, half of the people got down, so there were x/2 people left on the bus. Then, 4 more people got in, making the total number of people on the bus x/2 + 4.
+
+At the second bus stop, 6 people got down, so there were (x/2 + 4) - 6 people left on the bus. Then, 8 more people got in, making the total number of people on the bus (x/2 + 4) - 6 + 8.
+
+We know that there were 25 people heading to the third stop, so we can set up the following equation:
+
+(x/2 + 4) - 6 + 8 = 25
+
+Now, let's solve for x:
+
+x/2 + 4 - 6 + 8 = 25
+x/2 + 6 = 25
+x/2 = 19
+x = 38
+
+So, 38 people got on the bus at the terminal.
+
+### User:
+If the ticket is $2 per person, how much is the total money earned by the bus?
+
+### Reference answer:
+To find the total money earned by the bus, we need to consider the number of people who got on the bus at the terminal and at each bus stop.
+
+At the terminal, 38 people got on the bus.
+At the first bus stop, 4 people got on the bus.
+At the second bus stop, 8 people got on the bus.
+
+So, the total number of people who got on the bus is 38 + 4 + 8 = 50 people.
+
+Since the ticket price is $2 per person, the total money earned by the bus is 50 people * $2 = $100.
+
+<|The End of Reference Answer|>
+
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Some people got on a bus at the terminal. At the first bus stop, half of the people got down and 4 more people got in. Then at the second bus stop, 6 people got down and 8 more got in. If there were a total of 25 people heading to the third stop, how many people got on the bus at the terminal?
+
+### Assistant A:
+Let \(x\) be the number of people who got on the bus at the terminal.
+
+At the first stop:
+- Half got down: \(x/2\)
+- 4 more got in: \(x/2 + 4\)
+
+At the second stop:
+- 6 got down: \(x/2 + 4 - 6 = x/2 - 2\)
+- 8 more got in: \(x/2 - 2 + 8 = x/2 + 6\)
+
+This equals 25:
+\[
+x/2 + 6 = 25
+\]
+\[
+x/2 = 19
+\]
+\[
+x = 38
+\]
+
+**Answer: 38 people got on the bus at the terminal.**
+
+### User:
+If the ticket is $2 per person, how much is the total money earned by the bus?
+
+### Assistant A:
+The bus carries 38 people, and each ticket costs $2.
+
+\[
+38 \times 2 = 76
+\]
+
+**Total money earned: $76**
+
+<|The End of Assistant A's Conversation with User|>

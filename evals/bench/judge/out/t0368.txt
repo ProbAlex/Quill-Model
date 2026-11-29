@@ -1,0 +1,9 @@
+Comparison with the reference answer
+
+The final answer is west in both. The reference's reasoning has an error, though. It says Suresh was facing north, which puts his right hand to the east. But the shadow falls to his right and points west, so his right must be west. That means Suresh was facing south. The reference's step 4 is wrong, and I correct it here.
+
+The assistant's reasoning is correct in its core step: the shadow is cast opposite the sun, which rises in the east, so the shadow points west. It is brief, though. It does not work out where Suresh was facing, even though the question asked for reasoning steps and the facing direction follows from the same geometry. It also does not connect the shadow direction to his right-hand side.
+
+Scoring: the answer is correct and matches the corrected reasoning on the main point, but the explanation is thin and omits the step that links the shadow to Suresh's orientation.
+
+Rating: [[7]]

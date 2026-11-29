@@ -1,0 +1,38 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Given a set of complex equations, extract all unique variable names from each equation. Return the results as a JSON string, with one line allocated for each equation.
+```
+1) y = (3/4)x^3 - e^(2x) + sin(pi*x) - sqrt(7)
+2) 2A - B/(3+C) * sum(N=1 to 5; ln(N)^2) = 5D*integral(a=0 to pi; cos(comb(N=1 to 10; N*a)))
+3) E = m(c^2) + gamma*(v/d)/(-(alpha/2) + sqrt(beta^2 + (alpha/2)^2))
+```
+
+### Assistant A:
+```json
+[
+  "y, x",
+  "A, B, C, D, N, a",
+  "E, m, c, gamma, v, d, alpha, beta"
+]
+```
+
+### User:
+Please rearrange the equations and use 'a', 'b', 'c', 'd', etc. as variables.
+
+### Assistant A:
+```json
+[
+  "b = (3/4)a^3 - e^(2a) + sin(pi*a) - sqrt(7)",
+  "2a - b/(3+c) * sum(d=1 to 5; ln(d)^2) = 5e*integral(f=0 to pi; cos(comb(d=1 to 10; d*f)))",
+  "g = h(c^2) + i*(j/k)/(-(l/2) + sqrt(m^2 + (l/2)^2))"
+]
+```
+
+<|The End of Assistant A's Conversation with User|>

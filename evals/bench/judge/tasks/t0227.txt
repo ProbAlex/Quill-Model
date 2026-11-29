@@ -1,0 +1,84 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Write a function to find the highest common ancestor (not LCA) of two nodes in a binary tree.
+
+[The Start of Reference Answer]
+To find the highest common ancestor (HCA) of two nodes in a binary tree, you can use a recursive approach. Here's a Python function to achieve this:
+
+```python
+class TreeNode:
+    def __init__(self, value=0, left=None, right=None):
+        self.value = value
+        self.left = left
+        self.right = right
+
+def find_hca(root, node1, node2):
+    if root is None:
+        return None
+
+    if root.value == node1.value or root.value == node2.value:
+        return root
+
+    left_hca = find_hca(root.left, node1, node2)
+    right_hca = find_hca(root.right, node1, node2)
+
+    if left_hca and right_hca:
+        return root
+
+    return left_hca if left_hca is not None else right_hca
+
+# Example usage:
+# Construct a binary tree
+#         3
+#        / \
+#       5   1
+#      / \ / \
+#     6  2 0  8
+#       / \
+#      7   4
+root = TreeNode(3)
+root.left = TreeNode(5)
+root.right = TreeNode(1)
+root.left.left = TreeNode(6)
+root.left.right = TreeNode(2)
+root.right.left = TreeNode(0)
+root.right.right = TreeNode(8)
+root.left.right.left = TreeNode(7)
+root.left.right.right = TreeNode(4)
+
+node1 = root.left.left  # Node with value 6
+node2 = root.left.right.right  # Node with value 4
+
+hca = find_hca(root, node1, node2)
+print("Highest Common Ancestor value:", hca.value)  # Output: 5
+```
+
+This function uses a depth-first search to traverse the binary tree. It checks if the current node is one of the target nodes, and if so, returns the current node. If not, it continues the search in the left and right subtrees. If both subtrees return a non-null value, it means the current node is the HCA. Otherwise, the function returns the non-null subtree result.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+There is no standard algorithm for finding the "highest common ancestor" (HCA) in a binary tree because the term is not a standard definition in computer science. In a binary tree, a node has at most one parent, so any two nodes share a unique path to the root. The highest common ancestor is simply the lowest common ancestor (LCA), which is the node that is the deepest on the path from the root to both nodes.
+
+If you want to find the LCA, you can use a recursive approach. The function returns the node if it is one of the target nodes or if it contains both target nodes in its subtrees.
+
+```python
+def find_lca(root, p, q):
+    if root is None or root == p or root == q:
+        return root
+    
+    left = find_lca(root.left, p, q)
+    right = find_lca(root.right, p, q)
+    
+    if left and right:
+        return root
+    return left if left else right
+```
+
+If you meant something else by "highest common ancestor," such as the node closest to the root that is an ancestor of both, that is exactly what the LCA function above returns. If you have a specific definition in mind, please provide more details.
+[The End of Assistant's Answer]

@@ -1,0 +1,115 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Overthinking It
+
+Write a first-person narrative from the perspective of an intelligent 8th-grade girl with social anxiety who has developed a crush on a classmate. The narrative takes place during a group science project where they're paired together, as she cycles through rehearsed conversations while second-guessing each potential approach. Her inner thoughts should reveal the gap between her articulate internal voice and her difficulty expressing herself aloud, her fears of coming across as desperate or weird, and the exhausting process of monitoring her every word, expression, and movement for potential embarrassment. Write almost entirely in internal monologue. A lingering ammonia scent from a recent cleaning distracts her mid-thought. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The fluorescent lights in Room 204 hum with a frequency that feels almost personal, and I’m already composing the opening line of the conversation I’ll have with Maya before the bell even rings.
+
+"Hi, Maya. Sorry about the lab accident yesterday." That sounds calm. That sounds normal. But then I remember the way my hands shook when she accidentally knocked over the beaker, and the sentence feels too polished, too rehearsed, too like a script rather than a person trying to be friendly. I rehearse it again. "Hey, Maya, how’s your project going?" That is softer. Less awkward. Less like I’m trying too hard.
+
+But then I wonder if "how’s your project going" sounds like I’m asking about her work instead of her. Which is ridiculous. But the thought is still there.
+
+Maya is sitting at the table with the other members of our group, flipping through a notebook with a pencil behind her ear. She looks different today. Not in a way I can explain, except that she seems more relaxed, more like herself. I feel a small surge of something—excitement, maybe, or just the feeling of being noticed. Then I catch myself feeling it and the excitement curdles into worry.
+
+What if I say something stupid? What if I ask about the project and she answers and I have nothing to say next? What if she thinks I’m weird?
+
+I rehearse a follow-up. "The ammonia scent in here is kind of strong." That’s practical. It’s not about me. It’s about the room. But then I realize I’m using the ammonia as a way to start a conversation, and that feels too calculated.
+
+The cleaning happened earlier today. I can still smell it, sharp and chemical, cutting through the warm air. It reminds me that we’re in a space that’s been used by everyone, that the air is shared, that I’m not the only one who’s noticed the smell. But I can’t bring myself to mention it.
+
+I start to rehearse again. "Maya, do you want to talk about the experiment?" That’s safe. That’s not about me. But it also feels too formal, too like I’m treating her like a subject rather than a person.
+
+I watch her hands move across the notebook page. She’s flipping through it slowly, the way she does when she’s thinking. I want to ask her something, but I don’t know what. I want to ask if she’s okay. I want to ask if she’s nervous about the presentation. I want to ask if she likes the project. But asking feels like exposing myself, like showing that I care in a way that might not be appropriate or welcome.
+
+I rehearse again. "Maya, what’s your favorite part of the experiment?" That’s specific. That’s not about me. But it’s still rehearsed. Still feels like I’m performing instead of talking.
+
+The group is starting to talk about the next step. Someone says something about the data, and I feel myself drifting away, my thoughts pulling me into a spiral of rehearsals and second-guesses.
+
+I look at Maya. She’s looking at her notebook, not at me. I want to say something, but the words feel stuck. I want to say, "I like your notebook." But that feels too personal. Too like I’m trying to make a connection, and I don’t want to seem desperate.
+
+I rehearse a different approach. "Maya, do you think we should talk about the results?" That’s practical. That’s about the project. But it feels like a way to avoid the real thing, which is the feeling I have when I look at her.
+
+The ammonia scent is still there, sharp and persistent. It reminds me that I’m in a space that’s been cleaned, that the environment is different now. I want to say something about that. I want to say, "The air smells different today." But that feels too small, too insignificant.
+
+I rehearse one more time. "Maya, what do you think about the experiment?" That’s open-ended. That’s not about me. But it feels like a way to avoid the real question, which is: do I like her?
+
+I look at her again. She’s flipping through her notebook, and I want to ask her something, but I don’t know what. I want to ask if she’s okay. I want to ask if she likes the project. I want to ask if she likes me. But asking feels like too much, like too much of myself exposed.
+
+I rehearse one final time. "Maya, what do you think?" That’s simple. That’s not about me. But it feels like a way to avoid the real thing, which is the feeling I have when I look at her.
+
+I don’t know what to do. The words feel stuck. The ammonia scent is still there, sharp and persistent, and I’m still rehearsing, still second-guessing, still trying to figure out how to express myself without seeming desperate or weird.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

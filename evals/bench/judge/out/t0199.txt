@@ -1,0 +1,40 @@
+[Analysis]
+
+The piece is a short, competent but generic scene. It opens on the flickering solar rig, which is the one required image, and it stays in a single room with a single narrator. The worldbuilding is thin. The corporate engineering program with built-in obsolescence appears only as a phrase ("the last remnants of a corporate genetic engineering program gone terribly wrong"), and the settlement, the collapse, and the market that drives it are never shown. The brief asked for jury-rigged equipment, which the text gestures at with "a patchwork of repurposed components," but no specific device is described beyond a splicing machine with "needle-like probes." The physical toll and the unexpected upside of using untested genetic modifications as medicine are absent. The narrator never takes or tests anything on their own body, so that part of the brief is missed entirely.
+
+The black market contract, which the brief names as the centre of the chapter, is mentioned once near the end ("The black market contract that had brought us to this point was still unfulfilled") and never introduced. There is no buyer, no terms, no risk, no negotiation, and no stakes attached to it. The plot therefore does not really exist. The scene is a sequence of waiting and small hopes: the narrator splices, waits, checks test tubes, and then sees green shoots a week later.
+
+Logic is loose in places. The narrator says the material has "indeed degraded," then transfers it into test tubes and waits for crops to sprout, without explaining how a degraded sample produced living shoots. The success is announced rather than earned. The passage about the rapid degradation is repeated almost word for word ("I had to hope that the rapid degradation..." appears twice), and the closing lines repeat "It was a small victory, but it was a victory nonetheless" nearly verbatim, which reads as padding.
+
+Dialogue is minimal and weak. "Come on" appears twice in close succession and "Yes... It's alive" is the only other line that carries any feeling. Nobody else speaks, so there is no second voice to test the narrator.
+
+Tell-don't-show is a frequent problem. The narrator reports fear and hope directly ("my heart pounding," "my heart sinking," "my voice breaking with emotion," "I knew that there was still a long way to go") instead of letting actions and details carry them. Much of the prose is stock description: "the air was thick with the scent of chemicals and old metal," "a reminder of the world we had lost and the one we were rebuilding." The ending is an upbeat note that the earlier text has not earned, since the contract's consequences are openly described as unknown and the narrator still feels relieved. The emotional register is consistent but shallow. The narrator never doubts the choice to work for a black market or considers what the crops will cost the settlement, so there is little complexity.
+
+The prose is clean and readable with no major errors. Sentences are mostly plain and flow adequately, though many follow the same subject-verb pattern. Imagery is limited to a few visual details (shadows, the glow over the workspace, the rack of vials). The writing is not purple or overwrought, but it is generic and rarely surprising. The voice stays in first person past tense throughout.
+
+Overall the piece follows the setting prompt loosely, misses several required elements, and resolves its plot with an unearned, repetitive victory.
+
+[Scores]
+
+Adherence to Instructions: 6
+Believable Character Actions: 7
+Nuanced Characters: 4
+Consistent Voice/Tone of Writing: 9
+Imagery and Descriptive Quality: 6
+Elegant Prose: 5
+Emotionally Engaging: 5
+Emotionally Complex: 3
+Coherent: 6
+Meandering: 12
+Weak Dialogue: 12
+Tell-Don't-Show: 14
+Unsurprising or Uncreative: 16
+Amateurish: 13
+Purple Prose: 5
+Overwrought: 6
+Incongruent Ending Positivity: 9
+Unearned Transformations: 14
+Well-earned Lightness or Darkness: 5
+Sentences Flow Naturally: 10
+Overall Reader Engagement: 5
+Overall Impression: 5

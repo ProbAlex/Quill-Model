@@ -1,0 +1,29 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+When rolling two dice, what is the probability that you roll a total number that is at least 3?
+
+[The Start of Reference Answer]
+When rolling two dice, there are a total of 6 sides on each die, which means there are 6 x 6 = 36 possible outcomes. To find the probability of rolling a total number that is at least 3, we need to find the number of outcomes that result in a sum of 3 or more and divide that by the total number of outcomes.
+
+The only sums that are less than 3 are 1 (rolling a 1 on both dice) and 2 (rolling a 1 on one die and a 2 on the other, or vice versa). There are 2 outcomes that result in a sum of 2: (1,1) and (1,2), (2,1).
+
+So, there are 36 total outcomes and 2 outcomes that result in a sum less than 3. Therefore, there are 36 - 2 = 34 outcomes that result in a sum of 3 or more.
+
+The probability of rolling a total number that is at least 3 is the number of favorable outcomes (34) divided by the total number of outcomes (36):
+
+Probability = 34/36 = 17/18 ≈ 0.944
+
+So, the probability of rolling a total number that is at least 3 is approximately 0.944 or 94.4%.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The probability of rolling a total number that is at least 3 when rolling two dice is 35/36.
+
+To calculate this, we can use the complement rule. The complement of rolling a total number that is at least 3 is rolling a total number that is less than 3. The only way to roll a total number that is less than 3 is to roll a 1 and a 1, which has a probability of 1/36. Therefore, the probability of rolling a total number that is at least 3 is 1 - 1/36 = 35/36.
+[The End of Assistant's Answer]

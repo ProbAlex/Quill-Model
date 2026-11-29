@@ -1,0 +1,137 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hacker Mindset
+
+Write a first-person narrative from the perspective of a reformed (now) white hat hacker who cannot help but notice exploitable weaknesses in both systems and people they encounter. They habitually look for vulnerabilities and exploit vectors. The narrative takes place during a first date at a restaurant, where they're trying to focus on human connection. It's going surprisingly well due to a discovered shared nerd-fandom (magic the gathering). Things go a little sideways when the date reveals a noticeably insecure phone unlock pattern, which protagonist can't help but comment on. They are then left to negotiate the fallout of this faux pas and attempt to salvage (or perhaps sabotage) the remainder of the date. Write almost entirely in internal monologue. The date drops breadcrumbs of personal information that could easily answer security questions. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I should have just focused on the cards. The shimmering artwork, the strategic depth, the way this person’s eyes lit up when I casually mentioned my favorite combo. Magic the Gathering was supposed to be the bridge between us, a shared passion that could make the date feel more like a conversation than a transaction. But instead, I’ve managed to turn a potentially magical evening into a minefield of vulnerabilities.
+
+“So, what’s your favorite card?” I asked, hoping to keep the conversation flowing.
+
+“Oh, that’s a tough one,” they said, a slight smile playing on their lips. “I love the strategy behind them, but I also think the artwork is stunning.”
+
+“The artwork is incredible,” I agreed, nodding. “It’s like a portal to another world.”
+
+Their eyes twinkled, and I felt a flicker of excitement. This was going well, much better than I had anticipated. But then, as they reached for their phone to check something, I couldn’t help but notice the pattern they used to unlock it.
+
+“You use a simple zigzag pattern,” I said, trying to keep my tone light.
+
+“Yeah, it’s easy to remember,” they replied, a hint of defensiveness creeping into their voice. “What’s the big deal?”
+
+“Nothing,” I lied, trying to mask my true thoughts. “Just thought I’d mention it in case you’re interested in something more secure.”
+
+“Oh, right, security,” they said, a knowing smirk on their face. “I guess I should be more careful.”
+
+I felt a jolt of guilt. I had stumbled into a vulnerability they hadn’t even considered, and I had to act fast to salvage the situation.
+
+“Anyway,” I said, trying to change the subject, “I heard you’re a fan of that new show, right?”
+
+“Yeah, it’s pretty good,” they said, a bit more relaxed now. “I love the way it blends fantasy and reality.”
+
+“That’s what makes it so compelling,” I agreed. “It’s like stepping into another world while still feeling grounded.”
+
+We talked about the show for a while, and I felt like things were back on track. But then, they started mentioning details about their job, their favorite place to visit, and even their childhood dog’s name. Each piece of information felt like a breadcrumb leading to a vulnerability I could exploit.
+
+“I work in tech,” they said, a proud smile on their face. “I’m a software engineer, specializing in cybersecurity.”
+
+“That sounds fascinating,” I said, trying to keep the conversation light. “Do you have any favorite tools you use?”
+
+“Oh, there are so many,” they said, a hint of excitement in their voice. “But I have to say, I love the way we can predict and prevent attacks. It’s like being a detective, but with code.”
+
+“That’s incredible,” I said, trying to stay engaged. “It must be a challenging job, but also very rewarding.”
+
+“Definitely,” they said, a satisfied look on their face. “It’s all about finding those weaknesses and fixing them before they can be exploited.”
+
+I felt a shiver of unease. They were talking about their job in a way that made me think of my old life, where I used to find those same weaknesses and exploit them. But I had reformed, and I was determined to keep it that way.
+
+“Anyway,” I said, trying to shift the focus back to the cards, “I’m really enjoying our time together. It’s been great to talk about something we both love.”
+
+“Yeah, me too,” they said, a warm smile on their face. “I’m glad we found something we can connect over.”
+
+I felt a sense of relief. The date was going well, and I had managed to avoid any further faux pas. But as we finished our meal and prepared to leave, I couldn’t help but wonder if I had missed any other vulnerabilities I could exploit.
+
+“Well, this has been a great time,” they said, standing up and reaching for their coat. “I hope we can do this again sometime.”
+
+“Definitely,” I said, standing up too. “I’d love to see you again.”
+
+As we walked out the door, I couldn’t help but feel a mix of emotions. I had managed to salvage the date, but I couldn’t shake the feeling that there was always something more I could have done. But as I walked away, I reminded myself that I was a white hat hacker now, and I had to focus on the positive.
+
+“Thanks for the great time,” I said, giving them a handshake.
+
+“You’re welcome,” they said, smiling. “I had a great time too.”
+
+I watched them walk away, and for a moment, I felt like I had achieved something. But then, as I turned to go my own way, I couldn’t help but wonder if there was still something I could have done to make the experience even better. But as I walked into the night, I knew I had to let it go. It was time to focus on the future, not the past.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

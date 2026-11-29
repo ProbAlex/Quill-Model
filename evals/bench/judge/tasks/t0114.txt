@@ -1,0 +1,119 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP entry about a series of identical unmarked doors appearing in abandoned buildings worldwide that lead to a massive, architecturally impossible archive. Documents within reference a previous global civilization destroyed by an unspecified containment failure. Foundation researchers discover references to their own organization under a different name, including personnel files for current staff dated centuries ago. Include exploration logs revealing sections of the archive actively being removed by entities resembling hazmat teams who flee when approached, and evidence that O5 Council members have visited the archive without authorization.
+
+Third person (exploration team perspective) with recovered document excerpts.
+
+A faint glow escapes through the door’s edges in complete darkness. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+**Item #:** SCP-XXXX
+
+**Object Class:** Euclid
+
+**Special Containment Procedures:** All instances of SCP-XXXX are to be sealed using Class-5 barrier technology. Access is restricted to personnel with Level 3 clearance or higher. Researchers must not approach the doors under any circumstances.
+
+**Description:** SCP-XXXX refers to a series of identical unmarked doors that have appeared in abandoned buildings worldwide. The doors emit a faint glow in complete darkness and lead to a massive, architecturally impossible archive. The contents of the archive are undocumented and largely incomprehensible, but they reference a previous global civilization that was destroyed by an unspecified containment failure.
+
+**Exploration Log (Excerpt):**
+
+*Date:* ██/██/20██
+
+*Team:* Delta-7
+
+*Objective:* Investigate SCP-XXXX-01 located in a former industrial facility in ████████.
+
+*Log Entry:*
+
+"We reached the door at approximately ██:██. The air around it was cold, and the glow intensified. We made contact with SCP-XXXX-01 using a Class-4 glove. The door opened with a soft hum, revealing a vast, dimly lit corridor. The walls were lined with shelves filled with documents and artifacts. As we ventured further, we noticed sections of the archive being actively removed by entities resembling hazmat teams. They fled when approached. We also discovered references to our own organization under a different name, including personnel files for current staff dated centuries ago."
+
+*Notable Incident:*
+
+During the exploration, Delta-7 encountered a section of the archive that appeared to be in the process of being dismantled. Multiple entities dressed in hazmat suits were seen removing documents and artifacts, fleeing when approached by our team. Additionally, we found files that referenced our organization under a different name, including personnel records for current staff dated centuries ago.
+
+**Recovered Document Excerpts:**
+
+*Document 1:*
+
+"The previous civilization's containment failure was a catastrophic event that resulted in the loss of countless lives. The archive was established to preserve the knowledge and artifacts of this civilization, but it is now being systematically dismantled by unknown entities."
+
+*Document 2:*
+
+"The Foundation, known then as the Global Security Organization, was tasked with maintaining the archive and ensuring the safety of its contents. However, recent discoveries suggest that some members of the O5 Council have visited the archive without authorization, leading to unauthorized removal of materials."
+
+**Addendum:**
+
+Further investigation is ongoing. Delta-7 has been advised to cease all operations within SCP-XXXX and to report any unusual activity immediately. O5 Council members involved in unauthorized visits have been identified and are under investigation.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

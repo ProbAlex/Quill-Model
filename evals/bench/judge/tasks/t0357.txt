@@ -1,0 +1,401 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+My Apocalypse Buddy
+
+Write a wry, dry short story of survival and adventure loosely in the style of Terry Pratchett, set in the post-technological collapse world. The story begins with the pair deliberating their predicament and intent for the day's mission, details the ways in which the mission inevitably goes sideways, and returns them to home base in multiple ways, worse for wear.
+
+[characters]
+- the animo-tronic stuffed koala, Chewy, from some long forgotten before time
+- midas, our hapless protagonist, who has a knack for finding himself in the worst kinds of trouble. Chewy’s eyes flicker colors in response to strong emotions—sometimes giving them away.
+
+1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+Midas frowned at the stuffed koala. “It’s a shame,” he muttered. “The koala is such a marvelous creature. It’s got this soft belly and fluffy ears and a cute little nose.”
+
+Chewy’s eyes flickered red, and he sighed.
+
+“Well, what are you going to do?”
+
+“I’m going to chew it up and swallow it,” said Midas. “And then I’m going to go and find you a new one.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,” said Midas. “But it’s not going to help us survive. And it’s not going to help us find the other koalas.”
+
+“But it’s so nice,” said Chewy.
+
+“I know,
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

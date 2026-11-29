@@ -1,0 +1,205 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hell is Other Demons
+
+Write a day in the life short story. Lucifer morningstar's on again/ off again relationship with Lilith is currently in the "off again" stage, though the cycle may be coming around as Lilith has been stopping by for reasons other than purely violent ones, and Lucifer has been increasingly lonely. Write a day in the life of this power couple, with elements of dark comedy & fantasy. Use understated irony & absurdity by merging the black immorality and everyday business of running hell, against relatable domestic relationship drama. Take cues from Neil Gaiman. A constant drizzle of ash falls throughout the day, creating an eerie but mundane backdrop. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The ash fell the way rain falls in ordinary cities—without ceremony, without enthusiasm, just a gray, persistent drizzle that dusted the obsidian ledges of the throne room. Lucifer, third son of the First Flame and current administrator of the lower realms, stood at the tall window watching it settle over the cratered plains. The plains themselves had a kind of mundane geography—roads, shrines, a tavern that was technically a tavern but functioned as a border crossing, a chapel where the sermons were mostly arguments.
+
+He had a meeting at nine. Or rather, he had a meeting that was supposed to be about the taxation of minor demons, but he knew it would become something else.
+
+The ash kept falling. It was the kind of weather that made you feel like you were living inside a memory of a fire, and Lucifer, who had been described in old ledgers as both beautiful and unbearable, had long ago stopped trying to be impressed by it.
+
+Downstairs, the administrative wing buzzed with the low, muffled chatter of bureaucrats—demons in various states of negotiation, paperwork that seemed to generate itself, a tea trolley that had never once been empty. Lucifer's secretary, a small, winged creature named Vex, knocked on the door.
+
+"Lord Morningstar. The Herald of the Nine Veils is here."
+
+"Tell him to wait."
+
+"He's been waiting for forty minutes."
+
+"Then tell him I'm in a meeting with myself."
+
+Vex left. Lucifer looked at the ash. It was, he thought, a kind of ambient soundtrack to everything. The kind of sound that made a person feel small in a way that was both comforting and terrifying.
+
+The door opened. Lilith entered without knocking, which was the only part of the relationship that still worked without negotiation. She wore a dark cloak that seemed to absorb the light around it, and her expression was not quite amused, not quite wounded, not quite anything that could be categorized as a feeling.
+
+"You're late," she said.
+
+"I'm exactly on time."
+
+"You're not."
+
+"I'm exactly on time."
+
+She came closer. The ash kept falling. He watched it land on the ledge outside, a thin gray film that never quite accumulated, never quite stopped.
+
+"I stopped by," she said.
+
+"That's what I thought."
+
+"I brought something."
+
+She held out a small, wrapped package. He did not reach for it.
+
+"What is it?"
+
+"It's not important."
+
+"That's what you said last time."
+
+"Last time it was important."
+
+"It was never important."
+
+She looked at him. The ash fell. Somewhere in the lower wings, a bell rang—a small, dull tone that meant something had changed in the ledgers, or that someone had been promoted, or that the taxation schedule had been updated.
+
+"I'm not in the mood," he said.
+
+"You're always in the mood."
+
+"Not today."
+
+"Today is no different."
+
+"Today is different."
+
+She smiled. It was not a warm smile, but it was not an unkind one either. She set the package on the ledge beside him, and they both looked at it.
+
+"What is it?" he asked again.
+
+"A book."
+
+"A book?"
+
+"A book."
+
+"What kind of book?"
+
+"A book about ordinary things."
+
+He laughed. It was a dry, short sound, the kind that comes from a person who has been alone too long.
+
+"You brought me a book about ordinary things."
+
+"I brought you a book about ordinary things."
+
+"Is it a good book?"
+
+"I don't know."
+
+"You don't know?"
+
+"I'm not sure I'm supposed to know."
+
+He reached out and touched the package. The ash kept falling. Outside, the plains stretched toward a horizon that was not quite a horizon but something else—a place where the world ended and the next one began, or where the next one ended and the world began, depending on how you looked at it.
+
+"Why did you stop by?" he asked.
+
+"I don't know."
+
+"You don't know?"
+
+"I don't know."
+
+He looked at her. She was beautiful in the way that dangerous things are beautiful, and she was also, somehow, tired. The kind of tired that comes from being loved in the wrong way, or from being loved by someone who does not know how to love.
+
+"I'm not going to be angry," he said.
+
+"I know."
+
+"You're not going to be angry?"
+
+"I'm not going to be angry."
+
+The ash kept falling. It was, he thought, a kind of punctuation. The sound of the world going on without him, or without her, or without both of them.
+
+"I have a meeting," he said.
+
+"I know."
+
+"I have to go."
+
+"I know."
+
+She did not move. He did not move. The ash fell.
+
+"I'll be back," he said.
+
+"I know."
+
+He left. She stayed. The ash kept falling, and the world went on, and the relationship went on, and neither of them said anything that could be called a resolution.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

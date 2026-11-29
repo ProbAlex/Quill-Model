@@ -1,0 +1,97 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+"Blood Debt" Write a vivid third-person narrative depicting an unsanctioned underground duel between two talented but hot-headed martial artists. Their schools have been embroiled in a generations-old rivalry, and despite strict prohibitions from their masters, these two younger fighters arrange a secret confrontation fueled by personal pride and simmering animosity. - **One fighter** represents **Jigen-ryū**, a traditional, aggressive style practiced historically by elite samurai clans. Its practitioners emphasize explosive offense, decisive strikes, and overwhelming speed. Known historically for their arrogance and disdain toward outsiders, practitioners consider their art superior and untouchable. - **The opposing fighter** employs a form of historical **Piguaquan**, a Chinese martial art traditionally practiced by commoners, bodyguards, and street fighters. This style emphasizes whipping, circular strikes, rapid footwork, unpredictable angles of attack, and evasive maneuvers. Practitioners often come from lower social classes and view the traditional elite as pretentious and detached from true combat effectiveness. The fight takes place in the crumbling ruins of an abandoned temple, now functioning as a hidden arena for illicit duels. Passionate supporters from both factions surround them, wagering money, pride, and reputation on the outcome. **Essential Instructions:** Maintain absolute physical coherence throughout—clearly track fighters' positions relative to each other and their environment. Precisely depict strikes, counters, momentum shifts, and spatial dynamics, allowing readers to clearly visualize the mechanics and choreography of the fight at every moment. A stream of water trickles through a crack in the floor, making footing treacherous. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The ruins of the abandoned temple were a labyrinth of crumbling stone and overgrown foliage, a place where the past seemed to have been left behind. The air was thick with the anticipation of the impending duel, as supporters from both factions gathered in the shadows, their eyes fixed on the center of the arena.
+
+In the center stood the two martial artists, Jigen-ryū and Piguaquan. The Jigen-ryū fighter, known as Kenji, stood tall and proud, his movements sharp and decisive. He was a master of explosive offense, his strikes leaving the air crackling with energy. Kenji's posture exuded confidence, as if he believed himself untouchable in this arena.
+
+Opposite him stood the Piguaquan fighter, known as Li. Li's movements were fluid and unpredictable, his strikes coming from angles that seemed impossible. He moved with rapid footwork, his circular strikes weaving through the space around Kenji with ease. Li's confidence was not of arrogance, but of a deep understanding of the art of combat.
+
+The air grew tense as the supporters wagered money and pride on the outcome of the duel. The atmosphere was electric, with the sound of murmuring and whispered bets filling the air.
+
+As the two fighters approached each other, the tension reached a fever pitch. Kenji's eyes narrowed, and he took a step forward, ready to unleash his explosive offense. Li, however, was not caught off guard. He moved with lightning speed, his footwork taking him to a position where he could evade Kenji's strikes.
+
+The fight began, with both fighters displaying their skills with ferocity. Kenji's strikes were fast and decisive, but Li's footwork kept him just out of reach. The water trickling through the crack in the floor made the footing treacherous, adding to the challenge for both fighters.
+
+As the fight progressed, the momentum shifted back and forth. Kenji's explosive offense was met with Li's evasive maneuvers, and the two fighters danced around each other, their movements creating a mesmerizing display of skill.
+
+The supporters' wagers were on the line, and the air crackled with anticipation. The fight reached its crescendo, with both fighters displaying their skills to the fullest. The tension in the arena reached a fever pitch, and the outcome of the duel remained uncertain.
+
+As the fight neared its end, the momentum shifted once more. Li's footwork and evasive maneuvers proved too much for Kenji, and he was forced to retreat. The supporters' wagers were now on Li's side, as the Piguaquan fighter had emerged victorious.
+
+The fight was a testament to the skill and determination of both fighters, and the outcome of the duel would have far-reaching consequences for the two factions. As the supporters dispersed, the ruins of the temple were left silent, a testament to the passion and pride that had driven the duel.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

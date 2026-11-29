@@ -1,0 +1,21 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+You have been tasked with designing a solar-powered water heating system for a residential building. Describe the key components and considerations you would include in your design. Design a five-step workflow.
+
+[The Start of Assistant's Answer]
+1. **Site Assessment**: Evaluate the building's location, orientation, and shading to determine the optimal placement of solar panels. Consider local climate conditions and sunlight availability.
+
+2. **System Design**: Select the appropriate type of solar water heating system (e.g., flat-plate collector, evacuated tube collector) based on the site assessment. Determine the size and number of panels needed to meet the building's hot water demands.
+
+3. **Component Selection**: Choose key components such as solar collectors, storage tanks, pumps, and controls. Ensure that the components are compatible and meet the required efficiency standards.
+
+4. **Installation Planning**: Develop a detailed installation plan, including the layout of the solar panels, piping, and electrical connections. Consider structural support and safety measures for the installation.
+
+5. **Maintenance and Monitoring**: Establish a maintenance schedule for regular inspections and cleaning of the solar panels. Implement a monitoring system to track system performance and ensure optimal operation.
+[The End of Assistant's Answer]

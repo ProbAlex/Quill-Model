@@ -1,0 +1,45 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Describe five key principles in evaluating an argument in analytical writing.
+
+### Assistant A:
+1. Clarity: The argument should be presented in a clear and understandable manner, with well-defined terms and concepts.
+
+2. Logic: The argument should be logically sound, with a clear and coherent structure that follows a logical progression.
+
+3. Evidence: The argument should be supported by credible and relevant evidence, such as facts, statistics, and expert opinions.
+
+4. Relevance: The argument should be relevant to the topic at hand, and should not stray into unrelated areas.
+
+5. Objectivity: The argument should be presented in an objective manner, without bias or personal opinion.
+
+### User:
+With the listed principles, write a response in which you discuss what specific evidence is needed to evaluate the argument and explain how the evidence would weaken or strengthen the argument.
+
+===
+
+The following is a memorandum from the advertising head of Zorblatt Animal Outlets, a chain operating thirty animal outlets globally.
+
+"Half a decade ago, our rival Aquatic Pavilion started publicizing in Rare Pets Digest periodical. Their overall sales have been consistently growing at a rate of 3-to-5 percent each year since then. In particular, the Aquatic Pavilion outlet in Harbor Town experienced even more significant growth, securing the title of the most frequented animal store in the United States the previous year. In contrast, our two Zorblatt outlets in Harbor Town have recorded a consistent drop in sales during the same duration. It is evident that we must promptly start featuring our own advertisements in Rare Pets Digest and other popular animal publications. If we take this step, we can confidently anticipate a reversal in this recent trend of decreasing sales and return to profitability."
+
+### Assistant A:
+To evaluate the argument in the memorandum, it is important to consider the following evidence:
+
+1. Sales data: The memorandum states that the Aquatic Pavilion outlet in Harbor Town experienced significant growth in sales, while the two Zorblatt outlets in Harbor Town experienced a consistent drop in sales. This evidence is crucial in determining whether the argument is valid. If the sales data is accurate and reliable, it strengthens the argument that advertising in Rare Pets Digest and other popular animal publications could help reverse the trend of decreasing sales.
+
+2. Market research: The memorandum does not provide any information on the target audience of Rare Pets Digest or other popular animal publications. It is important to consider whether the target audience of these publications aligns with the target audience of Zorblatt Animal Outlets. If the target audiences are similar, it strengthens the argument that advertising in these publications could help increase sales.
+
+3. Competitor analysis: The memorandum states that Aquatic Pavilion started publicizing in Rare Pets Digest periodical half a decade ago. It is important to consider whether Aquatic Pavilion's success in Harbor Town is solely due to their advertising in Rare Pets Digest or if there are other factors at play. If Aquatic Pavilion's success is solely due to their advertising in Rare Pets Digest, it strengthens the argument that advertising in these publications could help Zorblatt Animal Outlets increase sales.
+
+4. Financial data: The memorandum states that Zorblatt Animal Outlets have experienced a consistent drop in sales and are no longer profitable. It is important to consider the financial data of Zorblatt Animal Outlets to determine whether advertising in Rare Pets Digest and other popular animal publications is a viable solution to increase sales and return to profitability. If the financial data shows that advertising in these publications could help increase sales and return to profitability, it strengthens the argument.
+
+5. Alternative solutions: The memorandum does not consider alternative solutions to increase sales and return to profitability. It is important to consider whether there are other solutions that could be more effective than advertising in Rare Pets Digest and other popular animal publications. If there are alternative solutions that could be more effective, it weakens the argument.
+
+<|The End of Assistant A's Conversation with User|>

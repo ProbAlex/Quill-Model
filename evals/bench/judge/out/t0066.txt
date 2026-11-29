@@ -1,0 +1,7 @@
+The response lists five documentaries with a short background on each: Hoop Dreams (1994), The Act of Killing (2012), Won't You Be My Neighbor? (2018), 13th (2016), and Free Solo (2018). The factual details check out. Hoop Dreams follows Arthur Agee and William Gates; The Act of Killing is directed by Joshua Oppenheimer and concerns the 1965-66 killings in Indonesia; Won't You Be My Neighbor? is about Fred Rogers; 13th is directed by Ava DuVernay; Free Solo follows Alex Honnold on El Capitan in Yosemite.
+
+The main weaknesses are relative to the user's purpose. The request asked for award-winning films for aspiring filmmakers to study, but the response never names a single award, festival, or nomination, so the "award-winning" part of the request is not addressed. The response also says nothing about why each film is worth studying as filmmaking: no notes on structure, access, editing, interview technique, or narration. The descriptions are subject summaries, which a student of filmmaking would already get from a catalogue. The entries are brief, as requested, but they stay on what each film is about.
+
+The formatting is clean, with numbered entries and bold titles. There are no factual errors that I can find, and the picks are a sensible, varied set.
+
+Rating: [[7]]

@@ -1,0 +1,5 @@
+Short explanation: The question asks for a plain-language explanation of a language model and whether it is trained on labeled or unlabeled data, aimed at non-technical customers. The response meets that goal. It defines a language model as a next-word predictor and uses a familiar analogy (predictive text). It answers the training question directly, says unlabeled data is used, and contrasts this with supervised learning using a concrete example (sorting photos into cat or dog). The closing sentence explains why this matters for generalization.
+
+The answer is accurate and concise. One small gap: it could note that the training signal comes from the text itself (each word serves as the target for the words before it), which is why no human labeling is needed. That would be a more precise version of "learns on its own." This is a minor omission and does not make the answer misleading.
+
+Rating: [[9]]

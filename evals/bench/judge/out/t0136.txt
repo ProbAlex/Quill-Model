@@ -1,0 +1,7 @@
+[Explanation]
+
+The explanation is accurate. Exothermic reactions release energy to the surroundings and endothermic reactions absorb it. The response states the criteria used to tell them apart: the direction of energy flow and the resulting temperature change of the surroundings. It gives one real-world example of each, wood combustion and melting ice, and explains the energy flow in both.
+
+The answer is shallow for the question. The stated criteria are only the observable effect, not the underlying basis. It does not mention the sign of the enthalpy change (negative for exothermic, positive for endothermic), nor the bond-breaking and bond-forming energy balance that explains why the reactions behave as they do. It also does not note that these terms describe the system relative to its surroundings. The examples are correct but the explanation does not go beyond the basic definition.
+
+Rating: [[7]]

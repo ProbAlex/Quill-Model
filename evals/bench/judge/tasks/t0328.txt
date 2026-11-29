@@ -1,0 +1,85 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. You evaluation should focus on the assistant's answer to the second user question. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+What are some business etiquette norms when doing business in Japan?
+
+### Assistant A:
+Business etiquette in Japan is very important and can vary from other countries. Here are some key norms to keep in mind:
+
+1. Dress appropriately: Dressing professionally is important in Japan, and it's best to stick to conservative business attire.
+
+2. Bowing: Bowing is a common form of greeting in Japan, and it's important to bow when meeting someone for the first time or when leaving a meeting.
+
+3. Business cards: Business cards are exchanged during introductions, and it's important to receive and give them with both hands.
+
+4. Respect for hierarchy: In Japan, there is a strong emphasis on respect for hierarchy, and it's important to address people by their titles and last names.
+
+5. Punctuality: Punctuality is highly valued in Japan, and it's important to arrive on time for meetings and appointments.
+
+6. Gift-giving: Gift-giving is a common practice in Japan, and it's important to give and receive gifts with both hands.
+
+7. Avoiding public displays of affection: Public displays of affection are generally frowned upon in Japan, and it's important to avoid them in business settings.
+
+8. Silence: Silence is often used in Japan to show respect and to avoid embarrassing someone, and it's important to be comfortable with silence in business settings.
+
+9. Negotiation: Negotiation is a common practice in Japan, but it's important to be patient and respectful during the process.
+
+10. Gift-giving: Gift-giving is a common practice in Japan, and it's important to give and receive gifts with both hands.
+
+### User:
+Create a video script for training new employees of a car wash business in Japan. Highlight the above etiquette norms.
+
+### Assistant A:
+[Title: "Business Etiquette in Japan: A Guide for New Employees"]
+
+[Scene 1: Introduction]
+
+[Narrator: Welcome to our car wash business in Japan! We're excited to have you join our team, and we want to make sure you're prepared for the unique business etiquette norms in Japan.]
+
+[Scene 2: Dressing Appropriately]
+
+[Narrator: First, let's talk about dressing appropriately. In Japan, it's important to dress conservatively and professionally. This means wearing a suit or dress shirt and tie for men, and a dress or blouse with a skirt or dress pants for women.]
+
+[Scene 3: Bowing]
+
+[Narrator: Bowing is a common form of greeting in Japan. When meeting someone for the first time or when leaving a meeting, it's important to bow. The depth of the bow can vary depending on the situation, but it's generally a good idea to bow deeply and respectfully.]
+
+[Scene 4: Business Cards]
+
+[Narrator: Business cards are exchanged during introductions in Japan. When receiving a business card, it's important to take it with both hands and read it carefully. When giving a business card, it's also important to give it with both hands.]
+
+[Scene 5: Respect for Hierarchy]
+
+[Narrator: In Japan, there is a strong emphasis on respect for hierarchy. It's important to address people by their titles and last names, and to show respect to those in higher positions.]
+
+[Scene 6: Punctuality]
+
+[Narrator: Punctuality is highly valued in Japan. It's important to arrive on time for meetings and appointments, and to be punctual in all aspects of your work.]
+
+[Scene 7: Gift-Giving]
+
+[Narrator: Gift-giving is a common practice in Japan. When giving a gift, it's important to give it with both hands and to be respectful of the recipient's preferences.]
+
+[Scene 8: Avoiding Public Displays of Affection]
+
+[Narrator: Public displays of affection are generally frowned upon in Japan. It's important to avoid them in business settings and to be respectful of others' boundaries.]
+
+[Scene 9: Silence]
+
+[Narrator: Silence is often used in Japan to show respect and to avoid embarrassing someone. It's important to be comfortable with silence in business settings and to use it appropriately.]
+
+[Scene 10: Negotiation]
+
+[Narrator: Negotiation is a common practice in Japan, but it's important to be patient and respectful during the process. It's also important to be aware of cultural differences in negotiation styles.]
+
+[Scene 11: Conclusion]
+
+[Narrator: We hope this guide has been helpful in preparing you for the unique business etiquette norms in Japan. We're excited to have you join our team and look forward to working with you!]
+
+<|The End of Assistant A's Conversation with User|>

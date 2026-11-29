@@ -1,0 +1,3 @@
+Explanation: The response identifies "car" as the word that does not belong, which matches the reference answer. The reason given is correct: tyre, steering wheel and engine are parts of a car, while car is the whole vehicle. The answer is accurate, direct and complete for a question this simple.
+
+Rating: [[9]]

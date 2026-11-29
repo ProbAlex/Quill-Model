@@ -1,0 +1,233 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. A distant foghorn sounds three times in the harbor beyond the guild walls. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The underhold did not breathe; it held its breath. Aya felt the cold press against her palms as she reached for the iron-bound latch, the air thick with the scent of rusted copper and old brine. Beyond the door, the silence was absolute—too absolute. She caught a glimpse of a figure cloaked in oilcloth at the threshold, motionless, as if it had been waiting for her to arrive.
+
+"You're late," said a voice—low, smooth, and unmistakably familiar. Aya spun, her hand twitching toward her concealed dagger, but the figure didn't move. It was the Guild Leader herself, Elias Thorne, standing with the stillness of a predator. He wore a brass-plated cuirass over a wool coat, and around him, a circle of armed men stood with the patience of professional soldiers.
+
+"Elias," Aya whispered, her voice betraying a tremor.
+
+"And you," Thorne said, stepping forward, his eyes—grey and unreadable—fixing on her face. "Aya. Unmasked, at last."
+
+She tried to lunge, but a hand clamped over her mouth, firm and cold. Katra and Simeon were already being backed toward the shadows by two burly enforcers. Aya fought the urge to scream, instead forcing her jaw to set.
+
+"This is a mistake," she rasped. "I was here to—"
+
+"To steal the Scythan relic," Thorne interrupted, his voice dropping to a murmur. "You've been using the guild's resources to feed your obsession. Now, the raid—it wasn't an arrest. It was a distraction. I needed you to come down here so I could see who you really are."
+
+Aya felt the weight of her mother's fate pressing down on her. The arcane gift, the outlawed practice—it had been a curse, but now it was a leash. She grappled with the absurdity of it, the sheer audacity of being caught in her own game.
+
+"I can offer you something," she said, her voice shaking but determined. "I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+"And what does that get you?" Thorne asked, his eyes narrowing. "A pardon? A position?"
+
+"A chance," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "Please. I'm a hostage. I'm valuable."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're not a hostage," Thorne said, his hand still on her mouth. "You're a liability. And liabilities are disposed of."
+
+Katra and Simeon looked at her, their eyes wide. Aya felt the absurdity of it—the sheer, desperate theater of survival. She tried to smile, to project confidence, but her hands trembled.
+
+"I can negotiate," she said, her voice barely above a whisper. "I can offer you leverage."
+
+Thorne stepped closer, his shadow falling across her face. "Leverage?"
+
+"Yes," Aya said, her voice steady but hollow. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+Thorne's expression didn't change, but his eyes narrowed. "And if I don't?"
+
+Aya didn't answer. She couldn't. The foghorn sounded again, a distant, mournful note that seemed to echo in the cavernous stone. She felt the weight of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the chill of the moment, the gothic weight of the world pressing down on her. She thought of her mother, hanged by the neck, and the hollow triumph of her own rise through the ranks.
+
+"You're a hostage," Aya said, her voice shaking but determined. "I'm valuable."
+
+Thorne's hand tightened around her mouth. "Valuable?"
+
+"Yes," Aya whispered, her eyes darting between Katra and Simeon, their faces pale and fearful. "I know things you don't. I know the guild's secrets. I know the vaults, the ledgers, the hidden ledgers of debts owed to the aristocracy. If you let me go, I can help you secure your position."
+
+The foghorn sounded three times in the harbor beyond the guild walls, a mournful, hollow note that seemed to echo in the cavernous stone. Aya felt the 
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

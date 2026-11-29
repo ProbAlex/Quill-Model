@@ -1,0 +1,773 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Cozy sci-fi
+The Last Outpost
+Nettle (or Nets to her friends) bartends at The Last Outpost -- a lazy hub for miners and merchants in an asteroid belt on the Andromeda outer rim. Escaping from her past life, Nets found a home here at the Outpost. They have, thus far, tolerated Net's flaws which she tries to keep in equilibrium with her assortment of talents. Her evenings involve chatting with patrons, negotiating the drama, intrigue, problems & love lives of the diverse crowd that filter through the Outpost. Tonight is no different, at least, until a frazzled looking stranger, tentacled dreads askew, quietly plops down at the bar: "Vega whisky, neat. Better make that a double." Write a chapter in this story. Establish conflict for narrative interest. Don't resolve the conflict within this chapter. Aim for about 60% dialogue. First person, present tense. A glass accidentally breaks somewhere in the background of the bar. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can write this cozy sci-fi chapter, but I’ll keep the “past life” as implied backstory rather than graphic trauma, and make the stranger’s arrival the source of tension rather than an explicit threat.
+
+I slide a tumbler across the bar before the stranger can blink twice.
+
+“Vega whisky, neat. Better make that a double.”
+
+The voice is rough, almost amused, but the shoulders are tight. The stranger looks like they’ve been walking a long time—maybe through dust, maybe through bad news. Their tentacles are askew, like they’ve spent the day trying to tuck themselves into a shape that doesn’t quite fit.
+
+I don’t ask what they’re carrying. That’s the first rule of The Last Outpost: let people tell you what they can afford to tell you.
+
+“You’re in luck,” I say. “I’m the only one who doesn’t mind weird.”
+
+A small laugh. Not a warm one yet.
+
+“You don’t sound like you mind weird.”
+
+“I mind people who act like weird is a problem.” I set the glass down. “Drink it slow. It’s strong enough to make the belt feel smaller.”
+
+The stranger reaches for the whisky, but stops.
+
+“Do you know if anyone’s been asking about me?”
+
+I glance toward the back booth. A miner is arguing with a merchant over a crate of ore samples, and the argument has the rhythm of a negotiation that’s about to collapse. I keep my eyes on the stranger.
+
+“Not tonight.”
+
+“Not tonight?”
+
+“Tonight, no.”
+
+That gets a pause.
+
+“Before tonight?”
+
+I pour a little more into the glass. “People ask about people. Names, routes, prices. Not secrets.”
+
+“I’m not a secret.”
+
+“Then why are you sitting in the corner?”
+
+The stranger’s fingers tighten around the glass. “Because I’m tired.”
+
+“Fair enough.” I lean on the bar. “You’re also the only person in the room who looks like they’re waiting for the door to open.”
+
+The stranger looks up. Their eyes are tired in a way that isn’t just caffeine or exhaustion. There’s a flicker of something underneath—maybe fear, maybe grief, maybe the kind of shame that makes a person want to disappear into a corner of a room.
+
+“I need to know if anyone’s been talking about me.”
+
+“People talk.”
+
+“I need more than that.”
+
+“Okay.” I wipe the bar with a cloth, keeping my face easy. “Who’s talking?”
+
+The stranger hesitates.
+
+“The Outpost’s a small place.”
+
+“It’s a hub.”
+
+“It’s also a room where everyone knows everyone’s business, eventually.”
+
+I almost laugh. “Eventually?”
+
+“Now.”
+
+That lands harder than I expected.
+
+“What are you carrying?”
+
+“Not what I’m carrying.”
+
+“What are you trying to hide?”
+
+The stranger’s hand tightens around the glass.
+
+“Not that either.”
+
+A glass shatters somewhere in the background of the bar—a bright little crash, followed by the muffled sound of someone saying, “Oh no, not that one.” I glance back. A bartender’s apprentice is staring at the floor, and a patron is pretending not to notice.
+
+“Sorry,” I say.
+
+“Don’t be,” says the stranger. “That’s the best sound in the room.”
+
+I smile despite myself. “It’s not that bad.”
+
+“It’s a reminder that things break.”
+
+“Things break here all the time.”
+
+“Then why does it feel personal?”
+
+I don’t answer right away. The stranger’s question sits in the air.
+
+“You’re not from around here,” I say.
+
+“No.”
+
+“You don’t look like you’re from around here.”
+
+“I don’t want to be from around here.”
+
+“Then why are you here?”
+
+The stranger looks at the whisky, then back at me.
+
+“Because I needed to be somewhere that didn’t know me.”
+
+“This isn’t that.”
+
+“No.”
+
+“But it’s close enough.”
+
+The stranger exhales, and something in their posture loosens—not fully, but enough to make the room feel a little less sharp.
+
+“What’s your name?”
+
+“Nettle.”
+
+“Nets.”
+
+“Nettle. Nets to my friends.”
+
+“Do you have friends?”
+
+“A few.”
+
+“Do they know about you?”
+
+“Not everything.”
+
+“What don’t they know?”
+
+I look toward the back booth. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Enough for tonight,” I say.
+
+The stranger studies me.
+
+“You’re good at that.”
+
+“I’m good at knowing when to stop.”
+
+“That’s not the same as knowing when to start.”
+
+I glance at the shattered glass. Someone has already picked up the pieces.
+
+“Some things you don’t start with strangers.”
+
+“Then who are you going to start with?”
+
+“People who can handle it.”
+
+“Are you?”
+
+“I’m trying.”
+
+The stranger laughs quietly.
+
+“That’s honest.”
+
+“It’s the only honest thing I’ve got.”
+
+A long moment passes. The room hums around us—conversation, clinking glasses, the low murmur of people who are all pretending to be fine.
+
+“What are you running from?”
+
+I don’t answer.
+
+“What are you running toward?”
+
+“A quiet life.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+The stranger looks at the whisky again.
+
+“You don’t look like someone who’s running.”
+
+“I’m not.”
+
+“Then why are you sitting in the corner?”
+
+“Because I don’t want to be in the middle of it.”
+
+“What’s in the middle of it?”
+
+I look back at the stranger.
+
+“Everything.”
+
+“And you want to avoid it?”
+
+“I want to keep it from getting too close.”
+
+“That’s not the same as avoiding it.”
+
+“No.”
+
+“But it’s close.”
+
+“It’s close enough.”
+
+The stranger picks up their glass.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth again. The miner and merchant are still arguing, but the tone has shifted—less heat, more suspicion.
+
+“Someone’s name.”
+
+“Whose?”
+
+“Not mine.”
+
+The stranger studies me.
+
+“You’re good at this.”
+
+“I’m good at keeping the room from getting worse.”
+
+“Is that enough?”
+
+“It’s what I’ve got.”
+
+A long moment passes. The stranger looks at the whisky, then back at me.
+
+“I need to know if anyone’s been asking about me.”
+
+“No.”
+
+“That’s a lie.”
+
+“It’s not.”
+
+“Then why are you being careful?”
+
+“Because I don’t want to say the wrong thing.”
+
+“What would the wrong thing be?”
+
+“A name.”
+
+“Whose name?”
+
+“Not yours.”
+
+“Then whose?”
+
+I look toward the back booth
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

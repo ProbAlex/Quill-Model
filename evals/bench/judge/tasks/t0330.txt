@@ -1,0 +1,22 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Draft a professional email seeking your supervisor's feedback on the 'Quarterly Financial Report' you prepared. Ask specifically about the data analysis, presentation style, and the clarity of conclusions drawn. Keep the email short and to the point.
+
+[The Start of Assistant's Answer]
+Subject: Feedback on Quarterly Financial Report
+
+Hi [Supervisor's Name],
+
+I’ve prepared the Quarterly Financial Report and would appreciate your feedback. Specifically, I’d like to know if the data analysis is accurate and thorough, if the presentation style is clear and effective, and if the conclusions drawn are well-supported.
+
+Please let me know your thoughts when convenient.
+
+Best,  
+[Your Name]
+[The End of Assistant's Answer]

@@ -1,0 +1,115 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Hell is Other Demons
+
+Write a day in the life short story. Lucifer morningstar's on again/ off again relationship with Lilith is currently in the "off again" stage, though the cycle may be coming around as Lilith has been stopping by for reasons other than purely violent ones, and Lucifer has been increasingly lonely. Write a day in the life of this power couple, with elements of dark comedy & fantasy. Use understated irony & absurdity by merging the black immorality and everyday business of running hell, against relatable domestic relationship drama. Take cues from Neil Gaiman. Lilith carries a scorched leather purse containing odd trinkets from mortal realms. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The alarm didn’t ring; it vibrated, a low, tectonic hum that rattled the obsidian walls of the palace. Lucifer woke with a jolt, his silk cravat already fraying at the edges. He reached for the velvet curtain, only to find it stitched shut with a thread of faint, smoldering crimson.
+
+Across the vast, marble-floored suite, Lilith’s door swung open. She entered without a sound, carrying a scorched leather purse that rattled with the weight of mortal trinkets—a single, tarnished brass key, a dried feather, a tiny, cracked porcelain doll.
+
+“You’re late,” Lucifer muttered, rubbing his eyes.
+
+“I was checking the inventory,” Lilith replied, her voice a low, melodic rasp. She set the purse on the heavy mahogany desk, the leather crackling against the wood. “The ledger for the lower circle shows a discrepancy in the ‘Soul Toll’ category.”
+
+“The Soul Toll?” Lucifer scoffed, leaning back in his throne-like chair. “That’s a bureaucratic nightmare. We’re not a bank, Lilith. We’re a force of nature.”
+
+“Force of nature?” she repeated, her eyes narrowing. “Or just a very tidy operation?”
+
+Lucifer sighed, a sound that seemed to echo in the emptiness of the room. He flicked a finger, and the room’s ambient light shifted from a deep, bruised purple to a sickly, jaundiced yellow.
+
+“You’re being difficult again,” he said, a hint of genuine weariness in his tone. “Why do you bother with the paperwork?”
+
+“Because the paperwork is the only thing keeping us from being a total chaotic mess,” Lilith countered, her voice steady. She pulled a parchment from the purse, smoothing it against the desk. “The demons are complaining about the new tax on envy. They want to know if it applies to their internal squabbles.”
+
+Lucifer snorted, a sharp, dry laugh that echoed off the stone walls. “Of course it applies. It’s the principle of the thing.”
+
+“And what is the principle of the thing?” Lilith asked, her gaze fixed on him.
+
+“To be the most efficient demon in the room,” Lucifer said, the words tasting bitter on his tongue. “To make sure the chaos serves a purpose.”
+
+Lilith studied him for a long moment, the silence stretching between them like a thin, shimmering membrane. She didn’t reach for him, but the tension in the room shifted, softening just enough to make the air feel less hostile.
+
+“Maybe,” she said softly, “the chaos is just a cover for the fact that we’re both tired of the same routine.”
+
+Lucifer stared at her, the familiar sting of rejection replaced by a strange, almost tender curiosity. He didn’t answer, but the silence felt different—less like a wall, more like a doorway.
+
+A knock came at the heavy oak door. Lilith sighed, rising to answer it. “It’s probably just another report,” she said, her voice flat.
+
+Lucifer watched her go, the room feeling suddenly hollow. He sat in the silence, the leather purse resting on the desk like a relic of a world he no longer fully inhabited.
+
+The knocking stopped. The silence returned, heavy and quiet. Lucifer realized, with a faint ache, that the cycle might be turning. The “off again” was becoming something else—a fragile, flickering spark of something that might, just might, survive the day.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

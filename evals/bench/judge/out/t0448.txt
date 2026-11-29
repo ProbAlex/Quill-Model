@@ -1,0 +1,3 @@
+Explanation: The response correctly defines probability as a measure of likelihood between 0 and 1, and gives the basic ratio (favorable outcomes divided by total outcomes) with a clear coin-flip example. The accuracy is sound. However, the response is brief and does not go beyond the single example. It offers no step-by-step walkthrough, no everyday-life demonstration, and no suggested resources, all of which the teacher role asked for. It ends by offering to continue, which is helpful but leaves the main request only partly served.
+
+Rating: [[6]]

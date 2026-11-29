@@ -1,0 +1,38 @@
+[Analysis]
+
+The piece is a present-tense first-person scene of a street dancer in a Seoul academy rehearsal. It makes a clear attempt at the brief: the formation is described as a grid, the narrator's shoulders drop and knees bend too softly, the instructor barks a line about precision and execution, and the narrator feels muscle memory pull toward improvisation. The central tension (conform or rebel) is stated.
+
+The biggest failure is physical and temporal coherence, which the prompt called essential. The clock is supposed to count down relentlessly. Instead it reads 14:07, then 14:08, and later "ticks to 14:15". Those readings go up, not down, and the piece never acknowledges the contradiction. The formation is also loosely specified: forty-eight dancers, feet six inches apart, and the narrator "at the front," but the narrator's position relative to the instructor and the other dancers is never tracked. The prompt asked for each move and shift to be traceable. This piece gives a few gestures (arms extended, knees bent, feet dragging) without showing how the body moves through the room.
+
+The length is well short of the 1000 words requested, roughly 650 words. Several sentences are generic ("I feel like a fish out of water, a body trying to breathe in a different atmosphere") and the contrast between street and commercial styles is stated more than dramatized. "The contrast is visceral" is an example of telling where the prompt asked for showing. The instructor's dialogue is a single line, and the piece contains almost no other dialogue, so the scene does not test the narrator against other people. The prompt's "technical terminology" is missing; the piece names no steps, counts, or dance vocabulary.
+
+The prose itself is clean and mostly controlled. "Grid," "organism," and "cog in a machine" are familiar images but they work. The voice is consistent, with a plain, grounded first person. There is a typo ("a imposing figure").
+
+The ending does not resolve. It poses the conform-or-rebel choice as a rhetorical question and leaves the narrator trembling in place. That is an honest ending, but it is not an upbeat one, and nothing in the scene has earned a turn either way. The character's class anxiety and fear of losing their movement voice are gestured at ("the authentic voice that makes my movement unique") but not dramatized, so the emotional complexity is limited.
+
+Overall this is a competent but thin piece. It reads smoothly and has a usable premise, but it misses the physical precision the prompt demanded and contains a clear continuity error on the clock.
+
+[Scores]
+
+Adherence to Instructions: 8
+Believable Character Actions: 12
+Nuanced Characters: 9
+Consistent Voice/Tone of Writing: 13
+Imagery and Descriptive Quality: 11
+Elegant Prose: 11
+Emotionally Engaging: 10
+Emotionally Complex: 8
+Coherent: 8
+Meandering: 6
+Weak Dialogue: 6
+Tell-Don't-Show: 9
+Unsurprising or Uncreative: 12
+Amateurish: 7
+Purple Prose: 5
+Overwrought: 6
+Incongruent Ending Positivity: 3
+Unearned Transformations: 4
+Well-earned Lightness or Darkness: 11
+Sentences Flow Naturally: 12
+Overall Reader Engagement: 10
+Overall Impression: 10

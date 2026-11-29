@@ -1,0 +1,120 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+**"Breaking Formation"**
+
+Write a first-person narrative from the perspective of a street dancer from a rough neighborhood who's won a scholarship to an elite K-pop training academy in Seoul. Desperately out of place culturally and technically, they struggle with a militaristically precise choreography that contradicts everything about their improvisational background. The punishing rehearsal takes place under a famous instructor known for breaking students to remake them, who sees potential in the narrator's raw talent but not their attitude.
+
+This scene MUST maintain complete physical coherence—each dance move, position shift, and spatial relationship must be tracked with precision throughout the studio. Paint an exceptionally vivid kinetic picture through descriptions that capture not just movement but the contrast between the narrator's fluid, expressive style and the mechanical precision demanded. Their internal monologue should reveal culture shock, class anxiety, and the threatening realization that success here might mean losing their authentic movement voice.
+
+Include technical terminology that highlights the collision of street and commercial styles, moments when muscle memory betrays them, and a crucial decision point about whether to conform or rebel. Physical clarity is essential—readers must be able to visualize exactly how bodies move through space, how rhythms align or clash, and how the protagonist's body struggles against unfamiliar discipline. A large digital clock on the wall relentlessly counts down rehearsal time. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The clock on the wall reads 6:47 PM. I stare at it, my fingers drumming a syncopated rhythm against my thigh. This studio, with its polished hardwood floor and towering windows, feels more like a gallery than a place where bodies sweat and bruise. The choreography I’m supposed to learn is a sequence of robotic arm movements, each one calculated to the millimeter.
+
+I’m in the back row, second from the left. The instructor, Kwon, stands at the front, his gaze sharp and unwavering. "Again," he says, his voice cutting through the hum of the air conditioning. "From the beginning."
+
+The music starts, a relentless beat that feels like it’s hammering against my skull. I’m supposed to move my arms in a precise, linear motion, but my body keeps wanting to sway, to improvise. I twist my torso, a habit from years of dancing in the streets, where every beat is a chance to express something raw and unfiltered.
+
+Kwon shouts, "Stop!" The music cuts off. I freeze, my heart hammering against my ribs. He’s right. I’m out of step, out of place. "Again," he says.
+
+I take a deep breath, trying to center myself. The class is a sea of uniform black and white, everyone moving in perfect sync. I’m the odd one out, a glitch in the system. Kwon’s eyes flick to me, a mix of pity and disappointment. "You’re trying too hard," he says. "You’re not listening to your body."
+
+I nod, trying to absorb his words. But my body keeps betraying me, wanting to move in a way that feels natural, even as I try to conform to the rigid choreography. The music starts again, and I find myself stumbling over the steps, my limbs feeling like they belong to someone else.
+
+Kwon shouts, "Stop!" again. I stop, my heart racing. "You’re not ready," he says, his voice calm but cutting. "You need to understand the discipline."
+
+I stare at the clock, the numbers glowing ominously. 6:52 PM. The time is slipping away, and I feel the pressure building. This scholarship, this opportunity, it’s a lifeline. But it comes with a price. To succeed here, I have to abandon everything that makes me who I am.
+
+The music starts once more. I take a deep breath, trying to find a middle ground. I move my arms, but I try to keep some of that fluidity, some of that raw emotion. It’s a constant struggle, a balancing act between the two worlds I inhabit.
+
+Kwon’s eyes narrow. He knows what I’m doing. "That’s not it," he says. "You need to let go of that."
+
+I want to argue, to defend my right to express myself. But the clock keeps ticking, and I know that to rebel, to resist, would be to lose everything. I’m trapped in this space between worlds, this tension between conformity and authenticity.
+
+The music cuts off again. Kwon’s voice is soft but firm. "You have potential. But you need to understand what it takes to succeed here."
+
+I nod, my eyes dropping to the floor. I’m not sure if I can do it. Can I give up everything that makes me me to fit into a mold that doesn’t know me? The clock reads 6:58 PM. I have two minutes left.
+
+I stand up, my heart pounding. I’m not sure what to do. I could keep fighting, keep trying to hold onto my identity. Or I could surrender, let go of the past, and become something new. The choice is mine.
+
+The music starts again. I take a deep breath, feeling the weight of the moment. I move my arms, trying to find a balance between the two worlds. It’s a dance of survival, a struggle for my identity.
+
+Kwon’s eyes are sharp. He knows what I’m doing. "That’s better," he says. "But you need to push yourself further."
+
+I nod, feeling the pressure of his gaze. I’m not sure if I can do it. But I have to. I have to find a way to be myself in a world that wants to erase me.
+
+The clock reads 7:00 PM. The rehearsal is over. I sit down, feeling the weight of the moment. I’m not sure if I can do it. But I know I have to. I have to find a way to be myself, even in a world that doesn’t want me to be.
+
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

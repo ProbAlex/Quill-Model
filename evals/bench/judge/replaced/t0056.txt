@@ -1,0 +1,7 @@
+Explanation
+
+The assistant sets x as the number at the terminal and follows each stop correctly. After the first stop, half leave and 4 board, leaving x/2 + 4. After the second stop, 6 leave and 8 board, leaving x/2 + 6. Setting x/2 + 6 = 25 gives x/2 = 19 and x = 38. The reference answer reaches the same figure with the same steps.
+
+The presentation is clear and the algebra is shown in full. The answer uses display-math blocks that are a little heavy for a simple problem, and it does not check the result by working forward from 38, which would have confirmed it. These are minor. The response is correct and complete.
+
+Rating: [[9]]

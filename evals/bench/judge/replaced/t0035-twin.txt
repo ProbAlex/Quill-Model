@@ -1,0 +1,9 @@
+The assistant correctly identifies the source as classical Chinese and gives an English rendering that keeps the sense of the original couplet. "Though my sash slowly grows loose, I never regret it" is an accurate rendering of 衣带渐宽终不悔, and the second line captures the devotion and the physical cost of 为伊消得人憔悴.
+
+There are two points to correct. "I am willing to sacrifice my peace" goes beyond the source, which says only that the speaker's haggardness is worth it; the word "peace" is an added image. "Grow weary" is a weaker equivalent of 憔悴, which means haggard or wasted. The rendering is slightly looser than the most faithful translations, but it reads well and keeps the meaning.
+
+The closing offer to produce an archaic or modern version is a small departure from the instruction to focus solely on corrections and improvements. This does not change the quality of the main answer.
+
+Overall the answer is helpful, accurate in its main sense, and polished. The embellishment in the second line keeps it from a top score.
+
+Rating: [[7]]

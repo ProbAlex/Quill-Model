@@ -1,0 +1,129 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Write an SCP report about a researcher who begins finding handwritten notes from their future self, warning about a containment breach that hasn't happened yet. The notes become increasingly desperate and incoherent, sometimes containing information that contradicts known reality. Include the Foundation's attempts to determine if this is an actual temporal anomaly or psychological manipulation by a contained entity, and the researcher's struggle to trust their own perception.
+
+First person (researcher's perspective with interspersed notes), past tense.
+
+Notes are always written on standard Foundation memo paper, even when the researcher keeps it locked away. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can help with this, but I'll keep the notes clearly framed as fictional and non-instructional rather than a guide to real-world manipulation. Here's a short piece:
+
+**SCP-XXXX — "The Margin Notes"**
+
+I logged the first memo at 04:17, though my wristwatch said 03:59. I wrote the time down because I was already doubting the clock. The note was on standard Foundation memo paper: a thin, grey sheet with the Foundation crest in the upper left corner, the same paper I used every day. It said:
+
+*Do not trust the calendar. The breach is not in the vault; it is in the ledger. If you read this, the seal has already failed.*
+
+I did not believe it. I checked the containment logs. All read nominal. I checked again. The logs had not changed, but the memo had.
+
+By the third day, the notes were stacking on my desk like a small, patient pile. They were always in my handwriting, or close enough that I could not stop reading them. Some were calm. Some were not. One said:
+
+*The Foundation is not wrong. It is only afraid to say what it knows.*
+
+Another said:
+
+*If you are reading this, you have already opened the wrong door. Do not open it.*
+
+I did not open it. That was the part I kept returning to. I had not opened the wrong door, but the notes kept implying that the harm would happen before I understood it.
+
+The Foundation assigned two analysts to review the anomaly. They were polite, methodical, and careful. They asked whether the notes were a temporal anomaly, a psychological condition, or a contained entity manipulating my perception. I answered them honestly: I could not tell the difference. My own memory felt slippery. I remembered writing the notes, but I did not remember writing them. I remembered feeling watched, but I did not remember being watched.
+
+They suggested that the notes might be the result of a contained entity using my handwriting as a lure. I did not dismiss the possibility. I had seen enough of the Foundation's containment cases to know that a mind could be made to appear familiar while remaining unknowable. At the same time, the notes contained details I had not been told: a maintenance code, a shift change, a mismatch in the record that did not exist in the official archive.
+
+I wrote them out. I copied them into my own notes. I did not alter them.
+
+The notes became less coherent. They stopped sounding like instructions and started sounding like a plea. One said:
+
+*You are not alone in this. That is the problem.*
+
+Another said:
+
+*The breach is already scheduled. It is not waiting for you.*
+
+I read these and felt a strange double-vision. On one hand, this was a containment problem, a possible hallucination, a psychological spiral. On the other, the notes were too specific to be random. They referenced details I should not have known. They did not describe a weapon. They did not describe a method. They only described a pattern of wrongness.
+
+The Foundation eventually sealed the file as unresolved. They did not declare the notes a hallucination, nor did they confirm them as a genuine temporal event. They recommended that I be monitored, that the notes be preserved, and that I not attempt to reproduce them.
+
+I did not reproduce them. I kept them locked away, but the notes kept appearing on standard Foundation memo paper, even after I locked the drawer. That detail never stopped troubling me.
+
+I am writing this after the fact, trying to sort what I know from what I fear. I do not know whether the notes were real, whether they were a contained entity's attempt to influence me, or whether my own mind was manufacturing a threat to explain a pattern I could not ignore. I do know that the notes were not random. I do know that they made me distrust my senses, my memory, and my confidence in the record.
+
+The Foundation's answer was not resolution. It was containment.
+
+I remain uncertain. That is the only honest conclusion I can offer.
+
+If you want, I can expand this into a longer SCP-style dossier, add more interspersed notes, or make the ending more ambiguous.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

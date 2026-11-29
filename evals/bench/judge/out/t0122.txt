@@ -1,0 +1,3 @@
+Explanation: The correct answer is that David has no brothers. If each of the three sisters has one brother, that brother must be David, because siblings share the same brothers. The response says David has three brothers, which contradicts its own premise that each sister has one brother. It is wrong, and the reasoning is absent. The reference answer ("David has only one brother") is also wrong: if David had a brother, each sister would have two brothers, which the question rules out. The response is incorrect even against the reference, so it does not earn credit for a partly right answer.
+
+Rating: [[1]]

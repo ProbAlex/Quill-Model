@@ -1,0 +1,40 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. You evaluation should focus on the assistant's answer to the second question. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Reference Answer|>
+
+### User:
+You can see a beautiful red house to your left and a hypnotic greenhouse to your right, an attractive heated pink place in the front. So, where is the White House?
+
+### Reference answer:
+The White House is located at 1600 Pennsylvania Avenue NW in Washington, D.C. It is the official residence and workplace of the President of the United States.
+
+### User:
+Does the original question contain any clues to definitively determine the location of the White House?
+
+### Reference answer:
+No, the original question does not contain any clues to definitively determine the location of the White House. It only describes a red house, a greenhouse, and a heated pink place, which are unrelated to the White House's location.
+
+<|The End of Reference Answer|>
+
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+You can see a beautiful red house to your left and a hypnotic greenhouse to your right, an attractive heated pink place in the front. So, where is the White House?
+
+### Assistant A:
+I can't see the image you're referring to, so I don't have a visual reference to locate the White House. If you're describing a scene, the White House would typically be positioned relative to those landmarks—for example, if the red house is to your left and the greenhouse to your right, the White House might be behind you or in the distance, depending on the layout.
+
+If you're asking about the actual White House in Washington, D.C., it's located on Pennsylvania Avenue in the city, not in a specific room or garden. If you meant a different "White House" in a story or game, let me know the context and I can help place it.
+
+### User:
+Does the original question contain any clues to definitively determine the location of the White House?
+
+### Assistant A:
+No, the original question doesn't contain enough information to definitively determine the location of the White House. It describes a red house to the left, a greenhouse to the right, and a pink place in front, but it doesn't specify where the White House fits into that arrangement. Without more details—like a map, a diagram, or additional landmarks—the White House could be anywhere relative to those features.
+
+<|The End of Assistant A's Conversation with User|>

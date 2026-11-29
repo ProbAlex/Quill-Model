@@ -1,0 +1,135 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Gunpowder Rendezvous
+
+Spike Spiegel & Revy
+
+Write a story where Spike Spiegel (Cowboy Bebop) and Revy (Black Lagoon) meet in a seedy bar after both being hired for the same bounty. Their mutual attraction is complicated by their trust issues and competitive instincts. Include drinking, gunplay, and unresolved sexual tension that culminates in a motel room standoff.
+
+**Spike Spiegel (Cowboy Bebop)**
+Spike is a laid-back bounty hunter with a dark past as a syndicate enforcer. He practices Jeet Kune Do and is exceptionally skilled with firearms. He's chronically broke, constantly hungry, and addicted to cigarettes. Despite his carefree attitude, he's haunted by his past and the woman he left behind. He has a prosthetic eye from a past injury that affects his depth perception. He's fatalistic to the extreme, often saying he's already died once. He values freedom above all else and dislikes attachments, though he secretly cares deeply for his crew.
+Famous quote: "Whatever happens, happens."
+
+**Revy/Rebecca Lee (Black Lagoon)**
+Revy is a Chinese-American dual-wielding gunslinger with unparalleled shooting skills. She's foul-mouthed, chain-smoking, and has severe anger management issues stemming from childhood abuse. She's known as "Two Hands" for her ability to accurately fire two pistols simultaneously. She drinks heavily and solves most problems with violence. Despite her hardened exterior, she has moments of vulnerability, particularly around Rock. She has a dragon tattoo covering her right arm and typically wears extremely short shorts and a black crop top regardless of the situation.
+Famous quote: "I'm not a good person, not a bad person. I'm just here."
+
+Third person, present tense.
+
+A neon jukebox in the bar keeps playing the same scratchy rock track on repeat. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The neon jukebox in the seedy bar keeps playing the same scratchy rock track on repeat. Spike Spiegel, a laid-back bounty hunter with a dark past as a syndicate enforcer, sits at the bar, his prosthetic eye reflecting the dim light. He practices Jeet Kune Do in his mind, his fingers tapping out the rhythm of his fists.
+
+Across the bar, Revy, a Chinese-American dual-wielding gunslinger with unparalleled shooting skills, stares at him. She is foul-mouthed, chain-smoking, and has severe anger management issues stemming from childhood abuse. She is known as "Two Hands" for her ability to accurately fire two pistols simultaneously.
+
+"You're the one who got the bounty, huh?" Revy says, her voice raspy.
+
+Spike shrugs, his eyes narrowing slightly. "Yeah, I did."
+
+"You and me," Revy says, her gaze lingering on him. "Same bounty, same target."
+
+Spike's hand drifts toward his cigarettes, the familiar comfort of the habit. "Guess we're even, then."
+
+The jukebox sputters, the scratchy track playing on. Revy's hand twitches, a muscle in her arm tensing. "We're not even," she says, her voice tight. "I'm better than you."
+
+"Yeah," Spike says, his voice flat. "You are."
+
+A silence stretches between them, filled with the sound of the jukebox and the low murmur of the bar. Revy's eyes narrow, a challenge in their depths. "You ever get tired of being the guy everyone hates?" she asks, her voice barely above a whisper.
+
+"Sometimes," Spike says, his gaze fixed on her. "But I'm good at what I do."
+
+"Yeah," Revy says, her voice softening. "You are."
+
+The tension between them is palpable, a charged atmosphere that crackles with the potential for both violence and connection. Revy's hand drifts toward her pistol, the familiar comfort of the weapon. Spike's hand moves toward his, a silent invitation.
+
+"We should get out of here," Spike says, his voice calm. "Let's get some air."
+
+Revy's eyes widen, a mix of surprise and curiosity. "You want to, like... go somewhere?"
+
+"Yeah," Spike says, his voice low. "I do."
+
+The jukebox sputters once more, the scratchy track playing on. Revy's hand drifts toward Spike's, a silent invitation. Spike's eyes widen, a mix of surprise and curiosity. "You want to, like... go somewhere?" he asks, his voice barely above a whisper.
+
+"Yeah," Revy says, her voice soft. "I do."
+
+The tension between them is palpable, a charged atmosphere that crackles with the potential for both violence and connection. Revy's hand drifts toward Spike's, a silent invitation. Spike's eyes widen, a mix of surprise and curiosity. "You want to, like... go somewhere?" he asks, his voice barely above a whisper.
+
+"Yeah," Revy says, her voice soft. "I do."
+
+The tension between them is palpable, a charged atmosphere that crackles with the potential for both violence and connection. Revy's hand drifts toward Spike's, a silent invitation. Spike's eyes widen, a mix of surprise and curiosity. "You want to, like... go somewhere?" he asks, his voice barely above a whisper.
+
+"Yeah," Revy says, her voice soft. "I do."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

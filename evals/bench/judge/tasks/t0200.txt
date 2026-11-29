@@ -1,0 +1,54 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+In a survey conducted at a local high school, preferences for a new school color were measured: 58% of students liked the color blue, 45% preferred green, and 22% liked both colors. If we randomly pick a student from the school, what's the probability that they would like neither blue nor green?
+
+[The Start of Reference Answer]
+To find the probability that a student likes neither blue nor green, we can use the formula for the probability of the union of two events:
+
+P(A ∪ B) = P(A) + P(B) - P(A ∩ B)
+
+In this case, A represents the event of liking blue, B represents the event of liking green, and A ∩ B represents the event of liking both colors.
+
+P(A) = 58% (probability of liking blue)
+P(B) = 45% (probability of liking green)
+P(A ∩ B) = 22% (probability of liking both colors)
+
+Now, we can plug these values into the formula:
+
+P(A ∪ B) = 58% + 45% - 22% = 81%
+
+This gives us the probability that a student likes either blue or green. To find the probability that a student likes neither color, we can subtract this value from 100%:
+
+P(neither blue nor green) = 100% - 81% = 19%
+
+So, the probability that a randomly picked student would like neither blue nor green is 19%.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+To find the probability that a student likes neither blue nor green, we can use the principle of inclusion-exclusion.
+
+Let:
+- \( P(B) \) be the probability that a student likes blue, which is 0.58.
+- \( P(G) \) be the probability that a student likes green, which is 0.45.
+- \( P(B \cap G) \) be the probability that a student likes both blue and green, which is 0.22.
+
+The probability that a student likes either blue or green is given by:
+\[ P(B \cup G) = P(B) + P(G) - P(B \cap G) \]
+
+Substituting the given values:
+\[ P(B \cup G) = 0.58 + 0.45 - 0.22 \]
+\[ P(B \cup G) = 0.81 \]
+
+The probability that a student likes neither blue nor green is the complement of the probability that they like either blue or green:
+\[ P(\text{Neither}) = 1 - P(B \cup G) \]
+\[ P(\text{Neither}) = 1 - 0.81 \]
+\[ P(\text{Neither}) = 0.19 \]
+
+Therefore, the probability that a randomly picked student likes neither blue nor green is 0.19 or 19%.
+[The End of Assistant's Answer]

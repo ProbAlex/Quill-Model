@@ -1,0 +1,3 @@
+Explanation: The question asks for the total software development investment over two years: $8000 in year one and half of that in year two. The response computes the second year as $4,000 and the total as $8,000 + $4,000 = $12,000. This matches the reference answer exactly, and the working is shown clearly in two short steps. The response is correct, concise and easy to follow. It adds nothing beyond the reference, such as a note on units or an explicit statement that the figure is in dollars, which is why it does not get a top score. The question is simple, so a correct and clear answer is what it needs.
+
+Rating: [[9]]

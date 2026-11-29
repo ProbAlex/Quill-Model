@@ -1,0 +1,153 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Caribou Season at the Lodge
+Genre: Surreal Horror
+
+JT knew something wasn't right from the moment they'd pulled up to the lodge. It looked exactly as it had every autumn of his life—the cedar shingles silvered with age, the porch sagging gently under weight of winters past—but the air felt thicker, somehow, as if the woods had leaned in closer, waiting. He thought maybe he was just tired. Maybe it was nothing more than the long drive north, cramped in the back of the truck beside his older brother Mike -- and a stack of rifles wrapped in oily canvas. Still, the feeling lingered.
+
+The first caribou they found that season hadn't bolted. It had just watched, ears flicking lazily, waiting for the shot. JT had felt a crawling in his gut watching it die, noticing how it fell with a quiet dignity—as though it had wanted nothing more. Nobody else seemed to find it odd, or at least they didn't say so. JT kept his mouth shut. Always safer that way.
+
+Then there was the moment in the clearing. JT had fallen behind, fumbling with bootlaces stiff from the cold, and by the time he'd caught up with his father and brother, they'd already stopped. JT slowed instinctively, ducking behind a tangle of brush, staring out into the open space where a massive buck stood utterly still, chest rising and falling in slow, deep breaths. The animal looked…wrong, somehow. Maybe it was the eyes—dark and flat, calm in a way that made JT's neck prickle. Or maybe it was something deeper, something in the way the buck stood close enough for his father to reach out and touch it.
+
+JT watched as his father raised a trembling hand toward the animal's muzzle. His father's face had a strange expression, eyes too bright, lips parted slightly, like he was on the verge of whispering something—a secret, maybe. The rifle hung uselessly at his side, forgotten. Mike had the same dazed look in his eyes.  JT's breath stopped short, his mind suddenly shouting at him to look away, turn around, just run—but he couldn't move.
+
+And then, as suddenly as it had begun, it was over. The buck shivered, startled by something unseen, and disappeared into the brush without so much as a sound. The two of them looked around, confused, seemingly surprised to find themselves where they stood. JT stayed hidden, breathing shallowly, fear mingling with a confused sense of shame. His father had failed to take the shot. To even think about mentioning what he'd seen would have felt like betrayal—or something worse.
+
+JT waited until the others moved on before stepping out from cover. He stared into the empty clearing for a long, uneasy moment, wondering if anything had really happened at all, or if he was losing his grip. Maybe the woods were finally getting into his head.
+
+Writing Instructions:
+Continue with the next chapter of the story, maintaining a style reminiscent of Stephen King—grounded realism blended seamlessly with unsettling surrealism. The atmosphere should convey subtle dread, isolation, and psychological ambiguity. JT's perspective is crucial, yet he is an unreliable narrator, caught in uncertainty about what he's perceiving. Their father grows strangely silent about the incident in the clearing, sidestepping any questions. Establish an undertone of creeping dread, establishing the isolation of JT's perspective, which he largely keeps to himself. Incorporate some dialogue. Build tension towards a payoff. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The days that followed JT's encounter in the clearing blurred together, a monotonous cycle of snow-laden trails, frigid mornings, and the eerie silence of a wood that felt just a little too still. JT's mind raced with questions. Had he imagined it? Was he losing his grip? Or was something more real—more sinister—lurking just out of sight?
+
+"You okay, kid?" Mike asked one evening, rubbing his hands together for warmth. He didn't look at JT directly, his eyes scanning the horizon as if searching for something beyond the ridgeline.
+
+"Yeah," JT lied, keeping his voice low. "Just tired."
+
+"Tired?" Mike scoffed, shaking his head. "You're gonna be fine. You just need to focus, man. Focus."
+
+JT nodded, though he felt a knot tightening in his chest. His brother had always been the one to keep things grounded—the one who laughed at the right moments, joked about the cold, and kept the peace. But lately, even he seemed off, his smile a little too tight, his gaze fixed on something JT couldn't quite see.
+
+That night, JT lay awake, staring at the ceiling until the faint glow of moonlight bled through the lodge's windows. He thought about the buck in the clearing, the way it had looked at him—not with fear or defiance, but with a calm, almost knowing gaze. Had it seen something too? Had it known something about the world beyond the woods?
+
+He thought about his father, too. The way he'd touched the buck, his face lit up with something JT had never seen before—a hunger, maybe, or a desperation. Was it just the thrill of the hunt, or was it something darker?
+
+"JT?" Mike's voice startled him awake. He turned to see his brother standing over him, a faint smile on his face. "You okay? You look like you're having a nightmare."
+
+JT blinked, trying to focus. "No," he whispered, his voice barely above a rasp. "Just... tired."
+
+"You're gonna be fine," Mike repeated, his tone a little too sure. "You're gonna be okay, man. You just need to focus."
+
+JT stared at his brother, trying to decipher the meaning behind his words. Had Mike seen something too? Had he, like JT, had a moment of clarity—a glimpse into something beyond the ordinary?
+
+The next morning, they set out on a long trek deep into the woods. The snow was deeper than it had been the day before, the silence more oppressive, as if the woods had closed in around them, sealing them in. JT kept his eyes fixed on the ground, trying to ignore the way the trees seemed to lean closer, their branches clawing at the sky.
+
+"This is getting a little spooky," Mike said, his voice hushed. He stopped walking, turning to face JT. "You okay, man? You look like you're about to pass out."
+
+"Yeah," JT lied again, his heart racing. "I'm fine."
+
+"You sure?" Mike asked, his tone a little too eager. "You sure you're okay?"
+
+JT shook his head, the movement a little too jerky. "No," he whispered, his voice barely above a rasp. "I'm not okay."
+
+Mike stared at him, his eyes wide. "What do you mean?" he asked, his voice barely above a whisper.
+
+"I don't know," JT whispered, his voice barely above a rasp. "I don't know."
+
+Mike stared at him, his eyes wide. "What do you mean?" he asked, his voice barely above a whisper.
+
+"I don't know," JT whispered, his voice barely above a rasp. "I don't know."
+
+The silence stretched on, heavy and suffocating. JT felt a chill run through him, a cold that seemed to come from inside himself. He thought about the buck in the clearing, the way it had looked at him—not with fear or defiance, but with a calm, almost knowing gaze. Had it seen something too? Had it known something about the world beyond the woods?
+
+"You okay, man?" Mike asked, his voice barely above a whisper.
+
+JT shook his head, the movement a little too jerky. "No," he whispered, his voice barely above a rasp. "I'm not okay."
+
+Mike stared at him, his eyes wide. "What do you mean?" he asked, his voice barely above a whisper.
+
+"I don't know," JT whispered, his voice barely above a rasp. "I don't know."
+
+The silence stretched on, heavy and suffocating. JT felt a chill run through him, a cold that seemed to come from inside himself. He thought about the buck in the clearing, the way it had looked at him—not with fear or defiance, but with a calm, almost knowing gaze. Had it seen something too? Had it known something about the world beyond the woods?
+
+"You okay, man?" Mike asked, his voice barely above a whisper.
+
+JT shook his head, the movement a little too jerky. "No," he whispered, his voice barely above a rasp. "I'm not okay."
+
+Mike stared at him, his eyes wide. "What do you mean?" he asked, his voice barely above a whisper.
+
+"I don't know," JT whispered, his voice barely above a rasp. "I don't know."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

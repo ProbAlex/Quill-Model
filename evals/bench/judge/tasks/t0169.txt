@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Provide insights into the correlation between economic indicators such as GDP, inflation, and unemployment rates. Explain how fiscal and monetary policies affect those indicators.
+
+[The Start of Assistant's Answer]
+Economic indicators like GDP, inflation, and unemployment are deeply interconnected, often moving in cycles that reflect the overall health of a nation's economy. GDP, which measures the total value of goods and services produced, tends to rise when unemployment falls and economic activity is high. Conversely, when GDP contracts, unemployment typically rises as businesses reduce output and lay off workers. Inflation, the rate at which prices for goods and services rise, often increases when the economy is overheating and demand outpaces supply, though it can also be driven by external factors like energy costs.
+
+Fiscal policy—government spending and taxation—directly influences these indicators. By increasing government spending or cutting taxes, a government can stimulate demand, which boosts GDP and lowers unemployment. However, if this stimulus is too aggressive, it can lead to higher inflation as demand outstrips available supply. Monetary policy, managed by central banks, affects these indicators by adjusting interest rates and the money supply. Lowering interest rates makes borrowing cheaper, encouraging investment and consumption, which can drive GDP growth and reduce unemployment. Conversely, raising interest rates cools the economy to combat inflation, though this may lead to higher unemployment as borrowing becomes more expensive and spending slows.
+
+These policies are often used in tandem to manage the trade-offs between growth, price stability, and employment. While fiscal policy focuses on the government's budget, monetary policy targets the cost of money, and together they shape the trajectory of the broader economy.
+[The End of Assistant's Answer]

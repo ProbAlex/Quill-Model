@@ -1,0 +1,7 @@
+[Explanation]
+
+The response gives five clearly ordered steps: site assessment, system design, component selection, installation planning, and maintenance and monitoring. The order is logical, and each step is a single sentence of accurate but generic guidance. It names flat-plate and evacuated tube collectors, and it mentions storage tanks, pumps, and controls.
+
+The answer is thin for the prompt. The question asked for the key components and considerations, and the response lists them only in passing. It leaves out residential-specific issues: freeze protection, the choice between direct and indirect (heat exchanger) systems, backup heating for cloudy periods, and sizing against the building's actual hot water demand. Step 2 says to size the system but gives no method. Step 5 is boilerplate. The answer is accurate and usable, but it reads like an outline rather than a design.
+
+Rating: [[6]]

@@ -1,0 +1,5 @@
+Explanation: The user asked the assistant to act as a math teacher and explain probability in easy terms, with step-by-step guidance, everyday examples, and suggested resources for further study. The response is accurate. It defines probability as a number between 0 and 1, states the favorable-over-total formula, and works through the coin-flip example correctly. The tone is friendly and the explanation is simple enough for a beginner.
+
+It falls short of the request in depth and coverage. There is one worked example, the coin flip, and no step-by-step procedure for a second problem. The "everyday examples" requirement is met only by a passing sentence that probability appears in sports, finance, and science, with no concrete illustration. No online resources are suggested, though the user explicitly asked for them. The response also does not mention the idea of equally likely outcomes, which the formula depends on, or invite the user to try a practice problem. It reads as a short introduction rather than the teaching session the role implies.
+
+Rating: [[5]]

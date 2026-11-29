@@ -1,0 +1,273 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. Mention a particular hobby or passion that the two characters bond over, despite their different backgrounds. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The bell above the door chimed, and Rhys winced.
+
+"You're loud," he said, stepping into the cool, dusty air of the shop. His heels clicked against the wooden floorboards. "I'm sorry. I'm not used to small places."
+
+"They're not small," Mair read the room, not looking up from the stack of paperbacks she was straightening. "They're just quiet. You're the loud one."
+
+"I'm just... trying to breathe." He leaned against the counter, running a thumb along the edge of a spine. "There's a car outside that I don't want to see."
+
+"A car?"
+
+"A whole caravan of them." He grinned, but it didn't reach his eyes. "They're very persistent."
+
+Mair looked up, and for a moment the charm slipped—not because she was unmoved, but because she was too busy noticing how his smile changed when it didn't need to work.
+
+"You want a book?" she asked.
+
+"I'm not here for a book."
+
+"Then why are you in my shop?"
+
+"Because it's quiet," he said, and that was the first honest thing he'd said.
+
+She didn't answer, but she didn't move away either.
+
+"I'm Rhys," he said, nodding at the stack. "You're...?"
+
+"Mair." She slid a battered copy of a poetry collection across the counter. "You look like someone who reads too much and doesn't enjoy it."
+
+"I read to escape."
+
+"And now?"
+
+"Now I'm trying to remember why I came."
+
+She picked the book up, ran a finger along the cover. "This is good."
+
+"It's a bit heavy."
+
+"It's exactly what you need."
+
+He laughed, and it was real—brief, unguarded. "You're not like the others."
+
+"Who else?"
+
+"The ones who flatter me." He shrugged, a little too casually. "You're different."
+
+"I'm just a person who sells books."
+
+"You're... not like that."
+
+"What does that mean?"
+
+"It means you don't look at me like I'm a celebrity."
+
+She looked down at the book, and for a second the armor slipped. "I don't know what to do with that."
+
+"Do nothing." He leaned closer, and the space between them tightened. "You're not here to be liked."
+
+"I'm not here to be anything."
+
+"But you are."
+
+"I'm just..." She paused, then looked up. "I'm a little flustered, actually."
+
+He went still. "What?"
+
+"You're not like the other people who come in here." She tucked the book under her arm. "You don't seem to be performing."
+
+"I'm not performing."
+
+"You're smiling like you want to be liked."
+
+"I do."
+
+"And?"
+
+"And you're not."
+
+She laughed, soft and a little unsteady. "Maybe that's why I like it."
+
+He leaned closer still. "That's a dangerous thing to say."
+
+"It's not dangerous." She straightened the stack of books, but her hands weren't steady. "It's just honest."
+
+"You're not honest."
+
+"I'm not?"
+
+"You're careful." He smiled, and it was charming, but it wasn't a performance. "You're guarded."
+
+"I'm just..." She faltered, then caught herself. "I'm just trying to be normal."
+
+"You're not normal."
+
+"I'm a bookseller."
+
+"You're something else."
+
+She looked at him, and for a moment the distance between them dissolved. "What?"
+
+"I don't know." He shrugged, but his voice was quiet. "I don't know what I am either."
+
+She reached out, and for a moment she thought he might pull back. Instead, he didn't.
+
+"I like you," he said.
+
+"I like you too."
+
+"You don't say it."
+
+"I do."
+
+"Then say it."
+
+"I like you."
+
+He smiled, and the charm was gone—replaced by something raw and unguarded. "Good."
+
+"Good?"
+
+"Because it means you're not afraid."
+
+"I'm not afraid."
+
+"You are."
+
+"No," she said, and it was true. "I'm just..."
+
+"What?"
+
+"I'm just a little flustered."
+
+He laughed, soft and close. "I like that."
+
+She didn't answer, but she didn't move away either. The bell above the door chimed again, and for a moment they both went still.
+
+"That's them," he said, quietly.
+
+"I know."
+
+"You don't seem bothered."
+
+"I'm not."
+
+"You should be."
+
+"I'm not."
+
+He looked at her, and for the first time, the charm was gone. "Why?"
+
+"Because I like you."
+
+He smiled, and it was real—not a performance, but a confession. "I like you too."
+
+"You do?"
+
+"I do."
+
+She didn't answer, but she didn't move away either. The bell chimed again, and this time he didn't look at the door.
+
+"Stay," she said.
+
+"I can't."
+
+"Why not?"
+
+"Because I have to get out."
+
+"You don't have to."
+
+"I do."
+
+"You don't."
+
+He looked at her, and for a moment the charm was gone—replaced by something raw and unguarded. "I don't know what to do."
+
+"You don't have to do anything."
+
+"I do."
+
+"You don't."
+
+He reached for her, and she let him. The bell chimed again, and this time neither of them moved.
+
+"I like you," he said, again.
+
+"I like you too."
+
+"I know."
+
+"I do."
+
+"I know."
+
+She didn't say anything, but she didn't let go either. The bell chimed once more, and this time neither of them moved.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,27 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Photosynthesis is a vital process for life on Earth. Could you outline the two main stages of photosynthesis, including where they take place within the chloroplast, and the primary inputs and outputs for each stage?
+
+[The Start of Assistant's Answer]
+Photosynthesis is a vital process for life on Earth, and it occurs in two main stages: the light-dependent reactions and the Calvin cycle (light-independent reactions).
+
+1. Light-dependent reactions:
+   - Location: Thylakoid membranes within the chloroplast
+   - Inputs: Light energy, water (H2O), ADP, and NADP+
+   - Outputs: ATP, NADPH, and oxygen (O2)
+
+2. Calvin cycle (light-independent reactions):
+   - Location: Stroma of the chloroplast
+   - Inputs: Carbon dioxide (CO2), ATP, and NADPH
+   - Outputs: Glucose (C6H12O6), ADP, and NADP+
+
+In the light-dependent reactions, light energy is captured by chlorophyll and other pigments in the thylakoid membranes. This energy is used to split water molecules, releasing oxygen as a byproduct. The energy is also used to convert ADP and NADP+ into ATP and NADPH, respectively.
+
+In the Calvin cycle, the ATP and NADPH produced in the light-dependent reactions are used to convert carbon dioxide into glucose. This process occurs in the stroma of the chloroplast and does not directly require light energy. The Calvin cycle is responsible for the production of the sugars that plants use for energy and growth.
+[The End of Assistant's Answer]

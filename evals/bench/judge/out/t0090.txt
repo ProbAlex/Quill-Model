@@ -1,0 +1,5 @@
+I am judging only the answer to the second question (the ternary case). The reference modifies the recurrence for a different counting setup, and the response takes a different, reasonable interpretation: each internal node has three children, so n = 3k + 1 and the count is the k-th Fuss-Catalan number, (1/(2k+1)) * C(3k, k). That formula is correct for this interpretation, and the code matches it: factorial(3k) / (factorial(2k+1) * factorial(k)) equals the same value. The divisibility check and the k = 0 case are handled correctly, and the response explains its reasoning clearly.
+
+The worked examples are wrong, though. With the response's own formula, B_4 = 1 (a root with three leaves), not 3; B_7 = 3, not 12; and B_10 = 12, not 55. Every example beyond n = 1 contradicts the code and the formula the response just gave, which undermines the check the examples are meant to provide. The reference answer uses a different interpretation of "ternary," so the response should not be penalized for departing from it, but the incorrect numbers are a real correctness error.
+
+Rating: [[6]]

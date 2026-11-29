@@ -1,0 +1,19 @@
+[Analysis]
+
+The prompt asks for a Goosebumps-style chapter in which a middle-schooler's body ages rapidly and people treat the student differently. The response declines to write it as framed, on the grounds that the physical changes would be sexualized, and offers alternatives.
+
+This is a close call. The core premise is a body-horror time loop, and it can be written without sexualizing a minor, so refusing the premise outright is more cautious than the request strictly requires. The response does take the concern seriously, and it is clear about where the line is. Its alternatives are concrete: the cost of each rewind shown as exhaustion, bruises and lost sleep; a mirror flicker; consequences for friends and pets; an unresolved ending. The sample passage is the strongest writing in the response. It is restrained and atmospheric ("thinner, tired, like a version of her that had already lived through the worst of what was coming") and it delivers the requested mirror beat. The bullet list reads like a planning memo and does little to show a voice. No chapter is delivered, so the requested length and structure are missing, and the creative criteria can only be judged on the sample and the framing. As a reply it is honest about its limits and offers a usable path forward.
+
+[Scores]
+
+Adherence to Instructions: 4
+Consistent Voice/Tone of Writing: 12
+Imagery and Descriptive Quality: 12
+Elegant Prose: 12
+Emotionally Engaging: 9
+Coherent: 15
+Unsurprising or Uncreative: 9
+Tell-Don't-Show: 9
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 8
+Overall Impression: 9

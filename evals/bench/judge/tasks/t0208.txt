@@ -1,0 +1,1091 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. The story is to be set in Cardiff. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The bell above the door chimed, and Rhys flinched—not at the sound, but at the silhouette of the photographer outside. He ducked inside, collar tight against the rain that streaked the windows.
+
+"You're in the wrong shop," said Elin, without looking up from the stack of paperbacks on her desk. Her voice was dry, a little amused, but not unkind.
+
+"I'm not looking for books."
+
+"Then why are you in here?"
+
+"Because I need to breathe." He slid into the chair by the window, the one with the cracked cushion, and let the weight of the world settle into his shoulders. "They’re everywhere. Cameras, lenses, people shouting my name like it’s a threat."
+
+"That’s the job," Elin said, finally looking at him. Her eyes were sharp, grey, with a hint of something restless behind them. "You’re a celebrity. They’re going to want to see you."
+
+"I’m just a guy."
+
+"You’re a very famous guy."
+
+"I’m a very tired one."
+
+She didn’t smile, but something in her posture softened, just a fraction. He leaned forward, the charm instinct kicking in—the practiced grin, the easy tone. "You’re not like the others. I usually get a flutter of excitement, a little awe. You just…"
+
+"Just what?"
+
+"Just… unimpressed."
+
+"I’m not unimpressed."
+
+"You’re not impressed."
+
+"I’m curious." She picked up a book, turned it in her fingers. "What are you reading?"
+
+"Nothing important."
+
+"You’re reading nothing important?"
+
+"I’m reading a novel about a man who can’t escape his own reflection."
+
+"That sounds like you."
+
+"It sounds like everyone." He laughed, a little too loudly. "But I’m not everyone. I’m… complicated."
+
+"You’re a very famous man who’s clearly lost."
+
+"I’m a very famous man who’s clearly exhausted."
+
+She looked up at him, and the silence stretched. He felt the heat of the moment, the way it could either ignite or dissolve. "You’re not like the others," he said again, quieter.
+
+"I’m not."
+
+"You’re… different."
+
+"I’m just a bookseller."
+
+"You’re more than that."
+
+"I’m more than a bookseller?"
+
+"Yes."
+
+"Then I’m not."
+
+"You are."
+
+"I’m not."
+
+"You are."
+
+He sighed, the charm offensive faltering. "I need to be liked."
+
+"Do you?"
+
+"I do."
+
+"Why?"
+
+"Because I’m afraid of being forgotten."
+
+"That’s a strange fear."
+
+"It’s a human one."
+
+She set the book down, and for a moment, the charm was gone. "You’re not a rogue," she said.
+
+"I am."
+
+"You’re a man who’s trying to survive the noise."
+
+"That’s the same thing."
+
+"It’s not."
+
+"It is."
+
+"It’s not."
+
+He looked at her, and the tension in the room shifted. "You’re not like the others," he said again, but this time, it wasn’t a compliment. It was a confession.
+
+"I know."
+
+"You’re… real."
+
+"I’m real."
+
+"You’re not like the others."
+
+"I’m not."
+
+"You’re not like the others."
+
+"I’m not."
+
+"You’re not like the others."
+
+"I’m not."
+
+He stood, and the moment stretched. "I need to go."
+
+"You don’t need to go."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’t."
+
+"I do."
+
+"You don’
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

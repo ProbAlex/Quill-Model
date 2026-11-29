@@ -1,0 +1,319 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. A pocket watch ticks loudly in Simeon's waistcoat pocket, marking each tense second. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The heavy oaken door creaked open, revealing a vast, dimly lit chamber. The scent of damp stone and rust clung to the air, mingling with the faint smell of oil from nearby machinery. Aya's eyes adjusted to the gloom, her lantern casting long, flickering shadows against the walls.
+
+"Simeon, keep a lookout," she whispered, her voice barely above a whisper. "We need to be cautious here."
+
+"Aye, my lady," Simeon replied, his voice steady despite the tension. "Katra, stay close."
+
+The trio cautiously stepped into the chamber, their footsteps echoing off the rough stone floor. The air was thick with the scent of decay and the faint, metallic tang of machinery. Aya's senses were heightened, every sound and movement magnified by the silence.
+
+"What do you see?" Aya whispered to Katra, her hand on the hilt of her knife.
+
+"Nothing unusual," Katra answered, her gaze darting around the room. "But the air feels… wrong."
+
+"Trust your instincts," Aya muttered, her fingers twitching slightly. "If anything feels off, we need to be prepared."
+
+Suddenly, a voice cut through the silence, echoing off the stone walls.
+
+"Ah, there you are, my dear."
+
+Aya spun around, her heart racing. Before her stood the guild leader, her face unmasked, her expression cold and unwavering. She was surrounded by a dozen heavily armed guards, their brass-plated armor glinting in the dim light.
+
+"You're alive," Aya gasped, the shock of seeing the guild leader so close to her face nearly knocking her to the floor.
+
+"And so am I, my dear. You were arrested in the early hours, but I had a little help." The guild leader's voice was calm, almost bored. "Now, I understand you were moonlighting with my guild, Aya. Is that correct?"
+
+Aya's mouth went dry. "I… I was…"
+
+"And you're a talented mage, are you not?" The guild leader's eyes narrowed, a predatory gleam in them. "I can feel the arcane energy around you."
+
+Aya's hands trembled. "I… I inherited a gift from my mother. It's… it's not…"
+
+"Oh, it's not what it seems, is it?" The guild leader's smile was cold and cruel. "Your mother was hanged for practicing immateria magick. A crime punishable by death. And now, you've followed in her footsteps?"
+
+Aya's knees buckled. "I… I didn't know…"
+
+"Of course you didn't, my dear." The guild leader stepped closer, her voice soft and menacing. "But now you do. And now, so does everyone else."
+
+Aya's mind raced, searching for an escape. "I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage now. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to use you to my advantage."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"I know, my dear." The guild leader's voice was gentle, almost soothing. "But it doesn't matter now. You're a hostage. And I intend to make the most of it."
+
+Aya's hands trembled. "But I… I can't just…"
+
+"Of course you can't, my dear." The guild leader's smile widened. "You're a hostage. And I intend to make the most of it."
+
+Aya's heart sank. "But I… I'm not like her. I didn't know…"
+
+"
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,9 @@
+Comparison with the reference answer (second question):
+
+The reference says the third-year investment is half of the second year's $4,000, which is $2,000. Assistant A gives the same reasoning and the same answer of $2,000. It correctly ties the calculation to the second year's figure, as the user's wording asks.
+
+The first answer in the conversation is also correct ($12,000 total), so there are no errors to correct.
+
+The response is brief and accurate. It fully answers the question without padding.
+
+Rating: [[10]]

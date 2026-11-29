@@ -1,0 +1,261 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Cozy sci-fi
+The Last Outpost
+Nettle (or Nets to her friends) bartends at The Last Outpost -- a lazy hub for miners and merchants in an asteroid belt on the Andromeda outer rim. Escaping from her past life, Nets found a home here at the Outpost. They have, thus far, tolerated Net's flaws which she tries to keep in equilibrium with her assortment of talents. Her evenings involve chatting with patrons, negotiating the drama, intrigue, problems & love lives of the diverse crowd that filter through the Outpost. Tonight is no different, at least, until a frazzled looking stranger, tentacled dreads askew, quietly plops down at the bar: "Vega whisky, neat. Better make that a double." Write a chapter in this story. Establish conflict for narrative interest. Don't resolve the conflict within this chapter. Aim for about 60% dialogue. First person, present tense. The station's artificial gravity fluctuates slightly, causing liquids in glasses to wobble. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I can help with that. Here’s a chapter that keeps Nets grounded, introduces tension, and leaves the central conflict unresolved.
+
+---
+
+The gravity in The Last Outpost does that thing again—not enough to make the drinks fall over, just enough to make the whisky shiver in the glass. I watch the amber line wobble, then settle. It always does. That’s the part I like about the bar. Even when everything feels off, the world keeps pretending it can hold still.
+
+Tonight, the stranger doesn’t pretend.
+
+They come in quiet, shoulders tight, and settle onto the stool at the end of the bar like they’re afraid the floor might move. Their jacket is rumpled, boots scuffed, and their tentacled dreads are hanging wrong—one side heavier than the other, as if they’ve been trying to hold themselves together since the last station.
+
+“Vega whisky,” they say. “Neat.”
+
+I reach for the bottle.
+
+“Better make that a double.”
+
+I set the whisky down. “You look like someone who hasn’t slept in a while.”
+
+“I haven’t.”
+
+“And the dreads look like someone who hasn’t slept in a while, too.”
+
+They give me a small, tired smile. Not a real one, exactly. More like the ghost of a joke.
+
+“You’re good at reading people,” they say.
+
+“I’m good at reading thirst.”
+
+“And people?”
+
+“People are just thirsty in different ways.”
+
+They nod, almost reluctant, as if they’ve decided I’m safe enough to answer.
+
+“I’m trying to leave,” they say.
+
+“The Outpost?”
+
+“The belt.”
+
+I pour the double. The liquid wobbles, then catches itself. I slide the glass across the bar.
+
+“Then you’re in the right place,” I say. “Everyone here is either leaving or trying to.”
+
+“That sounds less like a place and more like a mood.”
+
+“It’s a mood with good drinks.”
+
+The stranger laughs once, low and rough. “That’s the first honest thing anyone’s said to me in days.”
+
+“Do you want to tell me why you’re leaving?”
+
+They hesitate. The whisky ripples.
+
+“Because I made a mistake,” they say. “And I don’t want to be the person who has to explain it.”
+
+“That’s a big mistake to carry alone.”
+
+“It’s a big mistake to carry at all.”
+
+I lean against the bar. The room is warm, crowded, and a little loud—merchants arguing over cargo, miners laughing over old stories, someone arguing about a shipment that never arrived. But the stranger doesn’t look like they want to be part of it. They look like they want to disappear into the night.
+
+“What did you do?” I ask.
+
+“I’m not sure I can say it yet.”
+
+“Then maybe you don’t need to.”
+
+“I need to.”
+
+“Then maybe you need someone to hear it without judging it.”
+
+“That sounds dangerous,” they say.
+
+“It sounds useful.”
+
+They stare at me for a moment. “You don’t judge?”
+
+“I try not to.”
+
+“You look like someone who judges constantly.”
+
+“I’m a bartender. I’m trained to listen.”
+
+“That’s not the same thing.”
+
+“It’s close enough.”
+
+The stranger takes a sip. Their hand is shaking slightly. I don’t ask what’s wrong. That’s one of the few rules I keep.
+
+“I’m leaving tonight,” they say.
+
+“Are you?”
+
+“I have to be.”
+
+“Where to?”
+
+“Somewhere quieter.”
+
+“There isn’t really somewhere quieter.”
+
+“There is for me.”
+
+I wait. The gravity shifts again, and the whisky wobbles. The stranger watches it, then looks up.
+
+“Why are you helping me?” they ask.
+
+“Because you look like you need someone to be honest with.”
+
+“That’s a lot to ask.”
+
+“It’s not a lot to ask,” I say. “It’s a lot to give.”
+
+They don’t answer right away. The room keeps humming around us—voices, laughter, the low hum of the station’s systems. But for a moment, the noise feels far away.
+
+“I’m not sure I deserve it,” they say.
+
+“I know.”
+
+“I don’t deserve it.”
+
+“I know that too.”
+
+They lean back on the stool. The whisky wobbles again.
+
+“What’s your name?” they ask.
+
+“Nettle.”
+
+“Nets.”
+
+“Nets.”
+
+“That’s a good name for a bartender.”
+
+“It’s a good name for someone who listens.”
+
+“Do you listen?”
+
+“I try.”
+
+“That sounds like a confession.”
+
+“It is.”
+
+They smile again, small and tired. “I’m going to leave soon.”
+
+“Do you want to talk before you go?”
+
+“I want to leave.”
+
+“I know.”
+
+“But I don’t want to go alone.”
+
+I pick up my own glass. The liquid wobbles, then settles.
+
+“Then I guess you’re not alone,” I say.
+
+They look at me for a long moment.
+
+“What if I’m not sure I can make it?”
+
+“Then we’ll figure it out together.”
+
+“Together?”
+
+“Yes.”
+
+The stranger turns their glass slowly, watching the whisky ripple.
+
+“That’s a lot of trust to put in someone who doesn’t know me.”
+
+“I know enough,” I say. “Enough to listen.”
+
+“Enough to believe?”
+
+“Enough to stay.”
+
+The stranger doesn’t answer. The gravity shifts again. The whisky wobbles. The room hums. And for the first time in days, the stranger looks like they might actually rest.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

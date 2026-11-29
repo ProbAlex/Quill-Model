@@ -1,0 +1,7 @@
+Comparison with the reference answer:
+
+The reference answer is wrong. It plugs the points into the shoelace formula, gets 0 because of an arithmetic slip (the term 0(1 - 3) is 0, but the middle term (-1)(3 - 0) = -3 and the last term 3(0 - 1) = -3 sum to -6, not 0), and then concludes the points are collinear. They are not. The vectors from (0, 0) are (-1, 1) and (3, 3), with cross product (-1)(3) - (1)(3) = -6, so the area is (1/2)|-6| = 3. The slopes from the origin are -1 and 1, which differ, so the points are not collinear.
+
+The assistant's answer computes the same formula correctly, gets 3, and states it clearly. Its work is short and each step is checkable. It does not flag the reference's error, but its final answer is the correct one.
+
+Rating: [[9]]

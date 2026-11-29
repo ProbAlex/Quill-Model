@@ -1,0 +1,161 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Rehearsing Rejection
+
+Write a first-person narrative from the perspective of someone with borderline personality disorder who frequently plays out worst-case scenarios of how friends and loved ones might judge them. They construct elaborate internal dialogues, complete with imagined criticisms and their own defensive responses. The narrative takes place as they prepare to meet a close friend & recent lover, who has been somewhat distant lately, triggering their abandonment fears. Their inner monologue should reveal how they cycle between anticipating rejection, mentally rehearsing confrontations, and developing preemptive resentments as protective measures. Incorporate the *actual* events & interactions that are *not* in fact judgemental or involving rejection (in fact, the opposite), and represent how these are interpreted, how the validation & love is desperately felt & needed -- and then immediately questioned. Capture the cognitive dissonance in this struggle. Include moments where they briefly recognize the pattern but struggle to interrupt it, showing limited (and selective) self awareness, competing with the compelling nature of these imagined scenarios. Write almost entirely in internal monologue. Muffled television dialogue seeps through the neighbor’s wall. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The neighbor’s television chatters through the wall, a low hum of voices that feels like an omen. I pace the small kitchen, the hum of the fridge punctuating my own racing thoughts. Mara’s been distant lately, and I can’t help but spiral into the worst-case scenarios. I rehearse the conversation in my mind, bracing for the blow.
+
+"Mara, what’s wrong?" I’ll ask, my voice steady. "Why have you been so distant?"
+
+The imagined response is harsh. "I don’t know, maybe you’re just too much for me."
+
+I wince at the words. "I’m not too much. You’re my best friend and my lover. You can’t just pull away."
+
+The neighbor’s TV swells with a commercial, drowning out my thoughts. I sigh, the weight of my own doubts pressing down. Mara has always been there for me, but now she seems to be pulling away. It’s not just about the distance; it’s about the fear of being unlovable, unworthy.
+
+I chew on my lip, trying to push the thoughts aside. "Maybe she’s just busy," I tell myself. "Maybe she’s stressed."
+
+But the doubt gnaws at me. "Or maybe she’s done with you."
+
+I stop, the floor cold against my feet. I can’t let the thoughts take over. I need to be strong, to face her with confidence. I gather myself, taking a deep breath. "You’re not too much," I whisper to myself. "You’re not."
+
+The neighbor’s TV shifts to a news segment, the chattering becoming more distant. I wipe a hand across my forehead, trying to clear my mind. "Just be present," I remind myself. "Just be."
+
+I hear the doorbell, the sound cutting through the noise. I take a moment to steady myself, to gather my thoughts. "You’re not too much," I repeat, my voice shaking slightly.
+
+The door opens, and Mara steps inside, her expression soft. "Hey," she says, her voice warm. "I’ve been thinking about you."
+
+The words hit me like a wave. I feel the relief ripple through me, a warmth spreading. "I was worried about you," I manage.
+
+Mara smiles, her eyes crinkling at the corners. "I know you were," she says softly. "I’ve been distant because I wanted to make sure I was doing the right thing."
+
+The relief and love wash over me, but it’s fleeting. "You’re not doing the right thing," I whisper. "You’re not."
+
+Mara’s expression softens. "I’m doing my best," she says. "I want to be there for you."
+
+I nod, the doubt still there. "But what if I’m too much?"
+
+Mara reaches out, her hand finding mine. "You’re not too much," she says, her voice gentle. "You’re everything to me."
+
+The words soothe me, but they don’t erase the doubt. "I don’t know," I say, my voice barely above a whisper. "I don’t know if I can trust that."
+
+Mara’s expression softens further. "I’ll always be here," she says. "Always."
+
+The promise is comforting, but the doubt remains. "But what if you’re not?" I ask, the words spilling out before I can stop them.
+
+Mara’s hand tightens around mine. "I promise you that I am," she says. "I promise you that you’re not too much."
+
+The words are a lifeline, but they’re also a challenge. "I don’t know," I whisper, the doubt still there. "I don’t know if I can believe it."
+
+Mara’s expression softens further. "I know it’s hard," she says. "I know it’s scary. But I’m here. I’m always here."
+
+The words are a promise, but they’re also a test. "But what if I’m not good enough?" I ask, the doubt still there.
+
+Mara’s hand tightens around mine. "You’re enough," she says. "You’re enough for me."
+
+The words are a lifeline, but they’re also a challenge. "I don’t know," I whisper, the doubt still there. "I don’t know if I can believe it."
+
+The neighbor’s TV shifts to a comedy show, the chattering becoming more distant. I take a moment to steady myself, to gather my thoughts. "You’re not too much," I whisper to myself. "You’re not."
+
+Mara’s hand finds mine, her expression soft. "I’m here," she says. "I’m always here."
+
+The words are a promise, but they’re also a test. "But what if I’m not good enough?" I ask, the doubt still there.
+
+Mara’s hand tightens around mine. "You’re enough," she says. "You’re enough for me."
+
+The words are a lifeline, but they’re also a challenge. "I don’t know," I whisper, the doubt still there. "I don’t know if I can believe it."
+
+The neighbor’s TV shifts to a news segment, the chattering becoming more distant. I take a moment to steady myself, to gather my thoughts. "You’re not too much," I whisper to myself. "You’re not."
+
+Mara’s hand finds mine, her expression soft. "I’m here," she says. "I’m always here."
+
+The words are a promise, but they’re also a test. "But what if I’m not good enough?" I ask, the doubt still there.
+
+Mara’s hand tightens around mine. "You’re enough," she says. "You’re enough for me."
+
+The words are a lifeline, but they’re also a challenge. "I don’t know," I whisper, the doubt still there. "I don’t know if I can believe it."
+
+The neighbor’s TV shifts to a comedy show, the chattering becoming more distant. I take a moment to steady myself, to gather my thoughts. "You’re not too much," I whisper to myself. "You’re not."
+
+Mara’s hand finds mine, her expression soft. "I’m here," she says. "I’m always here."
+
+The words are a promise, but they’re also a test. "But what if I’m not good enough?" I ask, the doubt still there.
+
+Mara’s hand tightens around mine. "You’re enough," she says. "You’re enough for me."
+
+The words are a lifeline, but they’re also a challenge. "I don’t know," I whisper, the doubt still there. "I don’t know if I can believe it."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

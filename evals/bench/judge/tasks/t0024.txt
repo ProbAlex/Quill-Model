@@ -1,0 +1,279 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Overthinking It
+
+Write a first-person narrative from the perspective of an intelligent 8th-grade girl with social anxiety who has developed a crush on a classmate. The narrative takes place during a group science project where they're paired together, as she cycles through rehearsed conversations while second-guessing each potential approach. Her inner thoughts should reveal the gap between her articulate internal voice and her difficulty expressing herself aloud, her fears of coming across as desperate or weird, and the exhausting process of monitoring her every word, expression, and movement for potential embarrassment. Write almost entirely in internal monologue. A lingering ammonia scent from a recent cleaning distracts her mid-thought. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The way he moved around the lab table—careful, deliberate, as if he were afraid of disturbing some invisible equilibrium—made my heart race. I adjusted my grip on the marker, suddenly aware that my knuckles were white. Okay, I thought, take a breath. You’re in a science lab, not a courtroom.
+
+I rehearsed what to say while I flipped the page of my notebook. “Hey, do you think we should start with the data or the hypothesis?” A perfectly neutral question, but I still felt my face flush. Why did I sound so nervous? It’s just a project. But then I remembered the way he’d laughed during lunch, head tilted, eyes crinkling at the corners, and my brain went completely blank.
+
+“Hey,” I said, my voice sounding higher than usual. He looked up, a faint smile playing on his lips. “Hey.” He nodded, eyes still on the page. “We’re going to need to organize our notes first.”
+
+I nodded, trying to keep my posture straight. I could feel the heat creeping up my neck. “Sure,” I said. “What do you think?”
+
+“I think we should focus on the variables.”
+
+“Right.” I flipped back to my notes, fingers hovering over the pen. I’d been rehearsing this moment for weeks, but now, it felt like my mind was completely empty. “Okay, so, variables. What do you think are the most important ones to consider?”
+
+He paused, studying his notes. “Well, we could look at the temperature, the pH levels, and the concentration of the solution.”
+
+“Exactly.” I nodded, trying to sound confident. “Let’s focus on those.”
+
+“Yeah, sounds good.”
+
+I exhaled slowly, relieved that we were on the same page. But as I looked up, I caught his eyes on mine. For a second, I thought he was going to say something, but then he just looked away, back to his notes. I felt my face flush again. What had I done? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird.
+
+“Do you think we should start with the temperature?” I asked, my voice sounding forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled again, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded again, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’d still come off as weird. I looked up at him, trying to catch his eyes, but he was already back to his notes.
+
+“Do you think we should start with the temperature?” I asked again, my voice sounding even more forced.
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to steady my racing heart. I could feel the tension in my shoulders, the knot in my stomach. It was exhausting, this constant monitoring of every word, every expression, every movement. I was so focused on not coming off as desperate or weird that I was forgetting the actual point of the project.
+
+“We should start with the temperature,” I said again, my voice still sounding forced. “What do you think?”
+
+“Yeah, that sounds good.” He nodded, still focused on his notes.
+
+I exhaled, trying to slow my heart rate. I could feel the heat creeping up my neck again. What had I done wrong? I’d been so careful, rehearsing every word, every movement, but somehow, I’
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

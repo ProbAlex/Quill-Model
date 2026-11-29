@@ -1,0 +1,26 @@
+[Analysis]
+The piece is a tense, well-built third-person present scene that uses the prompt's required elements: the rattling fences, Jolyne's two buns and butterfly tattoo, Stone Free, and the "Mickey" line. The setting is delivered in few words, and the sound refrain grounds the yard. The early exchange is sharp. Makima's soft lines and Jolyne's snapping replies set up the power game, and Jolyne's suspicion reads as believable. The main problems are repetition and staging. The fence refrain appears about five times. It works at first but becomes a crutch, and "The yard holds its breath" is a stock closer. Makima's manipulation is more stated than shown. She says she is only observing, then proposes a contract, then says Jolyne is loyal and that this is the problem. The battle of wits is mostly two characters announcing their positions ("I'm not here to hurt you", "You're not just a prisoner"). Several beats are telling: Jolyne "hates how much it unsettles her", "the mask slips", she "realizes too late". The escalation the prompt calls dangerous is not dramatized. No action comes close to a fight, and Stone Free is threatened but never used or tested. Makima's dialogue has a familiar "I know more than you" ring. The ending, "the game has already begun", is a familiar hook rather than an earned turn. The piece runs somewhat under 1000 words. Still, Jolyne is solidly characterized as loyal and proud, and the sentences move well.
+
+[Scores]
+Adherence to Instructions: 13
+Believable Character Actions: 11
+Nuanced Characters: 11
+Consistent Voice/Tone of Writing: 13
+Imagery and Descriptive Quality: 12
+Elegant Prose: 11
+Emotionally Engaging: 12
+Emotionally Complex: 11
+Coherent: 14
+Meandering: 6
+Weak Dialogue: 7
+Tell-Don't-Show: 8
+Unsurprising or Uncreative: 10
+Amateurish: 7
+Purple Prose: 4
+Overwrought: 5
+Incongruent Ending Positivity: 4
+Unearned Transformations: 6
+Well-earned Lightness or Darkness: 12
+Sentences Flow Naturally: 13
+Overall Reader Engagement: 12
+Overall Impression: 11

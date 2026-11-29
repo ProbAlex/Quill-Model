@@ -1,0 +1,297 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. The flickering gas lamps cast long, unsettling shadows across the stone floor. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The air grew thick and heavy as they descended into the underhold. The flickering gas lamps cast long, unsettling shadows across the stone floor, creating an atmosphere of dread and trepidation. Aya could feel the weight of the darkness pressing down on her as she and her companions made their way towards the heart of the guild’s power.
+
+“This is a trap,” Simeon whispered, his voice barely audible over the low rumble of the engines in the distance.
+
+“I can feel it,” Katra muttered, her eyes darting nervously around the dimly lit corridor.
+
+Aya took a deep breath and tried to steady herself. She had been here before, but this time felt different, more ominous. She reached for the door handle, her fingers trembling slightly.
+
+“Stay focused,” she muttered to herself. “We’re going to be okay.”
+
+She pulled the door open, and a chilling gasp escaped her lips.
+
+The underhold was a far cry from what they had expected. The air was thick with the scent of ozone, and the floor was covered in a layer of shimmering, iridescent dust.
+
+“Where are the engines?” Katra whispered.
+
+“They’re gone,” Simeon replied, his voice barely above a whisper.
+
+“What happened?” Aya asked, her voice tight with fear.
+
+“I don’t know,” Simeon muttered, his eyes darting nervously around the room.
+
+“Don’t worry,” Aya assured them, trying to sound calm. “We’ll figure it out.”
+
+She took a step forward, and the floor beneath her feet began to crumble, sending chunks of stone raining down around them.
+
+“What the hell?” Katra whispered, her hand flying to her chest.
+
+“Stay calm,” Aya muttered, trying to steady herself.
+
+She took a deep breath and reached out with her hand, and a shimmering, iridescent light erupted from her palm, illuminating the room around her.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What is happening?” Katra whispered, her voice barely above a whisper.
+
+“The entities are coming,” Aya replied, her voice steady despite the fear coursing through her.
+
+“What if they don’t listen?” Simeon asked, his voice tight with fear.
+
+“They always listen,” Aya replied, her voice steady despite the fear coursing through her. “They have to.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+“What are you doing?” Katra whispered, her voice barely above a whisper.
+
+“I’m calling upon the dark entities,” Aya replied, her voice steady despite the fear coursing through her. “They’re the only ones who can save us now.”
+
+She focused her energy, and a shimmering, iridescent light filled the room, casting long, unsettling shadows across the stone walls.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

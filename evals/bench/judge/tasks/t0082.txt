@@ -1,0 +1,75 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+A binary tree is full if all of its vertices have either zero or two children. Let B_n denote the number of full binary trees with n vertices. Implement a function to find B_n.
+
+[The Start of Reference Answer]
+To find B_n, we can use the following recursive formula:
+
+B_n = sum(B_i * B_(n-1-i)) for i = 0 to (n-2)/2, where n is even.
+
+Here's a Python function to implement this:
+
+```python
+def full_binary_trees(n):
+    if n % 2 == 0 or n < 1:
+        return 0
+    if n == 1:
+        return 1
+
+    B = [0] * (n + 1)
+    B[1] = 1
+
+    for i in range(3, n + 1, 2):
+        for j in range(0, i - 1, 2):
+            B[i] += B[j] * B[i - 1 - j]
+
+    return B[n]
+
+# Example usage:
+n = 5
+print(f"B_{n} =", full_binary_trees(n))
+```
+
+This function first checks if n is even or less than 1, in which case it returns 0 since there are no full binary trees with an even number of vertices or with a negative number of vertices. If n is 1, it returns 1 since there is only one full binary tree with a single vertex (the root). Then, it initializes an array B of size n+1 to store the number of full binary trees for each value of n. It iterates through the odd numbers from 3 to n, and for each i, it calculates B_i using the recursive formula mentioned above. Finally, it returns B_n.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+To find the number of full binary trees with $n$ vertices, we can use the fact that a full binary tree with $n$ vertices has $(n-1)/2$ internal nodes (since every internal node has exactly two children). The number of such trees is given by the Catalan numbers.
+
+Here is a Python implementation:
+
+```python
+def B_n(n):
+    if n % 2 == 0:
+        return 0  # Full binary trees must have an odd number of vertices
+    if n == 1:
+        return 1
+    
+    # Number of internal nodes
+    k = (n - 1) // 2
+    
+    # Calculate the Catalan number C_k
+    # C_k = (2k)! / ((k+1)! * k!)
+    from math import factorial
+    return factorial(2 * k) // (factorial(k + 1) * factorial(k))
+```
+
+**Explanation:**
+- A full binary tree with $n$ vertices must have an odd number of vertices ($n = 2k + 1$).
+- The number of such trees is the $k$-th Catalan number, where $k = (n-1)/2$.
+- The Catalan number $C_k$ is calculated as $\frac{(2k)!}{(k+1)!k!}$.
+
+**Example:**
+- For $n = 1$: $B_1 = 1$
+- For $n = 3$: $B_3 = 2$
+- For $n = 5$: $B_5 = 5$
+- For $n = 7$: $B_7 = 14$
+
+Note: For large $n$, factorial calculations can be slow or memory-intensive. For very large $n$, you might want to use dynamic programming or modular arithmetic to compute the result efficiently.
+[The End of Assistant's Answer]

@@ -1,0 +1,7 @@
+[Explanation]
+
+The outline is about 150 words, under the 200-word limit. It has an introduction, subheadings for design and display, performance and hardware, camera, battery and charging, software and user experience, value and pricing, and a conclusion. The sections cover the features, performance, and user experience the prompt asked for, and the bullets name concrete comparison points such as RAM and storage, low-light video, charging speed, and update policy. The placeholders [Model A] and [Model B] are used correctly.
+
+Weaknesses are modest. Some bullets are generic ("Ease of use and ergonomics"), and the outline says little about how the comparison will be judged, for example which benchmarks or what real-world tests would support each claim. Still, it is a usable, well-ordered outline that meets the length limit.
+
+Rating: [[8]]

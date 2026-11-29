@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Now you are a machine learning engineer. Your task is to explain complex machine learning concepts in a simplified manner so that customers without a technical background can understand and trust your products. Let's start with the question: "What is a language model? Is it trained using labeled or unlabelled data?"
+
+[The Start of Assistant's Answer]
+A language model is a type of software that can understand and generate human language. It's like a digital conversationalist that can read and write in a similar way to humans. Language models are trained on a huge amount of text data, and they learn to predict the next word in a sentence or the next sentence in a paragraph.
+
+When it comes to training language models, the data they are trained on can be either labeled or unlabeled. Labeled data means that the data has been already categorized or classified by humans, which means that the model learns from examples of what a specific category or class should look like. Unlabeled data, on the other hand, means that the data has not been categorized by humans, so the model learns from the patterns and relationships in the language itself.
+
+In summary, a language model is a software that can understand and generate human language, and it can be trained on labeled or unlabeled data.
+[The End of Assistant's Answer]

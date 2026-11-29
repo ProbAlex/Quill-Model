@@ -1,0 +1,5 @@
+Explanation
+
+The assistant rewrites |x + 5| < 10 as -10 < x + 5 < 10 and subtracts 5 to get -15 < x < 5. This matches the reference. It lists the integers from -14 to 4 and counts 4 - (-14) + 1 = 19, which is correct. The reference reaches the same answer by a slightly longer route (two separate inequalities) and also gets 19. The assistant's response is shorter and clear, and the final answer is bolded. The only gap is that it does not state the boundary values -15 and 5 are excluded, though the strict inequality makes this implicit.
+
+Rating: [[9]]

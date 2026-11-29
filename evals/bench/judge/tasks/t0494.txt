@@ -1,0 +1,37 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Thomas is very healthy, but he has to go to the hospital every day. What could be the reasons?
+
+[The Start of Reference Answer]
+There could be several reasons for Thomas to visit the hospital daily despite being healthy. Some possible reasons include:
+
+1. Work: Thomas might be working at the hospital as a healthcare professional, administrative staff, or in another capacity.
+
+2. Caregiver: Thomas could be a caregiver for a family member or friend who requires daily medical attention or support.
+
+3. Volunteer: Thomas might be volunteering at the hospital to help patients, assist staff, or participate in community outreach programs.
+
+4. Medical research: Thomas could be participating in a clinical trial or medical research study that requires daily visits to the hospital.
+
+5. Therapy or rehabilitation: Thomas might be attending daily therapy or rehabilitation sessions for a previous injury or condition, even if he is currently in good health.
+
+6. Preventive care: Thomas could be receiving daily preventive care treatments, such as dialysis or intravenous medication, to maintain his health.
+
+7. Medical training: Thomas might be a medical student or resident who needs to attend daily classes, rounds, or training sessions at the hospital.
+
+Remember, these are just possible reasons, and the actual reason for Thomas's daily hospital visits could be different or a combination of these factors.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Thomas could be going to the hospital for several reasons despite his overall health. He might be undergoing routine check-ups or monitoring for a chronic condition that requires daily observation. He could also be receiving ongoing treatments, such as physical therapy, chemotherapy, or dialysis, which necessitate daily visits.
+
+Additionally, he might be managing a temporary illness or injury that requires daily assessment or medication adjustments. In some cases, he may be participating in clinical trials or undergoing specialized monitoring for a condition that is currently stable but still requires professional oversight.
+
+These reasons are speculative, as the specific cause depends on Thomas's individual medical history and the nature of his care.
+[The End of Assistant's Answer]

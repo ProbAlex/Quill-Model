@@ -1,0 +1,146 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Court of the Dreaming: Territorial Dream Dispute. Write a dark fantasy scene with comedic elements set in the Courts of Dream where a case is being heard to determine ownership of a contested dreamscape. Mora, the Slavic nightmare spirit who sits on sleepers' chests causing paralysis and terror, has recently invaded and subverted a carefully crafted recurring dream of a schoolboy, Max. The dream originally featured the boy lying in a field of wildflowers with his crush, always culminating in a muddled almost-kiss and a pleasant confusion of emotions.
+This dream was the meticulous work of "First Love" (a rosy-cheeked, slightly bashful entity who crafts formative romantic experiences). However, Mora has recently infiltrated the dreamscape, transforming the scene so that when the girl playfully mounts the boy, she morphs into a terrifying yet somehow still confusingly attractive vision who proceeds to sit on his chest and feed on his breath. Mora's defense largely consists of the practical argument that "a girl's gotta eat too, you know?"
+Write this scene as it unfolds in the courtroom of the Dreaming, with Dream's demeanour, typically impenetrable, betraying a sense of irritation at having to adjudicate such matters. The comedy should derive from the farcical situation, familiar elements of courtroom drama intersecting with the fantastical world of the Dreaming, and the droll portrayal of the characters and their interactions. The humor should be dark and understated throughout. Dream is tempted to some mischief in the resolution of the case. Use descriptives sparingly when setting scene. Write for readability & engagement.
+Mora emits faint cackles that echo uncomfortably through the vaulted ceilings. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The courtroom of the Dreaming was built from the leftover stitches of broken illusions, its vaulted ceilings dripping with velvet and shadow. Dream, seated beneath a canopy of moth-wings, sighed—not dramatically, but with the weary patience of someone who had heard this before and found the remedy worse than the disease.
+
+"Court," Dream said, voice like a cello string cut too quickly. "Mora, the nightmare spirit, stands accused of subverting the recurring dream of Max, a schoolboy. The original dream—"
+
+"A field of wildflowers," Mora interrupted, her voice a dry rasp. "A girl. An almost-kiss. A pleasant confusion."
+
+"Yes," Dream continued, "and now the dream has been transformed into a feeding frenzy. The girl, in this altered state, mounts the boy and feeds on his breath."
+
+"A girl's gotta eat too, you know?" Mora cackled, the sound echoing through the vaulted ceilings like a wet cough.
+
+"Mora," Dream said flatly. "This is not a hunger. This is a violation."
+
+"Violation?" Mora grinned, her eyes like black pools. "First Love—"
+
+"First Love," Dream said, turning to the rosy-cheeked entity seated at the witness table, "you are the creator of this dream. Explain."
+
+First Love, small and slightly bashful, clutched a petal to her chest. "It was meant to be a gentle thing," she whispered. "A boy and a girl in a field. A kiss that wasn't quite a kiss. A confusion of feelings that felt... right."
+
+"Right?" Mora laughed, the faint cackle rattling the rafters. "Right. And now? Now there's a terrifying vision who's somehow still attractive. And she's feeding on the boy's breath."
+
+"She's feeding on his fear," First Love said, her voice tight. "That's not a kiss. That's not a field. That's a nightmare."
+
+"A girl's gotta eat too, you know?" Mora repeated, and the faint cackle rolled through the chamber.
+
+Dream stared at the ceiling, where a moth wing fluttered in a draft that did not exist. The courtroom was silent except for the hum of unresolved emotions vibrating in the air.
+
+"The defense," Dream said.
+
+"The defense is simple," Mora said. "A girl's gotta eat too, you know? And if she's attractive while doing it, that's a bonus."
+
+"That is not a defense," Dream said. "That is a confession."
+
+First Love stood, petals falling from her hands. "I built this dream as a gift," she said. "A first love. A feeling of wonder. Mora took it and turned it into a horror."
+
+"Mora," Dream said, "you have been subverting recurring dreams across the Dreaming. You feed on the fear that makes dreams vivid. You are a predator, not a creator."
+
+"A predator?" Mora chuckled. "I'm a girl who needs to eat. And if I make a boy terrified, maybe that's a form of love?"
+
+"It is not love," Dream said.
+
+"It's something," Mora said.
+
+Dream leaned forward, the velvet of the canopy shifting with a breath that wasn't quite a breath. "The court will rule," Dream said. "Mora is to be expelled from the dream. First Love's original dream will be restored."
+
+"Restored?" Mora sneered. "Restored? You want to put a boy back in a field of wildflowers? You want to take away the confusion?"
+
+"The confusion was part of the dream," First Love said. "But not the terror."
+
+"The terror is the confusion," Mora said. "The terror is the attraction. The terror is the almost-kiss."
+
+Dream closed her eyes. The courtroom was silent. Outside, the Dreaming hummed with the unresolved feelings of millions.
+
+"The court will rule," Dream said, and her voice was flat, but there was something else beneath it—a flicker of mischief. "Mora is to be expelled. First Love's dream will be restored. But the boy will keep the confusion. The almost-kiss. The feeling of wanting to be more than he is."
+
+"The almost-kiss?" Mora said. "That's not a kiss. That's a wound."
+
+"It's a feeling," Dream said. "And feelings are not violations."
+
+Mora's faint cackle echoed through the vaulted ceilings, and Dream felt the absurdity of the whole thing—the farce of a courtroom adjudicating the nature of love, the dark humor of a nightmare spirit defending a feeding frenzy as a girl's right to eat.
+
+"Court," Dream said, opening her eyes. "The ruling stands."
+
+First Love exhaled, the petals settling on the floor. Mora stood, smiling, and the courtroom felt colder for it.
+
+"Court," Dream said, "adjourned."
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

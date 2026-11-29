@@ -1,0 +1,32 @@
+[Analysis]
+
+The piece has a clear atmosphere. The rain, the single bulb on a rusted pipe, the cracked monitor, and the hand-built centrifuge with its sputtering motor give the lab a lived-in, improvised feel, and the "jury-rigged" equipment the brief asked for is present. The empty biotech canisters are used as the brief requires, and the potato-as-project idea is a memorable hook.
+
+The science and the stakes are weak. The procedure is vague: DNA is "extracted," a reagent is added, the mixture "shimmers," and then an incubator displays "Success." Nothing about the process is specific enough to feel like real biohacking. The brief asked for a black market contract at the centre of the chapter, but the contract is only mentioned as "a group of desperate farmers had approached Splice with a proposition." Who the buyers are, what they are paying, and what happens if the deal fails are not explored. The physical toll of untested genetic medicine is described in general terms ("a heightened sense of smell, a temporary boost in strength") and is not tied to the character's body in a scene. The "unexpected upsides" the brief wanted are not dramatised.
+
+The prose leans on stock phrasing: "a testament to the power of their work," "a dark, uncertain place," "a beacon of hope," "the world around them seemed to warp and distort." The ending resolves too easily. The potato is "glowing faintly from within" and its scars are "gone," which reads as a miraculous fix with no cost and no explanation. The closing line is upbeat in a way the preceding paragraphs have not earned, given that the contract's terms and the settlement's needs were never examined. The piece is short of 1000 words.
+
+[Scores]
+
+Adherence to Instructions: 9
+Believable Character Actions: 8
+Nuanced Characters: 5
+Consistent Voice/Tone of Writing: 8
+Imagery and Descriptive Quality: 9
+Elegant Prose: 8
+Emotionally Engaging: 7
+Emotionally Complex: 5
+Coherent: 7
+Meandering: 9
+Weak Dialogue: 8
+Tell-Don't-Show: 8
+Unsurprising or Uncreative: 12
+Amateurish: 11
+Purple Prose: 7
+Overwrought: 6
+Incongruent Ending Positivity: 9
+Unearned Transformations: 9
+Well-earned Lightness or Darkness: 8
+Sentences Flow Naturally: 8
+Overall Reader Engagement: 7
+Overall Impression: 7

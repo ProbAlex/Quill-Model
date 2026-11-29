@@ -1,0 +1,571 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Gunpowder Rendezvous
+
+Spike Spiegel & Revy
+
+Write a story where Spike Spiegel (Cowboy Bebop) and Revy (Black Lagoon) meet in a seedy bar after both being hired for the same bounty. Their mutual attraction is complicated by their trust issues and competitive instincts. Include drinking, gunplay, and unresolved sexual tension that culminates in a motel room standoff.
+
+**Spike Spiegel (Cowboy Bebop)**
+Spike is a laid-back bounty hunter with a dark past as a syndicate enforcer. He practices Jeet Kune Do and is exceptionally skilled with firearms. He's chronically broke, constantly hungry, and addicted to cigarettes. Despite his carefree attitude, he's haunted by his past and the woman he left behind. He has a prosthetic eye from a past injury that affects his depth perception. He's fatalistic to the extreme, often saying he's already died once. He values freedom above all else and dislikes attachments, though he secretly cares deeply for his crew.
+Famous quote: "Whatever happens, happens."
+
+**Revy/Rebecca Lee (Black Lagoon)**
+Revy is a Chinese-American dual-wielding gunslinger with unparalleled shooting skills. She's foul-mouthed, chain-smoking, and has severe anger management issues stemming from childhood abuse. She's known as "Two Hands" for her ability to accurately fire two pistols simultaneously. She drinks heavily and solves most problems with violence. Despite her hardened exterior, she has moments of vulnerability, particularly around Rock. She has a dragon tattoo covering her right arm and typically wears extremely short shorts and a black crop top regardless of the situation.
+Famous quote: "I'm not a good person, not a bad person. I'm just here."
+
+Third person, present tense.
+
+A ring of rust on Spike’s lighter suggests it’s been dropped in water more than once. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The Neon Tiger Lounge doesn’t have a sign—just a flickering neon tiger in the window, its light bleeding into the alley like a warning. Spike leans against the brick, cigarette smoke curling around his prosthetic eye, and grins.
+
+"This place smells like cheap whiskey and regret."
+
+The bartender, a scowling drunk with a tattoo of a snake wrapped around his neck, doesn’t even look up. He just slides a shot of bourbon across the bar without asking.
+
+"Two," Spike says.
+
+"Two what?"
+
+"Shots."
+
+The bartender chuckles, shaking his head. "You’re just like the last guy."
+
+Spike shrugs, taking the shot. "I’m not like anyone."
+
+Across the bar, a woman in a black crop top and shorts slams her fist down, the glass rattling. "What the fuck, man?"
+
+Spike turns, and his eyes go wide.
+
+"Revy."
+
+She looks up, her eyes flashing with annoyance. "What?"
+
+"I didn’t say anything."
+
+She scoffs, taking a swig of her drink. "You’re gonna be a problem."
+
+"Probably."
+
+She laughs, a harsh, ugly sound. "Yeah, you probably are."
+
+Spike grins, sliding the shot across the bar. "You want one?"
+
+She shakes her head. "I’m good."
+
+"You’re not."
+
+She glares at him, her eyes narrowing. "Why are you even here?"
+
+"Same reason you are."
+
+She scoffs. "Yeah, you’re a bounty hunter, just like me."
+
+Spike shrugs. "Yeah."
+
+"And you’re after the same target?"
+
+"Yeah."
+
+She leans back, crossing her arms. "That’s fucked."
+
+"Yeah."
+
+She laughs, shaking her head. "I’m not a good person, not a bad person. I’m just here."
+
+Spike grins. "Yeah, you’re here."
+
+"And you’re here too."
+
+"Yeah."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am."
+
+She laughs, shaking her head. "You’re a fucking idiot."
+
+Spike grins, taking another shot. "Yeah, I am."
+
+She looks him in the eye, her gaze hard. "You’re gonna be a problem."
+
+Spike shrugs. "Probably."
+
+She smirks, taking a drag of her cigarette. "Yeah, probably."
+
+Spike grins, taking another shot. "Whatever happens, happens."
+
+She scoffs, shaking her head. "Whatever happens, happens? That’s some bullshit."
+
+"Yeah, it is."
+
+She leans back, crossing her arms. "You’re a fucking idiot."
+
+"Yeah, I am.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

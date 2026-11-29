@@ -1,0 +1,31 @@
+[Analysis]
+
+The piece is a short scene of roughly 450 words, well under the 1000 requested. It hits most of the brief's elements. The solar rig flickers in the lab. Mara works on a black market contract to splice food crops from rapidly degrading material. The jury-rigged equipment is named (a salvaged microscope with dented brass fittings, a modified centrifuge, a repurposed pipette). The physical toll appears (a tremor in her right hand, a headache that never leaves), and so does an upside (a surge of energy and clarity). The settlement's stakes are clear, and the imagery of the perimeter lights and the grey sky sets the place.
+
+The weaknesses are mostly of execution. The black market contract is only a vague label: nobody on the other side appears, and the terms, the buyer, and the risk are never shown. The stakes are announced ("a deal that could save the settlement or destroy it") rather than dramatized. The biology is hand-waved ("the strands began to interact", "the faint shimmer"). The piece tells the reader how Mara feels in nearly every paragraph ("Mara focused, her mind sharp, her body straining, but determined"). Its closing line ("The future was fragile, but so was she") is a stock formula. Nothing changes during the scene, so it reads as a setup for a larger story rather than a scene with its own arc, which is what the prompt asked for at this length.
+
+The prose is clean and mostly free of purple excess, but the images are conventional and the sentence patterns repeat (many paragraphs end on a short abstract statement). The piece is coherent and tonally steady. It has no dialogue, so the dialogue criterion is excluded.
+
+[Scores]
+
+Adherence to Instructions: 6
+Believable Character Actions: 9
+Nuanced Characters: 6
+Consistent Voice/Tone of Writing: 11
+Imagery and Descriptive Quality: 10
+Elegant Prose: 9
+Emotionally Engaging: 9
+Emotionally Complex: 7
+Coherent: 12
+Meandering: 7
+Tell-Don't-Show: 12
+Unsurprising or Uncreative: 14
+Amateurish: 11
+Purple Prose: 6
+Overwrought: 7
+Incongruent Ending Positivity: 4
+Unearned Transformations: 3
+Well-earned Lightness or Darkness: 9
+Sentences Flow Naturally: 12
+Overall Reader Engagement: 8
+Overall Impression: 8

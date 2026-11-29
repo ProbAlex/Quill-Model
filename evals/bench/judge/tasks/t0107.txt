@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Could you write a captivating short story beginning with the sentence: The old abandoned house at the end of the street held a secret that no one had ever discovered.
+
+[The Start of Assistant's Answer]
+The old abandoned house at the end of the street held a secret that no one had ever discovered. Maya stood at the threshold, her boots echoing against the dusty linoleum. Beyond the front door, the air felt thick with the scent of old cedar and forgotten history. She didn’t know what she was looking for, but the silence felt oppressive.
+
+As she moved deeper into the hallway, the light shifted. A faint, rhythmic hum filled the air, coming from a room she had never noticed before. Inside, the walls were covered in scratches—not from vandalism, but from a frantic, desperate urgency. On the shelf, she found a single, flickering candle, its smoke curling upward like a ghost.
+
+Maya realized the secret wasn't a treasure or a hidden room. It was the way the house held onto its past, a silent, stubborn weight that refused to let the world move on. She stood there, feeling the weight of everything that had been left behind, realizing that some secrets are more like a living memory than a physical object. She didn't find a prize; she simply found a space where the past was allowed to breathe.
+[The End of Assistant's Answer]

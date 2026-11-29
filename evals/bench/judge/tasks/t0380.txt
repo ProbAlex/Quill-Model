@@ -1,0 +1,185 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Blood Moon
+
+Alucard & Yennefer
+
+Write a story where Alucard (Hellsing) encounters Yennefer (The Witcher) in medieval Europe. Yennefer's magical abilities intrigue the vampire, while she's both repulsed and fascinated by his monstrous nature. Their power dynamic shifts constantly as they circle each other, neither willing to show weakness first.
+
+**Alucard (Hellsing)**
+Alucard is an ancient, immensely powerful vampire who works for the Hellsing Organization. He can regenerate from almost any wound and shape-shift at will. He's sadistic, arrogant, and takes pleasure in toying with his enemies before killing them. Despite being a monster, he despises weak vampires who can't accept their nature. He wears a distinctive red coat, wide-brimmed hat, and orange sunglasses. He uses massive handguns loaded with silver bullets. He seeks worthy opponents who can challenge him and potentially end his immortal existence.
+Famous quote: "The bird of Hermes is my name, eating my wings to make me tame."
+
+**Yennefer of Vengerberg (The Witcher)**
+Yennefer is a powerful sorceress who magically altered her appearance to hide her congenital hunchback. She's ambitious, stubborn, and manipulative when necessary. She has violet eyes and smells of lilac and gooseberries. Despite her cold exterior, she desperately wants to reverse her infertility caused by magical transformation. She's centuries old but appears young. She's politically savvy and refuses to be underestimated. She has a sarcastic sense of humor and little patience for fools. Though she rarely shows it, she's capable of deep love and loyalty.
+Famous quote: "I'm not sweet and I'm not a maiden in distress in need of saving."
+
+Third person, present tense.
+
+A broken cart wheel lies abandoned near the village gates, hinting at a hurried departure. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The cart wheel, broken and abandoned, lay near the village gates, a silent witness to the chaos that had unfolded just moments before. Dust still clung to the cobbled street, mingling with the faint scent of lilac and gooseberries. Yennefer, her violet eyes narrowed, stood at the edge of the ruined carriage, her cloak billowing in the breeze.
+
+"Another failed ambush," she muttered, her voice barely audible over the wind. "Another waste of time."
+
+Alucard, his red coat flaring dramatically, emerged from the shadows, his massive frame towering over her. The vampire's eyes, cold and unblinking, swept over her, taking in every detail. "You're not from this village," he said, his voice a low growl.
+
+"No," Yennefer replied, her tone clipped and dismissive. "And you're not from Hellsing, or you wouldn't be here."
+
+Alucard smirked, a faint grin playing on his lips. "Curious. A sorceress with a hunchback? How did you manage that?"
+
+"Magic," Yennefer said, her gaze narrowing. "And you're a vampire. Quite the spectacle, isn't it?"
+
+"A spectacle," Alucard repeated, his eyes gleaming with amusement. "You're not afraid of me, then?"
+
+"Afraid?" Yennefer laughed, a harsh, bitter sound. "I'm not afraid of anything. I'm just... curious."
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard stepped forward, his massive hands clenching into fists. Yennefer didn't flinch, instead stepping back, her eyes never leaving his. "You're not going to attack, are you?"
+
+"Why wouldn't I?" Alucard replied, his voice low and menacing. "You're not from Hellsing, and you're not here to help."
+
+"I'm here to see what you're made of," Yennefer said, her voice steady. "And you're not going to scare me off."
+
+Alucard's eyes widened, a sudden spark of interest igniting within. "You're not afraid of me?"
+
+"No," Yennefer said, her voice steady. "But I'm not going to let you hurt me either."
+
+With a grin, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+Alucard's eyes narrowed, a calculating glint appearing. "Curiosity. Interesting. Let's see if you can handle the spectacle, then."
+
+With a low growl, Alucard lunged, his massive hands clenched into fists, ready to strike. Yennefer didn't flinch, instead stepping back, her eyes never leaving his.
+
+"You're not going to scare me off," she repeated, her voice steady.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

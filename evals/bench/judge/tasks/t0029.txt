@@ -1,0 +1,40 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+When a number is divided by 10, the remainder is 4. What is the remainder when twice the number is divided by 4?
+
+[The Start of Reference Answer]
+Let the number be x. We are given that x % 10 = 4. We need to find the remainder when 2x is divided by 4, i.e., (2x) % 4.
+
+Since x % 10 = 4, we can write x as x = 10n + 4 for some integer n.
+
+Now, let's find 2x:
+2x = 2(10n + 4) = 20n + 8
+
+Now, let's find the remainder when 2x is divided by 4:
+(20n + 8) % 4 = (20n % 4) + (8 % 4) = 0 + 0 = 0
+
+So, the remainder when twice the number is divided by 4 is 0.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+Let the number be $x$. We know that $x \equiv 4 \pmod{10}$.
+
+This means $x = 10k + 4$ for some integer $k$.
+
+Now, let's find $2x$:
+$2x = 2(10k + 4) = 20k + 8$
+
+Now, let's find the remainder when $2x$ is divided by 4:
+$2x = 20k + 8$
+$2x \equiv 20k + 8 \pmod{4}$
+$2x \equiv 0k + 0 \pmod{4}$ (since $20k$ is divisible by 4 and $8$ is divisible by 4)
+$2x \equiv 0 \pmod{4}$
+
+Therefore, the remainder when twice the number is divided by 4 is 0.
+[The End of Assistant's Answer]

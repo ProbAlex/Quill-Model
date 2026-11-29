@@ -1,0 +1,126 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+High Seas and Low Vices: British Naval Officer in the Opium Trade
+Character: Lieutenant James Merrick, a high-ranking officer in the British Royal Navy stationed in Canton, China in the 1830s. Once promising and decorated, now struggling with a severe opium addiction he hides from his superiors.
+Synopsis: Write a chapter following Lieutenant Merrick during a single day as he shirks his official naval duties in what has become a daily need to satiate the dragon. Told primarily in dialogue with the characters he interacts with. Focus on brief slices of his journey through the shadowy underworld of Canton: interactions with acquaintances, negotiations with local dealers, schemes and unsavoury jobs taken to fund his habit.
+Writing Task: Use rich sensory details to describe a day in the life of James Merrick. Write for a real sense of time & place while avoiding cliche. First person, past tense. The scent of rotting mangoes permeates the alleyways leading to his regular den. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The sun barely cleared the rooftops when I slipped through the alley, the air thick with the stench of rotting mangoes and the distant call of a rickshaw bell. Each breath felt like a weight, a reminder of the dragon that clawed at my lungs. I had bargained with it, promised myself, but today, it had clawed deeper than ever before.
+
+I ducked into a narrow passage, weaving past children playing with discarded bottles. The heat pressed against my skin, sapping my strength, but I pushed on, my steps heavy with purpose. The alley opened into a bustling market, where the clatter of bamboo carts and the chatter of vendors filled the air. I kept my head down, avoiding the curious stares of locals, though I knew the smell of opium would soon find me.
+
+"Lieutenant Merrick, what a surprise to see you here," a familiar voice called out. I turned to see a former colleague, now a merchant, leaning against a stall. "You look like you've seen better days, old friend."
+
+"A day is a day," I muttered, my eyes darting towards the shadows where I knew my supplier waited.
+
+"You're not like you used to be. No more parades or medals." He chuckled, a sound that echoed the hollowness in my chest. "But I suppose that's the price of success."
+
+"Success," I repeated, the word feeling like a hollow echo. "More like a slow descent into the depths."
+
+"You're not the first to fall, you know." He shrugged, his eyes dropping to the pouch at my waist. "But it's not all doom and gloom. The trade is as lucrative as ever, if you know where to look."
+
+"I know," I said, the weight of the pouch pulling at my shoulder. "But it's not enough."
+
+"Then perhaps you need to find a new supplier," he suggested, a smirk playing on his lips. "Or maybe a new habit."
+
+I laughed, a dry sound that didn't quite reach my throat. "A new habit?"
+
+"You're not the only one with a taste for the finer things." He winked, and I knew he meant more than just opium. "But I won't be the one to introduce you to the next temptress. That's a job for the local boys."
+
+I turned away, the scent of opium growing stronger as I approached the den. The air grew thicker, the shadows longer, and I felt the dragon rear its ugly head once more.
+
+The den was a dimly lit room, the air thick with the haze of opium smoke. I pushed through the doorway, the heat and scent overwhelming me. The supplier, a wiry man with beady eyes, was waiting behind a makeshift counter.
+
+"Lieutenant," he greeted me, a hint of amusement in his voice. "You look like you've been wrestling with a dragon."
+
+"Just a day," I muttered, my gaze darting to the shelves lined with vials and pouches.
+
+"A day," he repeated, his tone flat. "But I've seen better days." He reached into the pouch, his fingers moving with practiced ease. "How much?"
+
+"Enough to keep me going," I whispered, the words feeling hollow.
+
+"That's always the problem, isn't it?" He shrugged, handing me the vial. "It's never enough."
+
+I took the vial, the weight of it pulling at my hand. The dragon had me again, and I knew I would be back.
+
+As I left the den, the sun was beginning to set, casting long shadows across the streets. I walked past the market, the vendors calling out their wares, the air heavy with the scent of spices and incense. I thought of my former life, of the medals and glory that had once defined me. Now, I was nothing more than a man lost in the depths of Canton's shadows.
+
+I passed a group of sailors, their voices echoing off the buildings. They were talking about the next parade, the next medal, the next adventure. I wanted to join them, to be part of something larger than myself. But the dragon would not let me.
+
+As I reached the edge of the alley, I paused, taking in the sights and sounds of the city. The heat was beginning to fade, the shadows growing longer. I thought of my superiors, of the lies I had told them, of the life I had built to hide my addiction.
+
+I took a deep breath, the air heavy with the scent of opium. I knew I would be back, that the dragon would find me again. But for now, I walked on, the weight of the pouch pulling at my shoulder, the shadows of Canton stretching out before me.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

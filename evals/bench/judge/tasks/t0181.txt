@@ -1,0 +1,101 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Classic sci-fi: Offworlder (Author style: Le Guin)
+
+Write a chapter following a young diplomatic envoy sent to address tensions on a distant human colony where humanity has diverged into distinct subspecies through both natural adaptation and separation of lineages. Against protocol, the envoy slips away from official functions to walk the streets alone, encountering markets, ordinary citizens, and social structures that contradict the official briefings. Upon returning to their quarters, the envoy is reprimanded by Command, and is tasked with approaching the stationed Minister of Science (a political posting rather than scientific). A challenging conversation ensues, in which the envoy's wits and will are tested, by a seasoned political operator looking to test the mettle of the offworlder.
+
+Stone architecture features carved glyphs that reference old Earth myths. Length: 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The stone beneath your boots was older than the colony’s founding charter, carved with glyphs that did not depict the gods of the original Earth but echoed their forms—twisting rivers, silent orchards, a figure standing at the edge of a rift. You had been told these were decorative, a nostalgic gesture. Now, walking alone, you felt the carvings watching you.
+
+The market was not what the briefing decks suggested. The official line spoke of efficiency, of rationing, of the "necessary divergence" that had split humanity into distinct subspecies—some adapted to the harsh gravity, others to the low-light cycles, still others to a psychological isolation that the colony’s founders had failed to anticipate. But here, in the alleys, the subspecies were not neatly categorized. You saw a worker with pale, almost translucent skin negotiating with a stocky, muscular figure whose eyes caught the light differently. They were not enemies. They were neighbors, trading salt and stories.
+
+You slipped past the official functions, avoiding the curated tours, and found a stall where the vendor did not ask for currency but for a memory—a specific childhood image. The trade was strange, but it was real. The social structures you had been briefed on—hierarchies of adaptation and privilege—collapsed under the weight of these small, human interactions. The colony was not a machine; it was a living, breathing organism, messy and resistant to the clean lines of Command’s narrative.
+
+When you returned to your quarters, the reprimand was swift and cold. Command did not like deviation. You were ordered to report to the Minister of Science, a political posting rather than a scientific one. The Minister was a seasoned operator, a man who looked at you not as an envoy but as a puzzle.
+
+"You walk the streets alone?" he asked, his voice low and measured. "Against protocol."
+
+"The briefings were incomplete," you said.
+
+"Incomplete," he repeated, tasting the word. "Or simply wrong?"
+
+He tested your wits, asking about the glyphs, about the subspecies, about the tensions you had witnessed. You did not flinch. You spoke of the market, of the neighbors, of the way the colony refused to be a diagram. He studied you, waiting for the moment you would either confess your doubts or double down on the official line.
+
+"You are young," he said finally. "But you are not naive."
+
+The conversation was a duel, not of words but of will. You held your ground, refusing to let the official narrative swallow the reality you had seen. He seemed to respect that, or at least to find it interesting. As the chapter closes, you leave his office with a renewed sense of purpose, carrying the weight of the colony’s truth back to Command, even if the path forward remains uncertain.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,23 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Describe five key principles in evaluating an argument in analytical writing.
+
+[The Start of Assistant's Answer]
+Evaluating an argument in analytical writing involves looking beyond surface-level claims to assess the underlying logic and evidence. Here are five key principles to guide that process:
+
+First, assess the clarity of the claim. A strong argument begins with a specific, arguable thesis that is easy to understand. If the central point is vague or ambiguous, it becomes difficult to evaluate the supporting evidence or the logic used to reach a conclusion.
+
+Second, examine the evidence. Look at the quality, relevance, and sufficiency of the data or examples provided. Evidence should be credible and directly support the thesis; if the data is outdated, biased, or irrelevant, the argument loses its foundation.
+
+Third, evaluate the reasoning and logic. Check whether the steps taken to move from the evidence to the conclusion are sound. This involves identifying any logical fallacies, such as circular reasoning or hasty generalizations, and ensuring that the connections between ideas are valid.
+
+Fourth, consider the context and assumptions. Every argument is built on a set of underlying beliefs or values. Identifying these assumptions allows you to see how they might influence the perspective of the writer and whether they are reasonable or contestable.
+
+Finally, assess the counterarguments. A robust argument acknowledges opposing viewpoints and addresses them rather than ignoring them. Evaluating how an argument handles potential objections reveals the depth of its reasoning and its ability to withstand scrutiny.
+[The End of Assistant's Answer]

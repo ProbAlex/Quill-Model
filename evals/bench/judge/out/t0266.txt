@@ -1,0 +1,3 @@
+The answer matches the reference on both questions. For the first, it sets n = 10k + 4, derives 2n = 20k + 8, and factors that as 4(5k + 2), so the remainder mod 4 is 0. For the second, it reuses 2n = 20k + 8 and writes it as 5(4k + 1) + 3, so the remainder mod 5 is 3. I checked the algebra: 5(4k + 1) = 20k + 5, and adding 3 gives 20k + 8. The steps are clear and the notation is consistent. The answer is brief, which suits a two-part arithmetic question. It does not generalise the pattern or note that the mod-4 result holds for every n with remainder 4 mod 10, which would have been a small addition, but nothing is missing from what was asked.
+
+Rating: [[9]]

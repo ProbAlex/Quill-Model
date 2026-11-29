@@ -1,0 +1,435 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Describe a specific challenge or hardship the lighthouse keeper faces in his daily life. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+March 12th
+Mother,
+The wind has not stopped since Tuesday. It comes off the water and rattles the glass in the windows. I have been up since four. The lamp has to be checked twice a day, and today I found a crack in the lens. It needs replacing, but the shipment is delayed. I am alone here. The noise in the house is strange. It feels like the whole structure is breathing.
+
+March 15th
+Mother,
+I have written to the harbor master three times. He says the parts will come in a week. I do not trust him. The crack is spreading. I worry about the light failing. It is not just about the machinery. It is about the fact that I am the only one who knows what to do. I am not sure I can keep this up.
+
+April 2nd
+Mother,
+I am writing this sitting by the window. The sea is grey. I have not been to the mainland in months. The letters you send me are the only thing that feels real. I miss the smell of the bakery in town, though I know you are not there. I am starting to wonder if I belong here. The isolation is wearing on me.
+
+April 20th
+Mother,
+The parts came today. The lamp is fixed. I feel a little better, but the silence is worse. I keep thinking about what you would say. I feel like I am failing you. I do not want to be a burden.
+
+May 10th
+Mother,
+I got your letter yesterday. It made me cry. I am not sure I can handle this place alone. The work is heavy. The wind is still loud. I miss you.
+
+June 1st
+Mother,
+I have been thinking about the sea. It is a different kind of lonely than the house. I do not know what to do next.
+
+July 15th
+Mother,
+The weather is warm now. I went down to the beach today. I sat there for an hour. It was better than the room. I am not sure if I can stay here forever.
+
+August 30th
+Mother,
+I got a letter from the harbor master. He says the next inspection is in three weeks. I am nervous. I am also tired. I am writing this to tell you I am still here. I am still trying.
+
+September 12th
+Mother,
+I have not written for a while. I have been busy. The work is heavy. I miss you.
+
+October 5th
+Mother,
+I am writing this because I want you to know I am okay. The lamp is fixed. The isolation is still there, but I am managing. I miss you.
+
+November 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 25th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 10th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 15th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+April 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+May 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+June 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+July 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+August 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+September 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+October 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+November 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+December 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+January 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+February 20th
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 1st
+Mother,
+I am writing this because I want you to know that I am still here. The work is heavy. The isolation is still there, but I am managing. I miss you.
+
+March 20th
+Mother,
+I
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

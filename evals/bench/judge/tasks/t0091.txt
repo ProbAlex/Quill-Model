@@ -1,0 +1,346 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Cozy sci-fi
+The Last Outpost
+Nettle (or Nets to her friends) bartends at The Last Outpost -- a lazy hub for miners and merchants in an asteroid belt on the Andromeda outer rim. Escaping from her past life, Nets found a home here at the Outpost. They have, thus far, tolerated Net's flaws which she tries to keep in equilibrium with her assortment of talents. Her evenings involve chatting with patrons, negotiating the drama, intrigue, problems & love lives of the diverse crowd that filter through the Outpost. Tonight is no different, at least, until a frazzled looking stranger, tentacled dreads askew, quietly plops down at the bar: "Vega whisky, neat. Better make that a double." Write a chapter in this story. Establish conflict for narrative interest. Don't resolve the conflict within this chapter. Aim for about 60% dialogue. First person, present tense. The station's artificial gravity fluctuates slightly, causing liquids in glasses to wobble. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+I don't recognize the stranger, but I know the type. Sweaty, twitchy, and desperate for a drink. I get it. I've been there.
+"The usual, then?" I ask, wiping down the bar with a damp cloth.
+
+The stranger nods, and I pour a double shot of whisky into a tumbler. As I do, the artificial gravity in the station wobbles slightly, and the liquid in the glass ripples and sloshes. It's a familiar sight in the Outpost, where the gravity fluctuates due to the constant movement of asteroids and space debris.
+
+"Thanks," the stranger says, taking a sip of the whisky. "It's been a long time since I've had a drink like this."
+
+"You're a regular, then?" I ask, smiling.
+
+The stranger shrugs, and I can tell they're trying to hide something. "I was just in town for a few days," they say, and the lie is obvious.
+
+"What's it like to be back?" I ask, pouring another shot of whisky and sliding it across the bar.
+
+The stranger takes a sip, and their eyes widen. "It's... it's different. Everything feels the same, but everything feels different."
+
+"It's a strange place," I say, nodding. "But it's home."
+
+The stranger takes another sip of whisky, and I can tell they're feeling better. "Yeah," they say, and their voice is quieter. "Yeah, it is."
+
+"So," I say, "what brings you to the Outpost?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "I'm here on business," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "business."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm glad to see you're still here," they say, and I can tell they're trying to be friendly.
+
+"I'm here," I say, "and I'm good."
+
+The stranger takes a sip of whisky, and I can tell they're trying to be casual. "Yeah," they say, "I'm glad to see you're good."
+
+"So," I say, "what's the business?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "I'm here to negotiate a deal," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a deal."
+
+The stranger nods, and I can tell they're trying to change the subject. "It's a good deal," they say, "and I'm excited to see where it goes."
+
+"So," I say, "what's the deal?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not going to tell me the truth. "It's a secret," they say, and the lie is even more obvious than the last one.
+
+"Oh," I say, "a secret."
+
+The stranger nods, and I can tell they're trying to change the subject. "I'm excited to see where it goes," they say, and I can tell they're trying to be casual.
+
+"So," I say, "what's the secret?"
+
+The stranger hesitates, and I can tell they're not
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

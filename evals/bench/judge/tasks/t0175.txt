@@ -1,0 +1,344 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Sisyphus Gives Advice
+Write a comedic scene in the style of Terry Pratchett featuring Sisyphus, who has started an advice column while continuing his eternal boulder-pushing. Rather than being bitter about his punishment, Sisyphus has developed a comfortably zen emotional intelligence and wisdom from his centuries of repetitive labor. Not in the cliche ways you might expect -- he's actually very grounded, warm & connected with the everyday human plight. He dictates responses to "Crow," his feathered familiar who serves as both scribe and mail carrier.
+The piece should include Sisyphus thoughtfully answering several advice-seekers' letters about everyday problems (relationship troubles, work-life balance, dealing with difficult people, life purpose doubts) while periodically returning to his boulder-pushing duties. His advice should be surprisingly insightful and practical.
+The humor should emerge naturally from the messages he receives, from mundane to risque. Sisyphus should genuinely enjoy helping others, finding meaning in this new pursuit while maintaining his boulder routine. The humour should be *understated and not forced*. Contrary to expectation, almost none of his advice involves boulder rolling metaphors (though he does sneak *one* subtle in there), nor a treatise on stoicism. We are also going against the obvious fish-out-of-water trope; in fact, he's surprisingly a natural at this.  In all of this , it's important to *show, don't tell*.
+The format should be largely epistolary, with the occasional interjection for scene setting.
+Crow insists on editorializing Sisyphus’s responses, adding snarky side notes. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+**The Boulder Letters**
+
+*Crow perched on the ledge, feathers ruffled in anticipation.*
+
+"Letter one," Sisyphus said, adjusting his grip. "Dear Sisyphus, I am married to a man who treats my feelings like he's trying to win a chess match—except he's not playing well, and I'm the board. I've tried everything."
+
+"Ah," Crow croaked, scribbling. "A marriage where feelings are a losing game. Bold choice to keep playing."
+
+"Tell him the board is his to lose, not yours to keep. He needs to stop treating emotions like a negotiation and start treating them like a conversation."
+
+Sisyphus heaved the boulder. It rolled back. He sighed, not in frustration but in amused recognition.
+
+"Letter two," he continued. "I work in customer service, and I feel like a cog in a machine. My manager wants me to be 'resilient' and 'positive.' I'm not a robot."
+
+"Resilient," Crow murmured. "Positive. The language of the corporate hamster wheel."
+
+"Tell her to stop asking you to be a robot and start asking you to be a human. If she can't do that, maybe the job's not for you."
+
+*Sisyphus paused, breathing.*
+
+"Letter three," he said, voice softer. "I'm a single parent trying to balance work and home, and I feel like I'm failing at both."
+
+"Ah," Crow said, feathers settling. "The classic balancing act."
+
+"Tell her that the weight of trying to be perfect in both arenas is what's crushing her. She needs to let some things go, or find a way to make the weight lighter."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter four," he said. "I'm a widow who feels like I've lost my purpose. I'm just... existing."
+
+"Existing," Crow repeated, scribbling. "That's a heavy word for someone who's lost their why."
+
+"Tell her that existing is a start, but it's not the end. Find one small thing that makes you feel alive—a garden, a book, a walk—and let it anchor you."
+
+*Crow dipped his nib.*
+
+"Letter five," Sisyphus said. "I'm a young man who feels like I'm wasting my time. I don't know what I'm doing with my life."
+
+"Wasting time," Crow croaked. "That's a big question."
+
+"Tell him that the time he's wasting is the time he's not using to figure it out. He needs to stop waiting for permission and start trying things."
+
+*Sisyphus paused, looking at the boulder.*
+
+"One more," he said. "A woman writes to me: 'I feel like I'm drowning in my own thoughts. I need to talk to someone, but I don't know who.'"
+
+"Talk to someone," Crow murmured. "That's a big ask."
+
+"Tell her to talk to someone. Not just anyone—someone who listens. And if she can't find that, she needs to find a way to listen to herself."
+
+*Crow dipped his nib again.*
+
+"Letter six," Sisyphus said. "A man writes: 'I feel like I'm failing at everything. I don't know what I'm doing.'"
+
+"Failing," Crow croaked. "That's a heavy word."
+
+"Tell him that failing is part of the process. He needs to stop measuring himself against an impossible standard and start measuring himself against what he can do."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter seven," he said. "A woman writes: 'I feel like I'm not enough. I'm not good enough, and I don't know how to change that.'"
+
+"Enough," Crow murmured. "That's a big ask."
+
+"Tell her that she is enough. Not perfect, not flawless, but enough. She needs to stop measuring herself against an impossible standard and start measuring herself against what she can do."
+
+*Crow dipped his nib again.*
+
+"Letter eight," Sisyphus said. "A man writes: 'I feel like I'm not being heard. I'm trying to say something important, but no one listens.'"
+
+"Heard," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be heard. Not just by others, but by himself. If he can't do that, he needs to find a way to be heard by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter nine," he said. "A woman writes: 'I feel like I'm not being seen. I'm trying to be seen, but no one sees me.'"
+
+"Seen," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be seen. Not just by others, but by herself. If she can't do that, she needs to find a way to be seen by herself."
+
+*Crow dipped his nib again.*
+
+"Letter ten," Sisyphus said. "A man writes: 'I feel like I'm not being understood. I'm trying to be understood, but no one understands me.'"
+
+"Understood," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be understood. Not just by others, but by himself. If he can't do that, he needs to find a way to be understood by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter eleven," he said. "A woman writes: 'I feel like I'm not being loved. I'm trying to be loved, but no one loves me.'"
+
+"Loved," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be loved. Not just by others, but by herself. If she can't do that, she needs to find a way to be loved by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twelve," Sisyphus said. "A man writes: 'I feel like I'm not being appreciated. I'm trying to be appreciated, but no one appreciates me.'"
+
+"Appreciated," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be appreciated. Not just by others, but by himself. If he can't do that, he needs to find a way to be appreciated by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter thirteen," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter fourteen," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter fifteen," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter sixteen," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter seventeen," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter eighteen," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter nineteen," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twenty," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter twenty-one," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twenty-two," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter twenty-three," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twenty-four," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter twenty-five," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twenty-six," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter twenty-seven," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter twenty-eight," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus paused, looking at the boulder.*
+
+"Letter twenty-nine," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter thirty," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respected, but no one respects me.'"
+
+"Respected," Crow croaked. "That's a big ask."
+
+"Tell him that he needs to find a way to be respected. Not just by others, but by himself. If he can't do that, he needs to find a way to be respected by himself."
+
+*Sisyphus rolled the boulder again, a small smile on his face.*
+
+"Letter thirty-one," he said. "A woman writes: 'I feel like I'm not being valued. I'm trying to be valued, but no one values me.'"
+
+"Valued," Crow murmured. "That's a big ask."
+
+"Tell her that she needs to find a way to be valued. Not just by others, but by herself. If she can't do that, she needs to find a way to be valued by herself."
+
+*Crow dipped his nib again.*
+
+"Letter thirty-two," Sisyphus said. "A man writes: 'I feel like I'm not being respected. I'm trying to be respect
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

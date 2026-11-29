@@ -1,0 +1,55 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Read the below passage carefully and answer the questions with an explanation:
+At a small company, parking spaces are reserved for the top executives: CEO, president, vice president, secretary, and treasurer with the spaces lined up in that order. The parking lot guard can tell at a glance if the cars are parked correctly by looking at the color of the cars. The cars are yellow, green, purple, red, and blue, and the executives' names are Alice, Bert, Cheryl, David, and Enid.
+* The car in the first space is red.
+* A blue car is parked between the red car and the green car.
+* The car in the last space is purple.
+* The secretary drives a yellow car.
+* Alice's car is parked next to David's.
+* Enid drives a green car.
+* Bert's car is parked between Cheryl's and Enid's.
+* David's car is parked in the last space.
+Question: What is the name of the secretary?
+
+[The Start of Reference Answer]
+The name of the secretary is Cheryl.
+
+Explanation:
+1. The car in the first space is red (CEO).
+2. A blue car is parked between the red car and the green car.
+3. The car in the last space is purple (David).
+4. The secretary drives a yellow car.
+5. Alice's car is parked next to David's.
+6. Enid drives a green car.
+7. Bert's car is parked between Cheryl's and Enid's.
+
+From the information given, we can deduce the following:
+- David's car is purple and parked in the last space (treasurer).
+- Since Alice's car is parked next to David's, her car is blue and she is the vice president.
+- Enid drives a green car, so she is the president.
+- Bert's car is parked between Cheryl's and Enid's, so his car is red and he is the CEO.
+- Cheryl is the only executive left, so she drives the yellow car and is the secretary.
+[The End of Reference Answer]
+
+[The Start of Assistant's Answer]
+The secretary is Alice.
+
+Explanation:
+- The car in the first space is red, so the CEO is not Alice, Bert, Cheryl, David, or Enid.
+- A blue car is parked between the red car and the green car, so the CEO is not Alice, Bert, Cheryl, David, or Enid.
+- The car in the last space is purple, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+- The secretary drives a yellow car, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+- Alice's car is parked next to David's, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+- Enid drives a green car, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+- Bert's car is parked between Cheryl's and Enid's, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+- David's car is parked in the last space, so the secretary is not Alice, Bert, Cheryl, David, or Enid.
+
+Therefore, the secretary is Alice.
+[The End of Assistant's Answer]

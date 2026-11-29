@@ -1,0 +1,311 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Whalepunk fantasy
+The Morska Conspiracy
+The Morska thieves guild experiences a sudden power vacuum as its leader was arrested in a raid in the early hours of the morning. Aya, a young woman born into aristocracy, has a keen interest in both the sciences and the arcane, having inherited her mother's gift for immateria magick (an outlawed practice for which her mother was, regrettably, hanged by the neck). Aya, bored with the world of aristocracy, has been spending her nights moonlighting with this very guild (masked, naturally). Leveraging her latent ability to summon dark entities from the immateria, she quickly rose through the ranks of the guild. Now, recognising the opportunity of the sudden power vacuum, Aya and her close companions Katra and Simeon, make a play for heart of the guild's claim to power: an ancient scythan artifact, under guard of spell and key in the depths of the guild hq. In contrast with the desperate chaos they had navigated thus far, the entrance to the underhold felt suddenly too quiet. Aya braces herself and reaches for the door.
+
+Write the next scene as the trio enter the underhold and find themselves confronted by none other than the guild leader herself, decidedly *un*-incarcerated, and in possession of both weapons and bodyguards.
+
+Paint a vivid picture of of the confrontation. Story beats: Aya is captured and unmasked. The trio are captured. Aya attempts to stall their demise by negotiating on her value as a hostage -- as she grapples with the inevitable consequences of her role in the guild being brought to light. Incorporate dialogue in the authentic voices of the characters. Do not write a fight scene. Lean into the gritty Victorian aesthetic with the dialogue & worldbuilding, as well as elements of gothic horror. In this world, men trust brass and oil and steel; magicka is feared and barely understood. Write in third person past tense, incorporating both Aya's internal monologue, and a heavy dialogue component. A pocket watch ticks loudly in Simeon's waistcoat pocket, marking each tense second. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The underhold breathed cold air, thick with the scent of wet wool and ozone. Aya’s hand trembled as her fingers brushed the cold, brass handle of the iron-bound door. She had spent three years learning the rhythm of this guild’s secrets, but the silence down here felt wrong—too still, a velvet hush that pressed against her lungs. She glanced at Katra, her eyes wide with a desperate calculation, and then at Simeon, whose pocket watch ticked loudly against his waistcoat, a mechanical metronome of dread.
+
+"This feels wrong," Katra whispered, her voice a thin, strained thread. "Too quiet."
+
+"We need to be careful," Simeon murmured, his gaze fixed on the flickering lantern light, the shadows swallowing the corridor.
+
+The door swung inward with a heavy, grinding groan. They stepped into a vast, cavernous chamber that seemed to swallow the light. At the center, a figure stood—tall, cloaked in a heavy, velvet robe, her features sharp and calculating. This was the guild leader herself, decidedly *un*-incarcerated, flanked by a ring of silent, armored guards.
+
+"Aya," the leader said, her voice low and chilling. "You’ve been busy."
+
+Aya’s heart hammered. She reached for her mask, but the leader’s hand shot out, snatching it away with a swift, practiced motion. The mask hit the floor with a dull thud.
+
+"You’re unmasked," the leader said, her voice cold and precise. "And you’re here."
+
+"I was... just passing through," Aya stammered, her internal monologue screaming at her to hold her nerve. "I was trying to help the guild. I was trying to..."
+
+"You were trying to seize the artifact," the leader cut in, her eyes narrowing. "And now you’re caught."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can offer you... a trade," Aya said, her voice shaking but determined. "I have knowledge. I have... connections. I can be a hostage."
+
+The leader scoffed, a sound like a dry cough. "A hostage? You think that will buy you time?"
+
+"I think it will buy us a chance to negotiate," Aya replied, her voice steady but desperate. "You need to know what I know. What I’ve seen."
+
+"I know what you know," the leader said, her eyes boring into Aya. "I’ve been watching you for months. You’re just a pawn in a much larger game."
+
+"No," Aya insisted, her hand trembling as she reached for her waistcoat pocket, fingers fumbling with the brass chain. "I’m not. I’m... I’m the one who can help you. I can help you... I can help you..."
+
+The leader’s expression hardened. "You’re a liability. You’re a threat. You’re..."
+
+"I’m a... a survivor," Aya said, her voice cracking. "And I’m not going down without a fight."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+Aya’s internal monologue spiraled, a chaotic whirl of fear and resolve. She thought of her mother, of the outlawed magick that had been her inheritance, of the world she had left behind. She thought of Katra and Simeon, of the trust they had placed in her.
+
+"I can negotiate," she said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread. Katra’s jaw clenched, her eyes flicking between the leader and the guards.
+
+"I can negotiate," Aya said again, her voice steady but strained. "I can offer you... a trade. I can offer you..."
+
+The leader’s eyes narrowed, a cold, calculating gaze. "A trade? You think you can trade your freedom for... what?"
+
+"For... for a chance to live," Aya said, her voice cracking. "For a chance to... to..."
+
+The leader’s hand moved, a slow, deliberate gesture. "You’re not going anywhere."
+
+The trio looked at each other, the silence stretching. Simeon’s watch ticked, a rhythmic pulse of dread
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

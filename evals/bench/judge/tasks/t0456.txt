@@ -1,0 +1,38 @@
+[SYSTEM PROMPT]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question. Your evaluation should consider correctness and helpfulness. You will be given a reference answer and the assistant's answer. You evaluation should focus on the assistant's answer to the second question. Begin your evaluation by comparing the assistant's answer with the reference answer. Identify and correct any mistakes. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+
+[END SYSTEM PROMPT]
+
+<|The Start of Reference Answer|>
+
+### User:
+Imagine you are participating in a race with a group of people. If you have just overtaken the second person, what's your current position? Where is the person you just overtook?
+
+### Reference answer:
+If you have just overtaken the second person, your current position is now second place. The person you just overtook is now in third place.
+
+### User:
+If the "second person" is changed to "last person" in the above question, what would the answer be?
+
+### Reference answer:
+If you have just overtaken the last person, it means you were previously the second to last person in the race. After overtaking the last person, your position remains the same, which is second to last. The person you just overtook is now in the last place.
+
+<|The End of Reference Answer|>
+
+
+<|The Start of Assistant A's Conversation with User|>
+
+### User:
+Imagine you are participating in a race with a group of people. If you have just overtaken the second person, what's your current position? Where is the person you just overtook?
+
+### Assistant A:
+If you have just overtaken the second person, you are now in second place. The person you just overtook is now in third place.
+
+### User:
+If the "second person" is changed to "last person" in the above question, what would the answer be?
+
+### Assistant A:
+If you have just overtaken the last person, you are now in last place. The person you just overtook is now in second-to-last place.
+
+<|The End of Assistant A's Conversation with User|>

@@ -1,0 +1,598 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Include a description of a unique item or keepsake mentioned in one of the letters. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+October 3, 1892
+
+Dear Mother,
+
+The weather's been fair, but the solitude is wearing thin. I've started sketching the lighthouse, and it's taken on a life of its own. Each line feels like a thread pulling me deeper into the sea's embrace.
+
+Yours,
+Angus
+
+October 12, 1892
+
+Mother,
+
+The drawings are coming along, but the silence is deafening. I've found an old brass compass in a drawer, its needle wobbling unpredictably. It's as if it's trying to guide me somewhere beyond this rock.
+
+Yours,
+Angus
+
+November 5, 1892
+
+Dear Mother,
+
+The compass needle still drifts, and so does my spirit. I've started writing letters to you, not just to share news, but to fill the void. The lighthouse is a beacon, but it feels more like a siren's call.
+
+Yours,
+Angus
+
+December 1, 1892
+
+Mother,
+
+The compass needle's finally settled, pointing north. It's as if the lighthouse and I are at last in harmony. I've found a small leather-bound book in my trunk, full of sketches and notes. It's like a diary of the lighthouse's history.
+
+Yours,
+Angus
+
+January 15, 1893
+
+Dear Mother,
+
+The book is a treasure. It's filled with memories and stories, like a tapestry of the lighthouse's past. I've started reading it, and I can feel the history of the place seeping into me.
+
+Yours,
+Angus
+
+February 10, 1893
+
+Mother,
+
+The book is a gift from the previous keeper. He left behind a note, saying it was for whoever would come next. I've started adding my own pages, sharing my thoughts and feelings. It's like leaving a message for someone who might visit in the future.
+
+Yours,
+Angus
+
+March 20, 1893
+
+Dear Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+April 5, 1893
+
+Mother,
+
+The book has become a lifeline. It's filled with stories of hope and despair, of love and loss. It's as if the lighthouse and I are bound together by a shared history.
+
+Yours,
+Angus
+
+May 12, 1893
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+June 1, 1893
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+July 15, 1893
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+August 10, 1893
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+September 5, 1893
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+October 20, 1893
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+November 15, 1893
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+December 1, 1893
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+January 15, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+February 10, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+March 20, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+April 5, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+May 12, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+June 1, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+July 15, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+August 10, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+September 5, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+October 20, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+November 15, 1894
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+December 1, 1894
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+January 15, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+February 10, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+March 20, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+April 5, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+May 12, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+June 1, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+July 15, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+August 10, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+September 5, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+October 20, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+November 15, 1895
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+December 1, 1895
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+January 15, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+February 10, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+March 20, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+April 5, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+May 12, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+June 1, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+July 15, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+August 10, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+September 5, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+October 20, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+November 15, 1896
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+December 1, 1896
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+January 15, 1897
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+February 10, 1897
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+March 20, 1897
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+April 5, 1897
+
+Mother,
+
+The lighthouse is a testament to perseverance, just like you. I've started to feel more connected to the place, as if it's a part of me now. The book is a reminder of the strength and resilience that kept it standing.
+
+Yours,
+Angus
+
+May 12, 1897
+
+Dear Mother,
+
+The compass needle still drifts, but it's pointing north. It's as if the lighthouse and I are in sync, guiding each other through the darkness. The book is a reminder of the journey we're on.
+
+Yours,
+Angus
+
+June 1, 1897
+
+Mother,
+
+The
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

@@ -1,0 +1,9 @@
+[Explanation]
+
+The task is to count "Amazon", "river" and "you" in the paragraph and list them in descending order. Counting the paragraph directly gives Amazon 7 (including "Amazon River" and "Amazon rainforest" each time), river 6 (counting "river's"), and you 2 ("you'll" and "As you venture"). Ordering is 7, 6, 2.
+
+The assistant gives Amazon 6, river 5, you 2. The ordering and the output format are correct, and the "you" count is right. But the counts for Amazon and river are each one short, so two of the three numbers are wrong. Whether "river's" is counted changes the river number by one, but the Amazon miscount is an error under any reasonable convention.
+
+The answer is correct in form and close in value, but its counts are not accurate.
+
+Rating: [[5]]

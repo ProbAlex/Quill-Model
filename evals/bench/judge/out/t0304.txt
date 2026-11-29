@@ -1,0 +1,11 @@
+The reference answer for the second question uses an iterative vector-based program in which n is 1-indexed (the first number is the 1st term, so sequence[n-1]).
+
+Assistant A's second answer is a recursive tribonacci function with base cases tribonacci(0) = 0, tribonacci(1) = -1, tribonacci(2) = -1, and the recurrence for n >= 3. The base values and recurrence match the prompt. The sequence runs 0, -1, -1, -2, -4, -7, and the code produces these values correctly under 0-based indexing. The program is valid C++, compiles, and rejects negative input.
+
+The main difference from the reference is the indexing convention. The reference treats n as 1-based, so n = 1 gives 0. Assistant A treats n as 0-based, so n = 1 gives -1. Assistant A is consistent with its own first answer, which is 0-based Fibonacci, but it never says which convention it uses, and a user could easily read it as off by one.
+
+Assistant A also uses naive triple recursion, which is exponential in time. It says so in its note, which is honest, but the prompt for this turn did not ask for recursion, and the reference's O(n) loop is the better answer. A reader would reasonably expect the efficient version here.
+
+The code is correct and the explanation is clear. It loses points for the unstated indexing convention and for choosing the exponential method without need.
+
+Rating: [[7]]

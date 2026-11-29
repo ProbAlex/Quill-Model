@@ -1,0 +1,289 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Romance: Love in the Limelight. Write one scene within a larger story set in Wales. A famous (fictional) actor ducks into a small-town bookstore to escape paparazzi. The scene takes us through the characters meeting in this odd circumstance. Over the course of the scene, the actor and the bookstore owner have a conversation charged by an undercurrent of unspoken chemistry. Write the actor as somewhat of a rogue with a fragile ego, which needs to be fed by having everyone like him. He is thoroughly charming, but the bookstore owner seems (at least superficially) immune to this; which paradoxically provokes a genuine attraction and derails the charm offensive. The bookstore owner, despite the superficial rebuffs of the actor's charm, is inwardly more than a little charmed and flustered despite themselves. Write primarily in dialogue, in the distinct voices of each character. Mention a particular hobby or passion that the two characters bond over, despite their different backgrounds. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The small bookstore nestled in the heart of the Welsh countryside was a haven of quiet, offering an escape from the hustle and bustle of the bustling city. It was here, behind the wooden shelves lined with books, that the famous actor, Rhys Gwynne, found himself, seeking refuge from the relentless paparazzi. Rhys was known for his charisma and charm, but today, he was anything but his usual confident self. He was visibly shaken by the constant scrutiny of the media, his ego on edge.
+
+The bookstore owner, Eleri, was a woman in her late thirties, with a warm, inviting smile and an air of quiet confidence. She was no stranger to Rhys's fame, having heard about him from the local gossip. As he stepped inside, she noticed his disheveled appearance and the frantic look in his eyes.
+
+"You're a bit early, aren't you?" Eleri said, her tone light and teasing.
+
+"I'm not early," Rhys replied, his voice a little too loud. "I'm just... exhausted. I needed a moment of peace, and this place is perfect."
+
+Eleri's eyes widened slightly, taking in his disheveled appearance. "Peace? In the middle of a small town? I don't think so."
+
+"Well, it's not like I'm a regular here," Rhys quipped, trying to lighten the mood. "I'm just a bit of a rogue, you know. Always on the move, always looking for something new."
+
+"Rogue?" Eleri repeated, her tone intrigued. "And what do you mean by that?"
+
+"It's a long story," Rhys said, his voice a bit more confident now. "But I'll tell you this: I'm not the kind of person who sticks to one thing for too long. I'm always chasing the next big thing."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Chasing the next big thing... I see."
+
+"Yes," Rhys nodded, his voice a bit more confident now. "And I'm not sure I've found it yet."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?"
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"Why not?" Eleri asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted back to him, her expression thoughtful. "But you're already in the midst of change, aren't you? You've already left behind the life you once knew."
+
+"Yes," Rhys nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I'm not sure I've embraced it yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Perhaps you should," she said, her tone gentle. "Change can be scary, but it can also be liberating."
+
+Rhys's gaze shifted to the books on the shelves. "Liberating? I don't think I've ever felt that way."
+
+"You've never felt that way before," Eleri said, her tone light. "But perhaps you will now."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Perhaps," he said, his voice a bit more confident now. "But I'm not sure I'm ready for that yet."
+
+Eleri's gaze lingered on him, her expression thoughtful. "Why not?" she asked, her tone curious.
+
+"Because change is hard," Rhys said, his voice a bit more subdued now. "And I'm not sure I'm ready for the challenges that come with it."
+
+Eleri's gaze shifted to the books on the shelves. "Perhaps you'll find it here?" she said, her tone light.
+
+"Perhaps," Rhys agreed, his eyes lingering on the books. "But I'm not sure I'm ready for a change."
+
+"You're already in the midst of change, aren't you?" Eleri said, her tone gentle. "You've already left behind the life you once knew."
+
+Rhys's gaze shifted back to her, his expression thoughtful. "Yes," he nodded, his voice a bit more confident now. "But I
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

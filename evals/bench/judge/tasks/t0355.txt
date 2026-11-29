@@ -1,0 +1,283 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+The Lighthouse Keeper
+
+Epistolary Narrative: Write a story told entirely through a series of brief correspondences: telegrams or letters or emails between two characters. The correspondence should span several months or years, and reveal a gradually unfolding plot. Use distinct voices for each character, and include details that provide insight into their personalities and motivations. The story should build to an emotional climax, and the final letter should provide a satisfying resolution. The setting is a lighthouse keeper writing to his mother. He is working class and Scottish. He is struggling with the isolation of his posting. Write naturally and without cliches. Mention a specific landmark or geographical feature near the lighthouse. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+January 3, 1892
+
+Dear Mother,
+
+The weather's been rough this week. I had to brace the door against the wind and the gale rattled the windows so badly that the glass shivered. I'm not used to it yet, and I'm afraid it's taking its toll on my nerves. I know it's a bit much to ask for a holiday, but I'm feeling the isolation more than ever. Please, consider sending a few letters or even a postcard to let me know you're thinking of me.
+
+Love,
+Angus
+
+January 10, 1892
+
+Dear Angus,
+
+I'm sorry to hear about your troubles. I'm sending you a postcard every week to keep you company. I know it's not the same as being there in person, but it's something. I understand you're not used to the weather, but you're a strong young man. You'll get through it. I'm sending you some extra money to help with the expenses. Don't worry, we'll be there for you.
+
+Love,
+Mother
+
+February 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation.
+
+Love,
+Angus
+
+February 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+March 15, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+March 22, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+April 10, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+April 17, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+May 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+May 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+June 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+June 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+July 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+July 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+August 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+August 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+September 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+September 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+October 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+October 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+November 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision.
+
+Love,
+Angus
+
+November 12, 1892
+
+Dear Angus,
+
+I'm glad to hear that you're starting to feel better. I'm sending you some more money to help with the expenses. I know it's a lot to ask for a holiday, but I'm sending you some extra money to help with the expenses. I'm proud of you for being strong and resilient. I'm sending you a postcard every week to keep you company.
+
+Love,
+Mother
+
+December 5, 1892
+
+Dear Mother,
+
+The weather's been better this week, but it's still not enough to distract me from the loneliness. I've started writing letters to you more often, hoping it will help. I've also started keeping a journal, writing down my thoughts and feelings. It's not much, but it's something. I'm starting to feel a bit better, but I'm still struggling to find a way to break the cycle of isolation. I've started to think about the possibility of leaving the lighthouse, but I'm not sure if it's the right decision. I've also started to think about the possibility of finding a new job, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new home, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new life, but I'm not sure if it's the right decision. I've started to think about the possibility of finding a new way to break the cycle of isolation, but I'm not sure if it's the right decision. I've started to think
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

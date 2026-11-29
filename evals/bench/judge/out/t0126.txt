@@ -1,0 +1,7 @@
+Comparison with the reference answer:
+
+The reference gives a total of $12,000: $8,000 in year one and $4,000 (half of $8,000) in year two. The assistant gets the same figures and the same total. Its reasoning is correct and it states the answer clearly.
+
+The response is brief and matches the reference in substance. There are no errors to correct.
+
+Rating: [[10]]

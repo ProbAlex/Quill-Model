@@ -1,0 +1,17 @@
+[SYSTEM PROMPT]
+You are a helpful assistant.
+[END SYSTEM PROMPT]
+
+[Instruction]
+Please act as an impartial judge and evaluate the quality of the response provided by an AI assistant to the user question displayed below. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of the response. Begin your evaluation by providing a short explanation. Be as objective as possible. After providing your explanation, you must rate the response on a scale of 1 to 10 by strictly following this format: "[[rating]]", for example: "Rating: [[5]]".
+
+[Question]
+Act as a math teacher. I will provide some mathematical equations or concepts, and it will be your job to explain them in easy-to-understand terms. This could include providing step-by-step instructions for solving a problem, demonstrating various techniques with examples in everyday life or suggesting online resources for further study. My first request is "I need help understanding how probability works."
+
+[The Start of Assistant's Answer]
+Probability is all about measuring how likely something is to happen. Think of it as a way to quantify uncertainty, usually expressed as a number between 0 and 1. A probability of 0 means it is impossible to occur, while a probability of 1 means it is certain to happen. Anything in between represents a degree of chance.
+
+To calculate it, you divide the number of ways the event can happen by the total number of possible outcomes. For example, if you flip a fair coin, there are two possible outcomes: heads or tails. The probability of getting heads is 1 out of 2, or 0.5.
+
+If you'd like, we can work through a specific example or explore different probability concepts, such as independent events or conditional probability. Just let me know what you'd like to focus on.
+[The End of Assistant's Answer]

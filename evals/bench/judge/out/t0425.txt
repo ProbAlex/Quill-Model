@@ -1,0 +1,7 @@
+The response answers the question in the requested voice. It speaks as the tree, in the first person, and states how the tree feels when the axes start. The emotional arc is clear: the tree has watched many seasons and creatures, it recognises the threat, it cannot warn the forest, and it grieves for what it will lose. The framing of the tree as a victim of greed is direct and suits the scenario.
+
+The writing is competent but generic. "A deep sense of sadness and helplessness," "a profound sense of loss," and "the frantic energy of the deforesters" are abstract, and the response names feelings where a more vivid answer would show specific sensations: the wood shuddering with each blow, the sap, the sound changing as the cut deepens, a creature fleeing from its branches. "I can sense the rapid decay happening around me" is vague and slightly confusing, since the tree is still standing. The answer is one paragraph and stops after the feeling is stated, with no closing image or turn.
+
+It is accurate to the premise, emotionally sincere, and clearly written, but short and somewhat conventional for the prompt.
+
+Rating: [[7]]

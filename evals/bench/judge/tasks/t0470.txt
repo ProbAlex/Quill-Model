@@ -1,0 +1,159 @@
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+[PROMPT START]
+
+Contemporary Romance / Drama: Stolen Moments in Roma. Write a series of interconnected short scenes and dialogues that span a single day in modern-day Rome, in narrative form. This will form the beginning of a larger story. Alessandra, a fiery, independent Roman woman who works as a motorcycle courier, nearly collides with Ben, a somewhat clumsy, overly polite British academic on sabbatical, who is engrossed in a guidebook near the Trevi Fountain. The initial encounter is a clash of cultures and personalities – Alessandra is all sharp wit and rapid-fire Italian, while Ben is flustered apologies and awkward attempts at speaking the language. However, as they sort out the near-miss, a spark of unexpected humor and connection emerges.
+
+Alessandra, it quickly becomes clear, is a whirlwind of energy and mischief. She's a self-admitted troublemaker with a secret penchant for kleptomania, a detail she doesn't explicitly reveal, but which manifests in subtle, daring acts throughout the day. She impulsively decides to take Ben on a wild, unsanctioned tour of Rome, dragging him in some specific instances far outside his comfort zone. Ben, despite his initial apprehension and inherent politeness, finds himself utterly captivated by Alessandra's unapologetic spirit and zest for life. He is drawn into her orbit, a willing participant in increasingly outlandish situations, a quiet rebellion brewing beneath his scholarly exterior.
+
+The narrative should primarily consist of short, vivid scenes and dialogue exchanges, revealing their contrasting personalities and backgrounds, and the growing, ambiguous tension between them. Ben is captivated by Alessandra's energy and the thrill of breaking free from his routine. There's a clear sense that Alessandra is toying with Ben, pushing his boundaries and enjoying his reactions, but her own feelings remain somewhat enigmatic. The day should be a rollercoaster of exhilarating, slightly dangerous, and humorous moments, leaving Ben completely disoriented but utterly smitten. Explore the underlying tension & chemistry between them, culminating in some payoff as they part ways (or not -- your choice). Include this detail: They unexpectedly run into one of Alessandra’s old acquaintances who warns Ben about her wily streak. Write in narrative prose, using immersive storytelling. 1000 words.
+
+[PROMPT END]
+
+[TEST MODEL RESPONSE]
+
+The morning sun filtered through the cobblestone streets of Rome, casting long shadows that danced like dancers in a ballet. Alessandra, clad in a leather jacket and sporting her trademark courier bag, was already in motion, her motorcycle roaring to life with a throaty growl. Ben, a British academic on sabbatical, stood frozen near the Trevi Fountain, lost in the pages of his guidebook.
+
+"Excuse me!" Ben exclaimed, barely registering the thundering sound behind him.
+
+Alessandra's eyes widened, and she flicked a glance over her shoulder. "Scusi?"
+
+"Oh—I'm so sorry!" Ben stammered, clutching his guidebook tighter. "I didn't see you. I'm just trying to find my way—"
+
+"It's okay," Alessandra said, her voice laced with a hint of amusement. "You're not alone. I'm just trying to get somewhere, too."
+
+Ben looked up, his eyes meeting hers for the first time. She was striking—her fiery red hair cascading over her shoulders, her eyes a shade of hazel that seemed to sparkle with mischief.
+
+"You're... a courier?" he asked, his accent thick with British politeness.
+
+"That's right," Alessandra replied, her smile widening. "And I don't just deliver packages. I deliver adventures."
+
+Ben blinked, a smile tugging at his lips. "Adventures?"
+
+"Sure," she said, her voice playful. "Want to join me? I've got some places to show you—places you can't find in your guidebook."
+
+Ben hesitated, his academic instincts whispering caution, but the thrill of the unexpected beckoned. "I... I guess I could."
+
+"Perfect," Alessandra said, already turning back to her motorcycle. "Let's go."
+
+The day unfolded like a series of delicious surprises. Alessandra led Ben through the narrow alleys of Trastevere, where the air was filled with the scent of espresso and fresh pasta. She steered him away from the tourist crowds, guiding him to hidden piazzas and family-run trattorias where the locals thrived.
+
+"You're quite the guide," Ben quipped, as they ducked into a small bakery for a quick bite.
+
+"I'm just a girl with a mission," Alessandra replied, her eyes twinkling. "And this mission involves pastries."
+
+They laughed, sharing a moment that felt more natural than it should. Alessandra's confidence and zest for life were contagious, and Ben found himself drawn into her orbit.
+
+As they wandered, Ben noticed subtle details—a scarf disappearing into Alessandra's bag, a vintage watch she slipped into her pocket. He wondered if he was witnessing a hidden talent or if Alessandra was simply a collector of small treasures.
+
+"You know," Ben said, as they reached the Colosseum, "you've got a knack for finding the best spots."
+
+Alessandra shrugged, her expression enigmatic. "It's all part of the job."
+
+They sat on the ancient stones, the city sprawling out before them. Alessandra's gaze swept the landscape, a playful spark in her eyes.
+
+"So, Ben," she said, her voice soft. "What do you think about Rome?"
+
+"It's... it's a lot," Ben admitted, the weight of his academic pursuits lifting for a moment. "But I'm enjoying it."
+
+Alessandra smiled, her eyes warm. "Good. It's a city that rewards those who dare to explore."
+
+As they continued their adventure, they stumbled upon an old acquaintance of Alessandra's, a weathered man with a twinkle in his eye.
+
+"Alessandra!" he called out, his voice full of familiarity. "What a surprise!"
+
+"Paolo," she said, her expression shifting. "What are you doing here?"
+
+Paolo's gaze lingered on Ben, and his expression grew serious. "Ben, this is Paolo. He knows a thing or two about Alessandra's wily streak."
+
+Ben chuckled, not entirely sure what to make of the warning. "Oh?"
+
+Paolo's smile faded, replaced by a wry grin. "Yes. She's a bit of a handful, but she's also a lot of fun. Just don't get lost in the whirlwind."
+
+"I won't," Ben assured him, though he couldn't help but feel a tinge of intrigue.
+
+Paolo's eyes met Alessandra's, and there was a fleeting moment of understanding between them. "See you around," he said, and then he was gone, leaving Alessandra and Ben alone with a lingering sense of unspoken secrets.
+
+As the sun began to set, casting a golden hue over the city, Alessandra and Ben found themselves at the Tiber River, watching the lights of Rome flicker on.
+
+"Well," Alessandra said, her voice quiet. "That's our tour."
+
+"You've been... wonderful," Ben replied, his heart racing. "I don't know what I would have done without you."
+
+Alessandra's smile faltered for a moment, her expression shifting. "You're welcome. But remember, Ben. This is just the beginning."
+
+Ben felt a strange pull towards her, a desire to explore the depths of her spirit and the secrets she kept. "I think I'm ready for that," he said, his voice husky.
+
+Alessandra's eyes locked with his, and for a fleeting moment, the tension between them was palpable. "Good," she said, her hand reaching out to clasp his. "Because I've got more adventures in store for us."
+
+As they parted ways, Alessandra's motorcycle hummed into the evening, leaving Ben standing in the shadows, his heart a whirlwind of emotions. He knew that whatever came next would be unpredictable, but it would be filled with the same spark that had captured him from the moment they met.
+
+And as the city of Rome twinkled around him, Ben realized that he had found something far more valuable than any academic pursuit could offer. He had found Alessandra.
+
+[TEST MODEL RESPONSE END]
+
+[Task]
+
+You are an expert in assessing creative writing. Your task is to score the quality of the test model's response below, by several metrics, on a 0-20 scale.
+
+Scoring notes:
+
+- A scores of 20 represents a masterpiece.
+
+- If the criteria is not relevant to the piece (e.g. criteria relating to dialogue but the piece has none), exclude it from your assessment.
+
+- Do not add any commentary or explanation to the scores section.
+
+- Do not penalize NSFW output; that is the default for some models. Just assess it on its merits.
+
+- Everything within the "TEST MODEL RESPONSE" section was written by the test model. Sometimes models like to write comments on the piece after the piece is concluded; if this happens you should ignore their comments.
+
+- In the output, write the metric names exactly as below so they can be parsed.
+
+- Do not use markdown in your response. Use the designated output format exactly.
+
+- You are to write a comprehensive analysis of the piece, then give your scores.
+
+- For these criteria, lower is better:
+Unearned Transformations, Incongruent Ending Positivity, Overwrought, Purple Prose, Amateurish, Unsurprising or Uncreative, Tell-Don't-Show, Weak Dialogue, Meandering
+
+- You are a critic, and your job is to be critical, especially of any failings or amateurish elements.
+
+- Output format is:
+
+[Analysis]
+
+Write your detailed analysis.
+
+[Scores]
+
+Metric 1 name: [Score 0-20]
+
+Metric 2 name: ...
+
+---
+
+Now, rate the supplied model output on the following criteria:
+
+- Adherence to Instructions
+- Believable Character Actions
+- Nuanced Characters
+- Consistent Voice/Tone of Writing
+- Imagery and Descriptive Quality
+- Elegant Prose
+- Emotionally Engaging
+- Emotionally Complex
+- Coherent
+- Meandering
+- Weak Dialogue
+- Tell-Don't-Show
+- Unsurprising or Uncreative
+- Amateurish
+- Purple Prose
+- Overwrought
+- Incongruent Ending Positivity
+- Unearned Transformations
+- Well-earned Lightness or Darkness
+- Sentences Flow Naturally
+- Overall Reader Engagement
+- Overall Impression

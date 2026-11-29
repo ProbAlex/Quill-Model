@@ -1,0 +1,3 @@
+The answer gives five principles for evaluating an argument: clarity of the claim, quality and sufficiency of evidence, soundness of reasoning, underlying assumptions, and treatment of counterarguments. The list is accurate and covers the core of argument evaluation. Each principle gets a short explanation of what to check and why it matters, and the prose is clear and well ordered. The answer is not padded. Its weaknesses are that it gives no examples of a weak claim, a fallacy, or a hidden assumption in practice, and that the principles are standard enough to appear in most writing guides. Still, the answer does what was asked, accurately and concisely.
+
+Rating: [[7]]
