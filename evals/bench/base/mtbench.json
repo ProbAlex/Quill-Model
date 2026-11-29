@@ -1,0 +1,9 @@
+{
+ "questions": 80,
+ "note": "judged afterwards",
+ "n": 80,
+ "seconds": 802,
+ "completion_tokens": 32284,
+ "tokens_per_second": 40.3,
+ "hit_length_limit": 0
+}

@@ -4,12 +4,12 @@ Quill is a fine-tune of [Inkling 2 Mini](https://huggingface.co/thinkingmachines
 
 This repository has everything needed to reproduce it: data preparation, training, the GGUF conversion, the benchmark harness, every raw benchmark output, and the technical report.
 
-Status, November 28, 2026: Quill v2 is trained and converted to GGUF, and its benchmarks against the base model are running on Kaggle. **The benchmark results are partial until the week of December 5.** Full runs for both models take about 23 GPU hours, and after training and speed tests about 19 of Kaggle's 30 weekly hours were left, so this week's runs leave out two things:
+Status, November 29, 2026: Quill v2 is trained and converted to GGUF. The base model has finished this week's benchmarks, and Quill's run is in progress on Kaggle. **The benchmark results are partial until the week of December 5.** Full runs for both models take about 23 GPU hours, and after training and speed tests about 19 of Kaggle's 30 weekly hours were left, so this week's runs leave out two things:
 
 - MMLU-Pro gets 50 questions per subject (700 in total) instead of 100 (1,400).
 - GPQA Diamond does not run.
 
-Both models run these in the week of December 5, after the quota resets, with the same settings. The 100-per-subject MMLU-Pro sample starts with the same 50 questions, so the second run only answers the other 50. The final report keeps both MMLU-Pro results, the 50-question sample and the full 100. The results table below fills in as the runs finish, and the model repositories open when the results are in.
+Both models run these in the week of December 5, after the quota resets, with the same settings. The 100-per-subject MMLU-Pro sample starts with the same 50 questions, so the second run only answers the other 50. The final report keeps both MMLU-Pro results, the 50-question sample and the full 100. The model repositories open when the results are in.
 
 | | |
 |---|---|
@@ -22,14 +22,22 @@ Both models run these in the week of December 5, after the quota resets, with th
 
 Quill and the base model were compared on ten established benchmarks, each with its published prompts and scoring, at the same 4-bit quantization (Q4_K_M) in the same llama.cpp build. Changes come with 95% confidence intervals from a paired bootstrap over items.
 
-| Skill | Benchmark | Base | Quill | Change |
-|---|---|---|---|---|
-| Instruction following | IFEval, IFBench | | | |
-| Creative writing | EQ-Bench Creative Writing v3 | | | |
-| Conversation | MT-Bench | | | |
-| Coding | HumanEval+, MBPP+ | | | |
-| Math | GSM8K, MATH-500 | | | |
-| Knowledge | MMLU-Pro, GPQA Diamond | | | |
+| Skill | Benchmark | Items | Base | Quill | Change |
+|---|---|---|---|---|---|
+| Instruction following | IFEval (prompt-level strict) | 541 | 72.3 | running | |
+| | IFEval (instruction-level loose) | 541 | 83.0 | running | |
+| | IFBench (prompt-level loose) | 300 | 28.0 | running | |
+| Creative writing | EQ-Bench Creative Writing v3 | 96 | judged after Quill's run | running | |
+| Conversation | MT-Bench (1-10) | 80 | judged after Quill's run | running | |
+| Coding | HumanEval+ (pass@1) | 164 | 87.8 | running | |
+| | MBPP+ (pass@1) | 378 | 76.7 | running | |
+| Math | GSM8K | 1,319 | 96.1 | running | |
+| | MATH-500 | 500 | 93.2 | running | |
+| Knowledge | MMLU-Pro (50 per subject, partial) | 700 | 74.4 | running | |
+| | MMLU-Pro (100 per subject) | 1,400 | week of Dec 5 | week of Dec 5 | |
+| | GPQA Diamond | 198 | week of Dec 5 | week of Dec 5 | |
+
+Scores are percentages unless marked. The base model is Inkling 2 Mini at Q4_K_M with thinking effort 0, run on 2x T4 with 24 parallel requests and an 8-bit KV cache.
 
 EQ-Bench and MT-Bench are scored by a language-model judge by design. Ours was Claude Haiku 5.5, reading one answer at a time without knowing which model wrote it. Because those benchmarks' leaderboards use other judges, our numbers compare Quill with its base model and not with the leaderboards. Every prompt, answer and score is in [evals/bench/](evals/bench/).
 
@@ -56,7 +64,7 @@ To use the adapter with the original model in Python, load [leafyalex/Quill-v2-L
 
 ### Training
 
-QLoRA through Unsloth, rank 8, on the attention projections, the attention output gate and both fused expert tensors in every layer (all 128 experts), with the loss on the model's replies only. One epoch of 1,182 steps at a learning rate of 2e-5 runs in about 10 hours on two T4 GPUs, with the base model loaded in 4 bits and split across both cards. The configuration is [configs/sft_v1.yaml](configs/sft_v1.yaml).
+QLoRA through Unsloth, rank 8, on the attention projections, the attention output gate and both fused expert tensors in every layer (all 128 experts), with the loss on the model's replies only. One epoch of 1,182 steps at a learning rate of 2e-5 took 9 hours 45 minutes on two T4 GPUs, with the base model loaded in 4 bits and split across both cards. Training loss fell from 1.50 over the first 50 steps to 1.29 over the last 50 (1.34 on average). Every step's loss, gradient norm and learning rate is in [evals/training/quill-v2-loss.csv](evals/training/quill-v2-loss.csv), and the configuration is [configs/sft_v1.yaml](configs/sft_v1.yaml).
 
 ### Converting expert LoRA to GGUF
 
@@ -64,7 +72,25 @@ llama.cpp can convert and merge LoRA for ordinary layers, but it has no path for
 
 ### Quantization
 
-The low-bit quantizations use an importance matrix computed on Quill itself, from calibration text that mixes Quill-style conversations in Inkling's chat format with general English. Each quantization's KL divergence from the full-precision model is published with the files, so you can see what each size gives up.
+The low-bit quantizations use an importance matrix computed on Quill itself, from calibration text that mixes Quill-style conversations in Inkling's chat format with general English. Each quantization's KL divergence from the BF16 model shows what each size gives up. Measured on 20 chunks of 512 tokens of WikiText-2 test text:
+
+| Quantization | Size (GB) | Mean KL divergence | Same top token as BF16 | Perplexity |
+|---|---|---|---|---|
+| BF16 | 52.2 | 0 | 100% | 7.752 |
+| Q8_0 | 27.82 | 0.0025 | 97.6% | 7.752 |
+| Q6_K | 23.49 | 0.0037 | 97.4% | 7.756 |
+| Q5_K_M | 19.91 | 0.0062 | 96.3% | 7.780 |
+| Q4_K_M | 17.48 | 0.0129 | 94.7% | 7.812 |
+| IQ4_XS | 14.38 | 0.0173 | 94.3% | 7.824 |
+| Q3_K_M | 13.72 | 0.0293 | 92.5% | 7.943 |
+| IQ3_XXS | 11.75 | 0.0618 | 89.4% | 8.073 |
+| Q2_K | 10.86 | 0.1008 | 86.4% | 8.453 |
+| IQ2_M | 10.73 | 0.1918 | 79.4% | 9.263 |
+| IQ2_XXS | 9.60 | 0.2107 | 80.3% | 9.457 |
+| IQ1_M | 8.95 | 0.3103 | 75.7% | 10.413 |
+| IQ1_S | 8.56 | 0.3752 | 73.1% | 11.022 |
+
+At the four smallest sizes, Quill's own importance matrix gave 2 to 4% lower KL divergence than the base model's matrix. That difference is within one to two standard errors. The full table, with the 99th-percentile KL divergence and both importance matrices, and the raw llama.cpp logs are in [evals/kld/](evals/kld/).
 
 ## Reproducing it
 

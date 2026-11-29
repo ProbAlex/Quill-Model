@@ -1,0 +1,9 @@
+{
+ "pass@1_base": 0.9207317073170732,
+ "pass@1_plus": 0.8780487804878049,
+ "n": 164,
+ "seconds": 831,
+ "completion_tokens": 27725,
+ "tokens_per_second": 33.3,
+ "hit_length_limit": 2
+}

@@ -1,0 +1,74 @@
+{
+ "label": "base",
+ "gguf": "bench-gguf/Inkling-2-Mini-Q4_K_M.gguf",
+ "llama_cpp": "8e23278c7c36f4429fb237467d50e2935a91e655",
+ "slots": 24,
+ "kv_type": "q8_0",
+ "ctx_per_slot": 5120,
+ "server_cmd": [
+  "llama-server",
+  "-m",
+  "bench-gguf/Inkling-2-Mini-Q4_K_M.gguf",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "8199",
+  "-ngl",
+  "999",
+  "-sm",
+  "layer",
+  "-c",
+  "122880",
+  "-np",
+  "24",
+  "-fa",
+  "on",
+  "-ctk",
+  "q8_0",
+  "-ctv",
+  "q8_0",
+  "--jinja",
+  "--chat-template-file",
+  "/tmp/quill-bench/inkling-answer.jinja",
+  "--no-webui",
+  "-t",
+  "4",
+  "-lv",
+  "4",
+  "-ts",
+  "55,145"
+ ],
+ "mmlupro_per_subject": 50,
+ "pins": {
+  "lm_eval": "lm_eval[ifeval]==0.4.13",
+  "evalplus": "evalplus==0.3.1",
+  "math_verify": "math-verify[antlr4_13_2]==0.9.0",
+  "ifeval": [
+   "google/IFEval",
+   "966cd89545d6b6acfd7638bc708b98261ca58e84"
+  ],
+  "ifbench": [
+   "https://github.com/allenai/IFBench",
+   "488918665d53f867fa908a293769ec6e71e74aec"
+  ],
+  "gsm8k": [
+   "openai/gsm8k",
+   "740312add88f781978c0658806c59bc2815b9866"
+  ],
+  "math500": [
+   "HuggingFaceH4/MATH-500",
+   "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be"
+  ],
+  "mmlupro": [
+   "TIGER-Lab/MMLU-Pro",
+   "b189ec765aa7ed75c8acfea42df31fdae71f97be"
+  ],
+  "gpqa": [
+   "Idavidrein/gpqa",
+   "83022cefff930aea54f654c0b282e74b9eeda5c6"
+  ],
+  "mtbench": "https://raw.githubusercontent.com/lm-sys/FastChat/587d5cfa1609a43d192cedb8441cac3c17db105d/fastchat/llm_judge/data/mt_bench/question.jsonl",
+  "eqbench": "https://raw.githubusercontent.com/EQ-bench/creative-writing-bench/c7c3ceef54c40a8ae02dc1c2e1a5e40970fe5c0b/data/creative_writing_prompts_v3.json"
+ },
+ "chat_template": "{%- set role_token = {\"user\": \"<|message_user|>\", \"assistant\": \"<|message_model|>\", \"system\": \"<|message_system|>\"} -%}\n{%- set ns = namespace(effort=false) -%}\n{%- for message in messages -%}\n{%- if not ns.effort and message.role != \"system\" -%}\n{{- \"<|message_system|><|content_text|>Thinking effort level: 0<|end_message|>\" -}}\n{%- set ns.effort = true -%}\n{%- endif -%}\n{{- role_token[message.role] ~ \"<|content_text|>\" ~ message.content ~ \"<|end_message|>\" -}}\n{%- endfor -%}\n{%- if add_generation_prompt -%}{{- \"<|message_model|><|content_text|>\" -}}{%- endif -%}\n"
+}
