@@ -1,0 +1,8 @@
+{
+ "accuracy": 0.9385898407884761,
+ "n": 1319,
+ "seconds": 5606,
+ "completion_tokens": 275178,
+ "tokens_per_second": 49.1,
+ "hit_length_limit": 2
+}

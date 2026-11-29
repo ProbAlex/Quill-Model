@@ -4,7 +4,7 @@ Quill is a fine-tune of [Inkling 2 Mini](https://huggingface.co/thinkingmachines
 
 This repository has everything needed to reproduce it: data preparation, training, the GGUF conversion, the benchmark harness, every raw benchmark output, and the technical report.
 
-Status, November 29, 2026: Quill v2 is trained and converted to GGUF. The base model has finished this week's benchmarks, and Quill's run is in progress on Kaggle. **The benchmark results are partial until the week of December 5.** Full runs for both models take about 23 GPU hours, and after training and speed tests about 19 of Kaggle's 30 weekly hours were left, so this week's runs leave out two things:
+Status, November 29, 2026: Quill v2 is trained and converted to GGUF. Both models have finished this week's benchmarks, and the two judged benchmarks (MT-Bench and EQ-Bench) are being scored. **The benchmark results are partial until the week of December 5.** Full runs for both models take about 23 GPU hours, and after training and speed tests about 19 of Kaggle's 30 weekly hours were left, so this week's runs leave out two things:
 
 - MMLU-Pro gets 50 questions per subject (700 in total) instead of 100 (1,400).
 - GPQA Diamond does not run.
@@ -22,22 +22,24 @@ Both models run these in the week of December 5, after the quota resets, with th
 
 Quill and the base model were compared on ten established benchmarks, each with its published prompts and scoring, at the same 4-bit quantization (Q4_K_M) in the same llama.cpp build. Changes come with 95% confidence intervals from a paired bootstrap over items.
 
-| Skill | Benchmark | Items | Base | Quill | Change |
+| Skill | Benchmark | Items | Base | Quill | Change (95% CI) |
 |---|---|---|---|---|---|
-| Instruction following | IFEval (prompt-level strict) | 541 | 72.3 | running | |
-| | IFEval (instruction-level loose) | 541 | 83.0 | running | |
-| | IFBench (prompt-level loose) | 300 | 28.0 | running | |
-| Creative writing | EQ-Bench Creative Writing v3 | 96 | judged after Quill's run | running | |
-| Conversation | MT-Bench (1-10) | 80 | judged after Quill's run | running | |
-| Coding | HumanEval+ (pass@1) | 164 | 87.8 | running | |
-| | MBPP+ (pass@1) | 378 | 76.7 | running | |
-| Math | GSM8K | 1,319 | 96.1 | running | |
-| | MATH-500 | 500 | 93.2 | running | |
-| Knowledge | MMLU-Pro (50 per subject, partial) | 700 | 74.4 | running | |
+| Instruction following | IFEval (prompt-level strict) | 541 | 72.3 | 72.6 | +0.4 [−3.5, +4.3] |
+| | IFEval (instruction-level loose) | 541 | 83.0 | 82.9 | −0.1 |
+| | IFBench (prompt-level loose) | 300 | 28.0 | 23.7 | −4.3 [−9.0, +0.3] |
+| Creative writing | EQ-Bench Creative Writing v3 | 96 | being judged | being judged | |
+| Conversation | MT-Bench (1-10) | 80 | being judged | being judged | |
+| Coding | HumanEval+ (pass@1) | 164 | 87.8 | 79.9 | **−7.9** [−12.8, −3.0] |
+| | MBPP+ (pass@1) | 378 | 76.7 | 70.6 | **−6.1** [−9.8, −2.6] |
+| Math | GSM8K | 1,319 | 96.1 | 93.9 | **−2.2** [−3.3, −1.1] |
+| | MATH-500 | 500 | 93.2 | 81.6 | **−11.6** [−15.2, −8.2] |
+| Knowledge | MMLU-Pro (50 per subject, partial) | 700 | 74.4 | 70.1 | **−4.3** [−7.3, −1.4] |
 | | MMLU-Pro (100 per subject) | 1,400 | week of Dec 5 | week of Dec 5 | |
 | | GPQA Diamond | 198 | week of Dec 5 | week of Dec 5 | |
 
-Scores are percentages unless marked. The base model is Inkling 2 Mini at Q4_K_M with thinking effort 0, run on 2x T4 with 24 parallel requests and an 8-bit KV cache.
+Scores are percentages unless marked. Changes are Quill minus base, with a 95% paired-bootstrap interval; bold marks a change whose interval excludes zero. Both models ran at Q4_K_M with thinking effort 0, on 2x T4 with 24 parallel requests and an 8-bit KV cache.
+
+So far Quill matches the base model on IFEval, is slightly behind on IFBench, and lost ground on math, coding and knowledge. The training data had no math or code. In EQ-Bench, 39 of Quill's 96 stories ran to the 4,096-token limit, most of them repeating themselves near the end, against 15 for the base model. The judged scores for creative writing and conversation follow.
 
 EQ-Bench and MT-Bench are scored by a language-model judge by design. Ours was Claude Haiku 5.5, reading one answer at a time without knowing which model wrote it. Because those benchmarks' leaderboards use other judges, our numbers compare Quill with its base model and not with the leaderboards. Every prompt, answer and score is in [evals/bench/](evals/bench/).
 

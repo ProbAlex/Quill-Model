@@ -1,0 +1,9 @@
+{
+ "pieces": 96,
+ "note": "judged afterwards",
+ "n": 96,
+ "seconds": 5400,
+ "completion_tokens": 232226,
+ "tokens_per_second": 43.0,
+ "hit_length_limit": 39
+}

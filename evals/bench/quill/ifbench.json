@@ -1,0 +1,11 @@
+{
+ "prompt_level_strict_acc": 0.21666666666666667,
+ "inst_level_strict_acc": 0.2558139534883721,
+ "prompt_level_loose_acc": 0.23666666666666666,
+ "inst_level_loose_acc": 0.2761627906976744,
+ "n": 300,
+ "seconds": 2413,
+ "completion_tokens": 104223,
+ "tokens_per_second": 43.2,
+ "hit_length_limit": 20
+}
